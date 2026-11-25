@@ -1,0 +1,220 @@
+{
+ "kind": "C27_D079_E6S2_SCORES",
+ "runs": {
+  "E6_s2": "E6_s2_20261111_033917",
+  "E6_s1": "E6_s1_20261110_202755"
+ },
+ "exact_all_mean": {
+  "E6_s2": 0.8186528497409327,
+  "E6_s1": 0.7875647668393783,
+  "base": 0.6424870466321243,
+  "E6_pooled": 0.8031088082901554
+ },
+ "primary_E6_s2_vs_base": {
+  "n": 193,
+  "mean_a": 0.8186528497409327,
+  "mean_b": 0.6424870466321243,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.17616580310880828,
+   "p": 1.999980000199998e-05,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.8186528497409327,
+   "mean_b": 0.6424870466321243,
+   "ci95": {
+    "point": 0.17616580310880828,
+    "lo": 0.10880829015544041,
+    "hi": 0.24352331606217617,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.17616580310880828,
+    "lo": 0.11917098445595854,
+    "hi": 0.23316062176165803,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 47,
+  "discordant_b_only": 13
+ },
+ "pooled_E6_s1s2_vs_base": {
+  "n": 193,
+  "mean_a": 0.8031088082901554,
+  "mean_b": 0.6424870466321243,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.16062176165803108,
+   "p": 1.999980000199998e-05,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.8031088082901554,
+   "mean_b": 0.6424870466321243,
+   "ci95": {
+    "point": 0.16062176165803108,
+    "lo": 0.09326424870466321,
+    "hi": 0.22797927461139897,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.16062176165803108,
+    "lo": 0.10362694300518134,
+    "hi": 0.21761658031088082,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 49,
+  "discordant_b_only": 23
+ },
+ "descriptive_E6_s2_vs_E6_s1": {
+  "n": 193,
+  "mean_a": 0.8186528497409327,
+  "mean_b": 0.7875647668393783,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.031088082901554404,
+   "p": 0.26366736332636675,
+   "alternative": "two-sided",
+   "B": 100000,
+   "mean_a": 0.8186528497409327,
+   "mean_b": 0.7875647668393783,
+   "ci95": {
+    "point": 0.031088082901554404,
+    "lo": -0.010362694300518135,
+    "hi": 0.07253886010362694,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.031088082901554404,
+    "lo": -0.0051813471502590676,
+    "hi": 0.06735751295336788,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 13,
+  "discordant_b_only": 7
+ },
+ "sensitivity_D065": {
+  "n_excluded": 27,
+  "E6_s2_vs_base": {
+   "n": 166,
+   "mean_a": 0.8614457831325302,
+   "mean_b": 0.6566265060240963,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.20481927710843373,
+    "p": 9.99990000099999e-06,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.8614457831325302,
+    "mean_b": 0.6566265060240963,
+    "ci95": {
+     "point": 0.20481927710843373,
+     "lo": 0.13253012048192772,
+     "hi": 0.27710843373493976,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.20481927710843373,
+     "lo": 0.14457831325301204,
+     "hi": 0.26506024096385544,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 42,
+   "discordant_b_only": 8
+  },
+  "pooled_E6_s1s2_vs_base": {
+   "n": 166,
+   "mean_a": 0.8493975903614458,
+   "mean_b": 0.6566265060240963,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.1927710843373494,
+    "p": 9.99990000099999e-06,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.8493975903614458,
+    "mean_b": 0.6566265060240963,
+    "ci95": {
+     "point": 0.1927710843373494,
+     "lo": 0.12349397590361445,
+     "hi": 0.26506024096385544,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.1927710843373494,
+     "lo": 0.13253012048192772,
+     "hi": 0.25301204819277107,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 44,
+   "discordant_b_only": 16
+  },
+  "E6_s2_vs_E6_s1": {
+   "n": 166,
+   "mean_a": 0.8614457831325302,
+   "mean_b": 0.8373493975903614,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.024096385542168676,
+    "p": 0.45344546554534454,
+    "alternative": "two-sided",
+    "B": 100000,
+    "mean_a": 0.8614457831325302,
+    "mean_b": 0.8373493975903614,
+    "ci95": {
+     "point": 0.024096385542168676,
+     "lo": -0.018072289156626505,
+     "hi": 0.06626506024096386,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.024096385542168676,
+     "lo": -0.012048192771084338,
+     "hi": 0.060240963855421686,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 10,
+   "discordant_b_only": 6
+  }
+ },
+ "pins": {
+  "parent_sha256": "35117a0df58c42f7c7d414b374009931a234f882f29c5742ca90c6debfef02db",
+  "pool_sha256": "7fd1985006570dba2f2114e988a977e44eeda659bd9831ee78925faf9508a8ab",
+  "mix_sha256": "24db62643c960dc2d5ead74c3e7ef1c7adc738bd060f3a985882c44ec8d96cdd",
+  "train_real_sha256": "285c77fa99fddec955ef9337699c2522f87ef95c3da9a4a996aae2edc504be49",
+  "e6_s1_train_real_sha256": "55cc8fa23ebc93c60fe36a13ece71890a230e209d9dcecfac9b32f49ff4d9159",
+  "max_len": 24576,
+  "lr": 0.0002,
+  "n_examples": 16000,
+  "epochs": 2,
+  "synthetic_frac": 0.2,
+  "seed": 2,
+  "e6_s1_run": "E6_s1_20261110_202755",
+  "base_run": "d50_20261104_174758",
+  "d78_scores_sha256": "b8cdea35e5244c47bbf1d3d335e957ceaaf77a6e8f9310c40c0cb4e4d7855d2e",
+  "baseline": "E6"
+ },
+ "note": "Exploratory post-plan A/B (D011-79), not a star arm and not R* selection. E6 seed-2 replicate of the D011-78 16k/20% c27gen pin (lr 2e-4, trace_v1, 2 epochs, max_len 24576, mix sha 24db6264...). The only registered change vs E6_s1 is the training seed (2 vs 1), which reorders packing and the optimizer path; the mix row set is identical. Primary reading is E6_s2 vs base on DEV 193 x draw 0 at B*=32768; this is a training-seed robustness check on the same DEV draw, not a check of DEV reuse or winner's-curse. Also registered: the pooled contrast is the paired case-level mean of E6 s1 and s2 exact scores minus base on the same 193 cases (bootstrap resamples cases, not seed-case cells; one-sided greater). That pooled contrast is not independent of E6_s1, which was selected outcome-aware, and is never headlined if E6_s2 vs base fails to replicate. E6_s2 vs E6_s1 is a descriptive two-sided seed difference, not a one-factor improvement claim. This replicate was chosen after E6_s1 scored above base (outcome-aware). train_real.py sha 285c77fa... differs from the E6_s1 trainer (55cc8fa2...) only by officially allowing E6 seed 2; the mix and hparams path is otherwise unchanged. CIs cover case sampling only. Two seeds do not estimate a full seed-variance component. Not token-matched. The series reuses DEV 193 x draw 0 with no multiplicity adjustment. No TEST. Step count is not asserted: E6_s1 recorded 462 steps, but seed-2 packing may differ slightly."
+}

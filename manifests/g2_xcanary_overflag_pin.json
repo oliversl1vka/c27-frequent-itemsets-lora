@@ -1,0 +1,21 @@
+{
+  "categories": {
+    "52": "cell_permutation",
+    "55": "nfd_vs_nfc",
+    "56": "nfd_vs_nfc",
+    "57": "numeric_1.0_vs_1",
+    "58": "numeric_1.0_vs_1"
+  },
+  "decision": "D011-36",
+  "expected_clean_flagged": [
+    52,
+    55,
+    56,
+    57,
+    58
+  ],
+  "items_file": "xfam_canaries.json",
+  "items_sha256": "3c4671c87480b00d94abea9c90d69a717f8f9e419c3e25d7dcfc3bd149dcd521",
+  "kind": "G2_XCANARY_OVERFLAG_PIN",
+  "rule": "leak misses must be 0; clean|flagged must equal expected_clean_flagged exactly (by item index) for this items_sha256"
+}

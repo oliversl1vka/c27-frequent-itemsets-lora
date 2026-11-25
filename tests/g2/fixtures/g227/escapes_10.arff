@@ -1,0 +1,16 @@
+@relation g227_escapes_10
+@attribute c0 numeric
+@attribute c1 string
+@attribute c2 string
+@attribute c3 string
+@attribute c4 string
+@attribute c5 string
+@attribute c6 string
+@attribute c7 string
+@attribute c8 string
+@attribute c9 numeric
+
+@DATA
+0,a,b,c,d,e,f,g,h,0
+1,'it\'s, in',"q \"x\", y",plain,'\\',n,o,p,q,99
+2,?,x,y,z,w,a,b,c,1

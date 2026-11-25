@@ -1,0 +1,83 @@
+{
+  "manifest_version": "c27-wave1-acq-0",
+  "created": "2026-10-24 (Europe/Prague)",
+  "plan": "PLAN_FINAL_v4 \u00a73.1/\u00a73.4 wave 1",
+  "note": "No families/splits built. Licence strings await Oliver's SPDX signature at H1a.",
+  "sources": [
+    {
+      "source": "DSLD full database (JSON)",
+      "publisher": "NIH Office of Dietary Supplements",
+      "url": "https://api.ods.od.nih.gov/dsld/s3/data/DSLD-full-database-JSON.zip",
+      "download_page": "https://dsld.od.nih.gov/ (download/API guide; Cloudflare-challenged to curl)",
+      "downloaded": "2026-10-24 12:53 CEST",
+      "bytes": 584344994,
+      "sha256": "cac90002da672b891086780c0237f412eb7a402f0b730d178a0e53b1e9a2e9f1",
+      "http_last_modified": "Fri, 16 Jan 2026 08:54:25 GMT",
+      "etag": "5b48ccee37e4bda885a1a70bbaea0461-70",
+      "release": "DSLD v9.4.0, January 2026 (ReadMe.csv: download 2026-01-10T18:08:23-05:00, 214,780 labels)",
+      "files_in_archive": 214782,
+      "unzipped_bytes": 2094931560,
+      "licence_string": "DSLD data are in the public domain and they are not copyrighted. They are published under CC0 1.0 Universal (CC0 1.0).",
+      "licence_page": "https://dsld.od.nih.gov/api-guide",
+      "licence_page_sha256": null,
+      "licence_page_note": "Raw page fetch from box \u2192 HTTP 403 Cloudflare JS challenge; not worked around. Text captured via fetch tool in data/licence/dsld.od.nih.gov_api-guide.WEBFETCH_TEXT.md (sha256 of capture: acf154e610d1475bd5fde47554e68201528984179791578feaa757c23b961a43). Raw snapshot needs Oliver's browser (save page) or a later retry.",
+      "licence_verdict_draft": "CC0-1.0 (allowed list) \u2014 pending raw-page sha256 + H1a signature"
+    },
+    {
+      "source": "USDA FoodData Central \u2014 Branded Foods (JSON), April 2026",
+      "publisher": "USDA ARS / NAL",
+      "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_json_2026-04-30.zip",
+      "download_page": "https://fdc.nal.usda.gov/download-datasets",
+      "download_page_sha256": "9e42f82dac3ba51ce7949affd7e2ae318ebe8bbb8c38a296e622bf1486b4b948",
+      "downloaded": "2026-10-24 12:53 CEST",
+      "bytes": 204270542,
+      "sha256": "57b0f122e61cf2840f03c11e9520275d0d2018dc036e16273fcd3cd370db2256",
+      "http_last_modified": "Wed, 29 Apr 2026 23:01:26 GMT",
+      "etag": "69f28dc6-c2cebce",
+      "unzipped_bytes": 3315545449,
+      "licence_string": "USDA FoodData Central data are in the public domain and they are not copyrighted. They are published under CC0 1.0 Universal (CC0 1.0).",
+      "licence_page": "https://fdc.nal.usda.gov/api-guide",
+      "licence_page_sha256": "938aa9d6a04fa6071a1e82bef110fc51d7730a094d7d26bfbbb9f6c62040322b",
+      "licence_page_fetched": "2026-10-24 ~12:55 CEST",
+      "licence_verdict_draft": "CC0-1.0 (allowed list) \u2014 pending H1a signature"
+    },
+    {
+      "source": "UCI ML Repository \u2014 candidate list (metadata only)",
+      "url": "https://archive.ics.uci.edu/api/datasets/list",
+      "fetched": "2026-10-24 12:5x CEST",
+      "n_listed": 689,
+      "n_tabular_ge15": 520,
+      "file": "data/candidates/uci_candidates.json",
+      "file_sha256": "33df39b7c2221a15480f49d77ba2dd367fa2c53a0ac698f31856f4decb5e1ef1",
+      "licence_pages": "data/candidates/uci_pages/<id>.html (per-dataset page = publisher licence statement; sha256 per record)"
+    },
+    {
+      "source": "OpenML \u2014 candidate list (metadata only)",
+      "url": "https://www.openml.org/api/v1/json/data/list/... status=active",
+      "fetched": "2026-10-24 12:5x CEST",
+      "n_active": 6697,
+      "n_prefilter": 1195,
+      "file": "data/candidates/openml_candidates.json",
+      "file_sha256": "d6977f7167624bfe7efed25726fb9fec92292b49003307195e190dc2ef759c01",
+      "licence_note": "OpenML `licence` is aggregator metadata only (\u00a73.1) \u2014 must be resolved to the upstream publisher page per dataset before H1a."
+    }
+  ],
+  "excluded_by_rule": [
+    "Kaggle (entirely)",
+    "\u00a73.1 generated list (name/tag match)",
+    "data.gov copies of FDC/DSLD",
+    "FDC non-branded data types",
+    "wave 2 (data.gov, data.europa.eu): not started (D-22 default drop)"
+  ],
+  "licence_snapshots": [
+    {
+      "source": "DSLD",
+      "url": "https://dsld.od.nih.gov/api-guide",
+      "captured": "2026-10-24 Prague, Oliver's browser (Safari webarchive; box blocked by Cloudflare)",
+      "file": "data/licence/dsld_api_guide_2026-10-24_oliver_browser.webarchive",
+      "sha256": "7b4483272b010d0187315cd5ecbe8c38e0f7e34bc6a41871b7db3ac2bf940d0f",
+      "licence_text_found": "DSLD data are in the public domain ... published under CC0 1.0 Universal",
+      "spdx": "CC0-1.0"
+    }
+  ]
+}

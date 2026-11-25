@@ -1,0 +1,12 @@
+@relation g227_escapes_4
+@attribute a numeric
+@attribute b string
+@attribute c string
+@attribute d numeric
+
+@DATA
+1,plain,also,9
+2,'it\'s, here',x,10
+3,y,"say \"x\", inside",11
+4,extra,cells,12
+5,'single',"mix \"dq\", ok",13

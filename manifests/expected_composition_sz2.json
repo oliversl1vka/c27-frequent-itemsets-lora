@@ -1,0 +1,13010 @@
+{
+ "K": 1000,
+ "quotas": {
+  "open": 256,
+  "dsld": 185,
+  "fdc": 294
+ },
+ "runs": [
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 281,
+    "fdc": 358
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 292,
+    "dsld": 185
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 185,
+    "open": 283,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 164,
+    "open": 256
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 286,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 279,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 286,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 291
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 187,
+    "open": 290,
+    "fdc": 314
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 164
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 280,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 272
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 276,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 266,
+    "dsld": 185
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 284,
+    "fdc": 354
+   },
+   "cases": {
+    "fdc": 286,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 267,
+    "fdc": 338
+   },
+   "cases": {
+    "dsld": 169,
+    "fdc": 275,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 288,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 279,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 277,
+    "fdc": 356
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 273,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 175,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 305,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 268,
+    "fdc": 342
+   },
+   "cases": {
+    "fdc": 284,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 279,
+    "fdc": 355
+   },
+   "cases": {
+    "fdc": 284,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 283,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 289
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 288,
+    "fdc": 347
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 273,
+    "fdc": 319
+   },
+   "cases": {
+    "fdc": 262,
+    "dsld": 164,
+    "open": 256
+   },
+   "n": 682
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 277,
+    "fdc": 355
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 285,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 272,
+    "fdc": 330
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 286,
+    "fdc": 343
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 279,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 279,
+    "fdc": 347
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 283
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 294,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 283,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 272,
+    "fdc": 320
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 264,
+    "dsld": 185
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 278,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 264,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 283,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 171
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 283,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 273,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 270,
+    "fdc": 332
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 274,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 254,
+    "open": 256,
+    "dsld": 178
+   },
+   "n": 688
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 291,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 257,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 271,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 280,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 299,
+    "fdc": 316
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 264
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 281,
+    "fdc": 321
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 261,
+    "dsld": 185
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 278,
+    "fdc": 314
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 266
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 281,
+    "fdc": 355
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 173
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 280,
+    "fdc": 319
+   },
+   "cases": {
+    "fdc": 268,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 286,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 171,
+    "fdc": 288,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 291,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 279
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 280,
+    "fdc": 305
+   },
+   "cases": {
+    "dsld": 174,
+    "open": 256,
+    "fdc": 249
+   },
+   "n": 679
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 277,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 184,
+    "fdc": 276
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 276,
+    "fdc": 326
+   },
+   "cases": {
+    "dsld": 178,
+    "fdc": 273,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 284,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 274,
+    "open": 256,
+    "dsld": 177
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 287,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 267,
+    "open": 256
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 284,
+    "fdc": 313
+   },
+   "cases": {
+    "fdc": 271,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 283,
+    "fdc": 314
+   },
+   "cases": {
+    "dsld": 174,
+    "fdc": 267,
+    "open": 256
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 281,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 255,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 189,
+    "open": 292,
+    "fdc": 342
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 166
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 279,
+    "fdc": 317
+   },
+   "cases": {
+    "dsld": 179,
+    "open": 256,
+    "fdc": 258
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 304,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 263
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 288,
+    "fdc": 307
+   },
+   "cases": {
+    "fdc": 261,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 293,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 266,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 291,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 301,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 278,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 284,
+    "dsld": 185
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 286,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 290,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 291,
+    "dsld": 185
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 283,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 267,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 222,
+    "open": 291,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 295,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 283,
+    "fdc": 311
+   },
+   "cases": {
+    "dsld": 169,
+    "fdc": 275,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 308,
+    "fdc": 358
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 288,
+    "fdc": 363
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 292,
+    "open": 256
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 289,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 288,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 185,
+    "open": 264,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 289,
+    "open": 256,
+    "dsld": 166
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 224,
+    "open": 304,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 287,
+    "fdc": 347
+   },
+   "cases": {
+    "dsld": 178,
+    "fdc": 279,
+    "open": 256
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 272,
+    "fdc": 342
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 171,
+    "fdc": 284
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 301,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 271,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 293,
+    "fdc": 355
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 288,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 261,
+    "dsld": 178,
+    "open": 256
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 281,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 285,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 280,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 270,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 289,
+    "fdc": 305
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 251,
+    "dsld": 185
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 283,
+    "fdc": 352
+   },
+   "cases": {
+    "dsld": 178,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 285,
+    "fdc": 290
+   },
+   "cases": {
+    "fdc": 239,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 674
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 276,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 263,
+    "fdc": 351
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 290,
+    "dsld": 185
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 277,
+    "fdc": 334
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 271,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 286,
+    "fdc": 337
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 174,
+    "fdc": 279
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 286,
+    "fdc": 353
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 286,
+    "dsld": 176
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 283,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 292,
+    "fdc": 303
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 181,
+    "fdc": 258
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 294,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 287,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 280,
+    "fdc": 323
+   },
+   "cases": {
+    "dsld": 177,
+    "fdc": 267,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 262,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 184,
+    "open": 256,
+    "fdc": 289
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 297,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 279,
+    "fdc": 334
+   },
+   "cases": {
+    "dsld": 174,
+    "open": 256,
+    "fdc": 267
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 264,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 291,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 272,
+    "fdc": 355
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 173
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 290,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 289
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 224,
+    "open": 275,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 263,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 225,
+    "open": 285,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 286,
+    "dsld": 185
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 288,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 269,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 308,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 185
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 315,
+    "fdc": 343
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 292,
+    "fdc": 314
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 168,
+    "fdc": 258
+   },
+   "n": 682
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 276,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 277,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 278,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 275,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 264,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 280,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 260,
+    "dsld": 185
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 291,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 283
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 292,
+    "fdc": 328
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 270,
+    "open": 256
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 269,
+    "fdc": 362
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 295,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 179,
+    "fdc": 284
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 280,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 264,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 290,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 298,
+    "fdc": 359
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 285,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 263,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 282,
+    "open": 256
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 261,
+    "fdc": 328
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 275,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 301,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 287,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 280,
+    "fdc": 314
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 179
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 302,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 277
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 277,
+    "fdc": 354
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 290,
+    "dsld": 182
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 301,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 263,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 277,
+    "fdc": 335
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 278,
+    "fdc": 313
+   },
+   "cases": {
+    "fdc": 269,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 278,
+    "fdc": 334
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 273
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 295,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 177
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 225,
+    "open": 295,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 264,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 300,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 169,
+    "fdc": 284
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 294,
+    "fdc": 329
+   },
+   "cases": {
+    "fdc": 277,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 287,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 171,
+    "open": 256,
+    "fdc": 266
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 271,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 176,
+    "fdc": 285
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 273,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 266,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 289,
+    "fdc": 303
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 257
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 273,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 171,
+    "fdc": 291,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 268,
+    "fdc": 322
+   },
+   "cases": {
+    "dsld": 179,
+    "open": 256,
+    "fdc": 271
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 285,
+    "fdc": 313
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 170,
+    "fdc": 257
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 291,
+    "fdc": 358
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 285,
+    "fdc": 312
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 267
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 262,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 295,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 284,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 288,
+    "fdc": 331
+   },
+   "cases": {
+    "fdc": 281,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 289,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 268,
+    "dsld": 177
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 303,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 276,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 288,
+    "fdc": 359
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 272,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 279,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 289,
+    "dsld": 178,
+    "open": 256
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 291,
+    "fdc": 339
+   },
+   "cases": {
+    "fdc": 293,
+    "open": 256,
+    "dsld": 177
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 284,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 270,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 285,
+    "fdc": 317
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 257,
+    "open": 256
+   },
+   "n": 688
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 262,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 280,
+    "fdc": 355
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 288,
+    "fdc": 315
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 264,
+    "open": 256
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 189,
+    "open": 287,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 171,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 268,
+    "fdc": 342
+   },
+   "cases": {
+    "fdc": 285,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 294,
+    "fdc": 348
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 292
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 284,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 288,
+    "dsld": 181
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 282,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 275,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 294,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 288,
+    "dsld": 179
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 292,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 180,
+    "fdc": 290,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 284,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 256
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 294,
+    "fdc": 372
+   },
+   "cases": {
+    "dsld": 181,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 301,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 182,
+    "open": 256,
+    "fdc": 275
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 279,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 287,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 176,
+    "fdc": 279
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 283,
+    "fdc": 324
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 287,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 291,
+    "dsld": 185
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 292,
+    "fdc": 330
+   },
+   "cases": {
+    "fdc": 274,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 287,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 271,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 296,
+    "fdc": 367
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 294
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 277,
+    "fdc": 358
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 284,
+    "dsld": 184
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 286,
+    "fdc": 349
+   },
+   "cases": {
+    "fdc": 286,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 298,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 283,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 277,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 260
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 301,
+    "fdc": 306
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 260
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 288,
+    "fdc": 341
+   },
+   "cases": {
+    "fdc": 273,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 287,
+    "fdc": 301
+   },
+   "cases": {
+    "fdc": 251,
+    "dsld": 183,
+    "open": 256
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 279,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 179,
+    "fdc": 280
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 276,
+    "fdc": 347
+   },
+   "cases": {
+    "fdc": 290,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 283,
+    "fdc": 354
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 179,
+    "open": 256
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 289,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 178
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 279,
+    "fdc": 316
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 269,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 270,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 183
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 297,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 277,
+    "fdc": 336
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 275,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 294,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 279,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 280,
+    "fdc": 313
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 264,
+    "dsld": 177
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 264,
+    "fdc": 332
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 274
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 280,
+    "fdc": 357
+   },
+   "cases": {
+    "fdc": 292,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 290,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 289,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 273,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 269,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 270,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 283,
+    "fdc": 310
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 254,
+    "dsld": 184
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 288,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 262,
+    "fdc": 335
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 284,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 294,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 173,
+    "fdc": 285
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 278,
+    "fdc": 342
+   },
+   "cases": {
+    "fdc": 279,
+    "open": 256,
+    "dsld": 169
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 296,
+    "fdc": 315
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 264,
+    "dsld": 185
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 285,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 284,
+    "fdc": 331
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 266,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 288,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 182
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 292,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 291,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 282,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 287,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 272,
+    "fdc": 312
+   },
+   "cases": {
+    "fdc": 266,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 296,
+    "fdc": 361
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 295,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 274,
+    "fdc": 335
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 289
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 267,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 273,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 292,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 285,
+    "dsld": 185
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 289,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 280,
+    "dsld": 185
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 279,
+    "fdc": 306
+   },
+   "cases": {
+    "fdc": 255,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 278,
+    "fdc": 325
+   },
+   "cases": {
+    "fdc": 269,
+    "dsld": 168,
+    "open": 256
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 256,
+    "fdc": 355
+   },
+   "cases": {
+    "fdc": 290,
+    "dsld": 177,
+    "open": 255
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 286,
+    "fdc": 320
+   },
+   "cases": {
+    "fdc": 257,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 294,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 266
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 280,
+    "fdc": 357
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 176
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 263,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 263,
+    "dsld": 185
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 228,
+    "open": 289,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 268
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 281,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 285,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 278,
+    "fdc": 301
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 249,
+    "dsld": 173
+   },
+   "n": 678
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 284,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 185
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 293,
+    "fdc": 331
+   },
+   "cases": {
+    "dsld": 177,
+    "fdc": 288,
+    "open": 256
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 267,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 269,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 264,
+    "fdc": 336
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 272,
+    "open": 256
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 289,
+    "fdc": 349
+   },
+   "cases": {
+    "fdc": 281,
+    "dsld": 172,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 290,
+    "fdc": 348
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 292,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 277,
+    "fdc": 352
+   },
+   "cases": {
+    "fdc": 290,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 278,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 268,
+    "open": 256,
+    "dsld": 168
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 289,
+    "fdc": 371
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 183
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 292,
+    "fdc": 320
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 177,
+    "fdc": 266
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 289,
+    "fdc": 302
+   },
+   "cases": {
+    "fdc": 251,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 293,
+    "fdc": 311
+   },
+   "cases": {
+    "fdc": 247,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 688
+  },
+  {
+   "candidates": {
+    "dsld": 227,
+    "open": 271,
+    "fdc": 347
+   },
+   "cases": {
+    "fdc": 286,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 274,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 175
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 270,
+    "fdc": 334
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 282,
+    "open": 256
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 289,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 280,
+    "dsld": 185
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 263,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 284
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 284,
+    "fdc": 313
+   },
+   "cases": {
+    "fdc": 257,
+    "open": 256,
+    "dsld": 163
+   },
+   "n": 676
+  },
+  {
+   "candidates": {
+    "dsld": 222,
+    "open": 299,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 185
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 298,
+    "fdc": 320
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 170,
+    "fdc": 257
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 269,
+    "fdc": 324
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 268
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 221,
+    "open": 283,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 279,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 176
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 296,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 261,
+    "open": 256
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 256,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 287,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 297,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 279
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 278,
+    "fdc": 348
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 290
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 282,
+    "fdc": 338
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 286,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 293,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 185
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 302,
+    "fdc": 313
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 260
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 288,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 272,
+    "dsld": 179,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 298,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 292,
+    "fdc": 331
+   },
+   "cases": {
+    "fdc": 274,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 277,
+    "fdc": 335
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 286
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 288,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 266,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 290,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 264
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 271,
+    "fdc": 312
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 184,
+    "fdc": 262
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 227,
+    "open": 269,
+    "fdc": 304
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 266,
+    "dsld": 185
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 285,
+    "fdc": 360
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 291,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 281,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 272,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 177,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 273,
+    "fdc": 362
+   },
+   "cases": {
+    "dsld": 174,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 274,
+    "fdc": 303
+   },
+   "cases": {
+    "dsld": 184,
+    "open": 256,
+    "fdc": 254
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 277,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 274,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 286,
+    "fdc": 327
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 270,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 275,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 276,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 300,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 266,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 297,
+    "fdc": 315
+   },
+   "cases": {
+    "fdc": 262,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 283,
+    "fdc": 337
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 273,
+    "dsld": 184
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 288,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 288,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 228,
+    "open": 273,
+    "fdc": 356
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 293,
+    "fdc": 364
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 293,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 171
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 276,
+    "fdc": 321
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 274
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 275,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 278,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 225,
+    "open": 293,
+    "fdc": 354
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 285,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 174
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 284,
+    "fdc": 357
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 294
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 278,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 272
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 275,
+    "fdc": 352
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 289,
+    "fdc": 330
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 266,
+    "dsld": 181
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 278,
+    "fdc": 354
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 175
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 289,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 174,
+    "fdc": 275
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 284,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 293
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 256,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 179,
+    "fdc": 282,
+    "open": 255
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 290,
+    "fdc": 303
+   },
+   "cases": {
+    "fdc": 253,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 289,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 177,
+    "fdc": 272
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 294,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 262
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 265,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 280,
+    "fdc": 309
+   },
+   "cases": {
+    "fdc": 255,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 279,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 254,
+    "dsld": 185
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 263,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 274,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 269,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 282
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 285,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 269,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 299,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 276,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 172
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 283,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 274,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 275,
+    "fdc": 323
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 266
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 268,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 258,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 265,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 177
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 225,
+    "open": 286,
+    "fdc": 315
+   },
+   "cases": {
+    "fdc": 259,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 272,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 284,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 287,
+    "fdc": 304
+   },
+   "cases": {
+    "fdc": 254,
+    "dsld": 171,
+    "open": 256
+   },
+   "n": 681
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 276,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 277,
+    "dsld": 173
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 270,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 290,
+    "dsld": 178
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 279,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 273,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 276,
+    "fdc": 345
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 287,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 302,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 284,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 291,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 273,
+    "dsld": 183
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 290,
+    "fdc": 337
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 286,
+    "dsld": 184
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 291,
+    "fdc": 308
+   },
+   "cases": {
+    "fdc": 256,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 266,
+    "fdc": 330
+   },
+   "cases": {
+    "fdc": 279,
+    "dsld": 183,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 290,
+    "fdc": 324
+   },
+   "cases": {
+    "dsld": 172,
+    "open": 256,
+    "fdc": 267
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 285,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 177,
+    "fdc": 290
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 304,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 253,
+    "open": 256
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 262,
+    "fdc": 323
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 263,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 285,
+    "fdc": 316
+   },
+   "cases": {
+    "fdc": 263,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 289,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 185
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 268,
+    "fdc": 351
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 288
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 273,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 278
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 274,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 272,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 283,
+    "fdc": 315
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 181,
+    "fdc": 268
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 222,
+    "open": 267,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 277,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 281,
+    "fdc": 323
+   },
+   "cases": {
+    "dsld": 182,
+    "open": 256,
+    "fdc": 269
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 187,
+    "open": 272,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 281,
+    "dsld": 164
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 278,
+    "fdc": 354
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 173,
+    "fdc": 294
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 302,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 269,
+    "dsld": 170
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 297,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 274,
+    "dsld": 179
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 281,
+    "fdc": 330
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 274,
+    "dsld": 182
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 282,
+    "fdc": 330
+   },
+   "cases": {
+    "fdc": 276,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 287,
+    "fdc": 327
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 283
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 294,
+    "fdc": 363
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 311,
+    "fdc": 361
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 273,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 290,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 300,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 291,
+    "dsld": 184,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 298,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 284,
+    "fdc": 348
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 270
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 292,
+    "fdc": 337
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 185
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 291,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 184,
+    "fdc": 277,
+    "open": 256
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 286,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 278
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 287,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 288,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 176,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 225,
+    "open": 288,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 279,
+    "fdc": 354
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 185
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 271,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 286,
+    "fdc": 320
+   },
+   "cases": {
+    "fdc": 272,
+    "open": 256,
+    "dsld": 167
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 273,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 274,
+    "fdc": 307
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 258,
+    "dsld": 183
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 281,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 270
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 284,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 277,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 294,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 280,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 278,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 228,
+    "open": 293,
+    "fdc": 352
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 292,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 280,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 258,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 294,
+    "fdc": 334
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 273,
+    "dsld": 184
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 289,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 268,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 288,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 272,
+    "dsld": 184
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 280,
+    "fdc": 372
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 282,
+    "fdc": 321
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 281,
+    "open": 256
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 287,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 269,
+    "dsld": 185
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 295,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 278,
+    "dsld": 170
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 277,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 181,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 275,
+    "fdc": 301
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 251
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 283,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 278,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 265,
+    "dsld": 185
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 281,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 287,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 267,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 279,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 277,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 292,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 284,
+    "fdc": 339
+   },
+   "cases": {
+    "fdc": 279,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 281,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 183
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 289,
+    "fdc": 300
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 257,
+    "dsld": 180
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 261,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 288,
+    "dsld": 185
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 274,
+    "fdc": 326
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 278
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 284,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 280,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 280,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 260,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 289,
+    "fdc": 306
+   },
+   "cases": {
+    "fdc": 260,
+    "open": 256,
+    "dsld": 171
+   },
+   "n": 687
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 279,
+    "fdc": 315
+   },
+   "cases": {
+    "fdc": 265,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 258,
+    "fdc": 301
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 254,
+    "open": 256
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 278,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 173,
+    "fdc": 290
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 291,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 177,
+    "open": 256,
+    "fdc": 263
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 189,
+    "open": 287,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 268
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 277,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 271
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 272,
+    "fdc": 328
+   },
+   "cases": {
+    "dsld": 174,
+    "fdc": 277,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 272,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 272,
+    "dsld": 175,
+    "open": 256
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 221,
+    "open": 277,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 274,
+    "dsld": 185
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 279,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 279,
+    "fdc": 359
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 280,
+    "fdc": 364
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 284,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 293,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 281,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 296,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 253,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 286,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 258,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 285,
+    "fdc": 279
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 232
+   },
+   "n": 670
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 289,
+    "fdc": 325
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 292,
+    "fdc": 364
+   },
+   "cases": {
+    "dsld": 172,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 283,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 289,
+    "dsld": 185
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 273,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 184,
+    "fdc": 284
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 292,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 228,
+    "open": 276,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 284,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 272,
+    "fdc": 304
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 254
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 278,
+    "fdc": 304
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 258,
+    "dsld": 174
+   },
+   "n": 688
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 282,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 277
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 189,
+    "open": 282,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 170
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 294,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 287,
+    "open": 256,
+    "dsld": 170
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 292,
+    "fdc": 321
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 257,
+    "dsld": 183
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 294,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 287,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 179,
+    "fdc": 283,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 287,
+    "fdc": 360
+   },
+   "cases": {
+    "dsld": 182,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 294,
+    "fdc": 335
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 277,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 174
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 229,
+    "open": 288,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 295,
+    "fdc": 331
+   },
+   "cases": {
+    "fdc": 279,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 286,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 180,
+    "fdc": 264,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 284,
+    "fdc": 348
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 278
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 221,
+    "open": 295,
+    "fdc": 330
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 277,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 284,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 287,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 289,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 266,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 298,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 181,
+    "fdc": 267
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 258,
+    "fdc": 301
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 252,
+    "dsld": 185
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 269,
+    "fdc": 309
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 257,
+    "open": 256
+   },
+   "n": 688
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 273,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 269,
+    "dsld": 173,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 272,
+    "fdc": 302
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 257,
+    "dsld": 185
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 189,
+    "open": 288,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 279,
+    "open": 256,
+    "dsld": 168
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 276,
+    "fdc": 329
+   },
+   "cases": {
+    "fdc": 273,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 274,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 284,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 298,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 283,
+    "fdc": 315
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 257,
+    "dsld": 180
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 279,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 172
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 275,
+    "fdc": 366
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 271,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 272,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 298,
+    "fdc": 354
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 283,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 268,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 272,
+    "fdc": 313
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 263,
+    "dsld": 178
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 275,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 280,
+    "dsld": 175,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 259,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 283,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 281,
+    "open": 256
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 271,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 274,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 300,
+    "fdc": 291
+   },
+   "cases": {
+    "fdc": 254,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 287,
+    "fdc": 299
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 253
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 260,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 278,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 282,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 166,
+    "fdc": 279,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 290,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 270,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 185
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 187,
+    "open": 277,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 168,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 294,
+    "fdc": 357
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 178,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 287,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 273
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 293,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 272,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 288,
+    "fdc": 335
+   },
+   "cases": {
+    "dsld": 181,
+    "fdc": 275,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 290,
+    "fdc": 305
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 252
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 293,
+    "fdc": 316
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 260
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 287,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 184
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 291,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 172
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 290,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 289
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 303,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 286,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 288,
+    "fdc": 325
+   },
+   "cases": {
+    "fdc": 266,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 261,
+    "fdc": 294
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 247
+   },
+   "n": 688
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 312,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 275
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 179,
+    "open": 267,
+    "fdc": 331
+   },
+   "cases": {
+    "fdc": 288,
+    "dsld": 158,
+    "open": 256
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 185,
+    "open": 290,
+    "fdc": 309
+   },
+   "cases": {
+    "fdc": 260,
+    "open": 256,
+    "dsld": 169
+   },
+   "n": 685
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 273,
+    "fdc": 361
+   },
+   "cases": {
+    "dsld": 182,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 281,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 279,
+    "dsld": 175
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 284,
+    "fdc": 294
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 246
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 270,
+    "fdc": 377
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 271,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 276
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 277,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 287,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 286,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 175,
+    "fdc": 289
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 265,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 293,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 285,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 303,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 177
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 284,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 297,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 269
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 297,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 273,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 290,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 279,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 286,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 267,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 269,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 277,
+    "fdc": 347
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 288
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 293,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 269
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 278,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 265,
+    "dsld": 169
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 292,
+    "fdc": 361
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 288,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 267,
+    "dsld": 175,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 284,
+    "fdc": 329
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 272
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 303,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 285,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 169,
+    "open": 256
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 299,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 283,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 290,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 287,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 267,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 293,
+    "fdc": 303
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 176,
+    "fdc": 251
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 297,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 265
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 273,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 184,
+    "fdc": 269
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 187,
+    "open": 284,
+    "fdc": 309
+   },
+   "cases": {
+    "dsld": 169,
+    "fdc": 258,
+    "open": 256
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 284,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 262,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 274,
+    "fdc": 331
+   },
+   "cases": {
+    "fdc": 276,
+    "dsld": 175,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 286,
+    "fdc": 323
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 263,
+    "open": 256
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 270,
+    "fdc": 306
+   },
+   "cases": {
+    "fdc": 258,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 223,
+    "open": 263,
+    "fdc": 329
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 281,
+    "fdc": 351
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 269,
+    "fdc": 321
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 258,
+    "dsld": 178
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 285,
+    "fdc": 311
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 258,
+    "dsld": 173
+   },
+   "n": 687
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 294,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 291,
+    "fdc": 341
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 270,
+    "fdc": 361
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 289,
+    "dsld": 182
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 288,
+    "fdc": 353
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 176
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 269,
+    "fdc": 356
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 263,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 171,
+    "fdc": 260
+   },
+   "n": 687
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 278,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 286,
+    "dsld": 173,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 296,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 285,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 302,
+    "fdc": 326
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 279
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 271,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 265
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 270,
+    "fdc": 307
+   },
+   "cases": {
+    "fdc": 249,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 684
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 289,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 277
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 272,
+    "fdc": 331
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 277,
+    "fdc": 342
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 312,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 269,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 316,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 282,
+    "dsld": 172,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 275,
+    "fdc": 311
+   },
+   "cases": {
+    "fdc": 258,
+    "dsld": 177,
+    "open": 256
+   },
+   "n": 691
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 291,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 268,
+    "dsld": 179
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 288,
+    "fdc": 347
+   },
+   "cases": {
+    "fdc": 280,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 286,
+    "fdc": 309
+   },
+   "cases": {
+    "dsld": 174,
+    "fdc": 268,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 292,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 185
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 287,
+    "fdc": 356
+   },
+   "cases": {
+    "fdc": 293,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 282,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 273,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 269,
+    "fdc": 318
+   },
+   "cases": {
+    "dsld": 178,
+    "fdc": 274,
+    "open": 256
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 287,
+    "fdc": 334
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 274,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 297,
+    "fdc": 378
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 279,
+    "fdc": 310
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 256,
+    "dsld": 185
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 289,
+    "fdc": 367
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 283,
+    "fdc": 316
+   },
+   "cases": {
+    "fdc": 259,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 292,
+    "fdc": 332
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 271
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 274,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 280,
+    "dsld": 185
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 271,
+    "fdc": 343
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 291,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 289,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 289,
+    "fdc": 334
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 178,
+    "fdc": 274
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 285,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 278
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 293,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 170
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 305,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 280,
+    "dsld": 172
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 265,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 284
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 284,
+    "fdc": 352
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 292,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 265,
+    "fdc": 310
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 259,
+    "dsld": 185
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 283,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 263,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 278,
+    "fdc": 307
+   },
+   "cases": {
+    "dsld": 179,
+    "open": 256,
+    "fdc": 259
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 288,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 279,
+    "dsld": 175
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 282,
+    "fdc": 320
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 255,
+    "dsld": 185
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 292,
+    "fdc": 334
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 267,
+    "dsld": 185
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 286,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 185
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 268,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 274
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 291,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 269
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 265,
+    "fdc": 329
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 265,
+    "dsld": 185
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 187,
+    "open": 275,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 268,
+    "dsld": 173,
+    "open": 256
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 287,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 279,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 276,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 185
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 281,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 282,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 267,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 176,
+    "fdc": 282
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 279,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 171
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 301,
+    "fdc": 334
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 278
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 298,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 276,
+    "fdc": 335
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 273,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 255,
+    "fdc": 347
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 254,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 287,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 183
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 253,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 252,
+    "dsld": 182,
+    "fdc": 275
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 283,
+    "fdc": 343
+   },
+   "cases": {
+    "fdc": 282,
+    "dsld": 169,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 297,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 298,
+    "fdc": 363
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 172
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 277,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 282
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 279,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 179,
+    "open": 256
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 224,
+    "open": 293,
+    "fdc": 330
+   },
+   "cases": {
+    "fdc": 269,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 270,
+    "fdc": 286
+   },
+   "cases": {
+    "dsld": 177,
+    "fdc": 240,
+    "open": 256
+   },
+   "n": 673
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 275,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 176,
+    "open": 256,
+    "fdc": 284
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 278,
+    "fdc": 361
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 178,
+    "fdc": 294
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 267,
+    "fdc": 380
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 187,
+    "open": 284,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 259,
+    "open": 256,
+    "dsld": 168
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 268,
+    "fdc": 358
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 169
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 282,
+    "fdc": 311
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 255,
+    "dsld": 179
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 289,
+    "fdc": 315
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 250
+   },
+   "n": 691
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 297,
+    "fdc": 365
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 177,
+    "open": 256
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 275,
+    "fdc": 341
+   },
+   "cases": {
+    "fdc": 292,
+    "dsld": 183,
+    "open": 256
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 273,
+    "fdc": 320
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 278,
+    "dsld": 185
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 295,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 267,
+    "open": 256
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 273,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 281,
+    "fdc": 315
+   },
+   "cases": {
+    "fdc": 264,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 293,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 262,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 276,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 291,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 278,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 292,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 282,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 278,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 296,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 174,
+    "open": 256,
+    "fdc": 277
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 299,
+    "fdc": 359
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 272,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 284,
+    "fdc": 347
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 282,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 288
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 278,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 281,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 291,
+    "dsld": 163,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 275,
+    "fdc": 348
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 182
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 275,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 259,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 689
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 272,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 175
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 280,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 263,
+    "open": 256,
+    "dsld": 173
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 281,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 286,
+    "dsld": 173
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 293,
+    "fdc": 341
+   },
+   "cases": {
+    "dsld": 179,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 281,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 286,
+    "dsld": 174,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 258,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 181,
+    "fdc": 271
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 276,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 177,
+    "fdc": 264
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 282,
+    "fdc": 316
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 262,
+    "dsld": 168
+   },
+   "n": 686
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 288,
+    "fdc": 336
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 275,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 293,
+    "fdc": 335
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 280
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 226,
+    "open": 275,
+    "fdc": 353
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 293
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 287,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 184
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 288,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 176
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 265,
+    "fdc": 313
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 175,
+    "fdc": 265
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 286,
+    "fdc": 351
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 288
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 268,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 283
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 282,
+    "fdc": 315
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 263,
+    "dsld": 173
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 224,
+    "open": 297,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 290,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 298,
+    "fdc": 337
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 177
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 263,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 286,
+    "dsld": 180
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 272,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 285,
+    "dsld": 185
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 288,
+    "fdc": 363
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 288,
+    "fdc": 301
+   },
+   "cases": {
+    "fdc": 256,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 287,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 287,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 284,
+    "fdc": 345
+   },
+   "cases": {
+    "dsld": 165,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 288,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 276,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 288,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 176,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 276,
+    "fdc": 311
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 257,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 292,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 279,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 185
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 171,
+    "open": 282,
+    "fdc": 311
+   },
+   "cases": {
+    "fdc": 256,
+    "open": 256,
+    "dsld": 155
+   },
+   "n": 667
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 282,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 269,
+    "dsld": 184
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 271,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 282,
+    "open": 256
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 259,
+    "fdc": 298
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 247
+   },
+   "n": 683
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 280,
+    "fdc": 341
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 264,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 273
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 304,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 280
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 289,
+    "fdc": 341
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 274
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 273,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 261,
+    "dsld": 170
+   },
+   "n": 687
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 288,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 267,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 280,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 174,
+    "fdc": 271
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 294,
+    "fdc": 321
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 170
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 290,
+    "fdc": 320
+   },
+   "cases": {
+    "fdc": 260,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 292,
+    "fdc": 348
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 171,
+    "fdc": 291
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 308,
+    "fdc": 315
+   },
+   "cases": {
+    "fdc": 271,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 287,
+    "fdc": 356
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 167
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 270,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 281,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 277,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 275,
+    "fdc": 345
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 286,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 287,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 177,
+    "open": 256,
+    "fdc": 292
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 295,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 268,
+    "open": 256,
+    "dsld": 179
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 269,
+    "fdc": 325
+   },
+   "cases": {
+    "fdc": 271,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 277,
+    "fdc": 329
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 274,
+    "dsld": 185
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 306,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 184,
+    "fdc": 267,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 290,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 265
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 277,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 283,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 281,
+    "fdc": 283
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 181,
+    "fdc": 239
+   },
+   "n": 676
+  },
+  {
+   "candidates": {
+    "dsld": 227,
+    "open": 283,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 280
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 299,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 280,
+    "dsld": 175
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 285,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 266,
+    "dsld": 181
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 270,
+    "fdc": 339
+   },
+   "cases": {
+    "fdc": 264,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 297,
+    "fdc": 310
+   },
+   "cases": {
+    "fdc": 252,
+    "dsld": 178,
+    "open": 256
+   },
+   "n": 686
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 282,
+    "fdc": 355
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 174
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 286,
+    "fdc": 338
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 277
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 293,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 289,
+    "dsld": 185
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 267,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 277,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 280,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 287,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 284,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 178
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 275,
+    "fdc": 325
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 303,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 292
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 290,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 287,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 284,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 287,
+    "dsld": 166,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 276,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 182
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 265,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 271,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 282,
+    "fdc": 350
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 278
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 293,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 260,
+    "dsld": 185
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 279,
+    "fdc": 309
+   },
+   "cases": {
+    "fdc": 257,
+    "open": 256,
+    "dsld": 169
+   },
+   "n": 682
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 270,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 261,
+    "dsld": 185
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 280,
+    "fdc": 353
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 277
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 283,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 182,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 280,
+    "fdc": 312
+   },
+   "cases": {
+    "fdc": 260,
+    "open": 256,
+    "dsld": 169
+   },
+   "n": 685
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 277,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 280
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 289,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 170,
+    "fdc": 268
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 283,
+    "fdc": 358
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 183
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 287,
+    "fdc": 325
+   },
+   "cases": {
+    "fdc": 272,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 287,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 285,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 272,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 272
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 279,
+    "fdc": 354
+   },
+   "cases": {
+    "fdc": 285,
+    "open": 256,
+    "dsld": 167
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 292,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 181
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 288,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 281,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 289,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 258,
+    "dsld": 185
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 222,
+    "open": 276,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 286,
+    "dsld": 185
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 302,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 165,
+    "fdc": 269
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 269,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 276,
+    "open": 256,
+    "dsld": 164
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 282,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 277
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 225,
+    "open": 307,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 291
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 281,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 266,
+    "open": 256,
+    "dsld": 177
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 300,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 184,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 273,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 279,
+    "dsld": 177,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 293,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 179,
+    "fdc": 269
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 290,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 279,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 288,
+    "fdc": 363
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 291,
+    "dsld": 180
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 275,
+    "fdc": 310
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 261
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 286,
+    "fdc": 334
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 302,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 174,
+    "open": 256,
+    "fdc": 267
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 272,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 268,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 277,
+    "fdc": 309
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 258
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 279,
+    "fdc": 317
+   },
+   "cases": {
+    "fdc": 264,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 296,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 258,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 279,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 276,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 263,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 171
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 279,
+    "fdc": 323
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 265
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 268,
+    "fdc": 366
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 278,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 284,
+    "dsld": 181
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 267,
+    "fdc": 330
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 300,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 271
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 292,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 266,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 269,
+    "fdc": 331
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 291,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 268
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 282,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 185
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 291,
+    "fdc": 360
+   },
+   "cases": {
+    "dsld": 172,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 300,
+    "fdc": 338
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 276,
+    "open": 256
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 291,
+    "fdc": 302
+   },
+   "cases": {
+    "fdc": 253,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 281,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 272,
+    "dsld": 178
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 275,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 277,
+    "dsld": 179,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 278,
+    "fdc": 286
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 243,
+    "dsld": 177
+   },
+   "n": 676
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 262,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 282,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 271,
+    "fdc": 345
+   },
+   "cases": {
+    "fdc": 282,
+    "dsld": 168,
+    "open": 256
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 271,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 275,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 256,
+    "dsld": 185
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 291,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 268,
+    "dsld": 178,
+    "open": 256
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 295,
+    "fdc": 319
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 271
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 293,
+    "fdc": 345
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 279
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 290,
+    "fdc": 302
+   },
+   "cases": {
+    "dsld": 180,
+    "fdc": 255,
+    "open": 256
+   },
+   "n": 691
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 287,
+    "fdc": 354
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 299,
+    "fdc": 327
+   },
+   "cases": {
+    "dsld": 176,
+    "fdc": 264,
+    "open": 256
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 284,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 286,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 290,
+    "fdc": 373
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 282,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 288,
+    "fdc": 300
+   },
+   "cases": {
+    "dsld": 179,
+    "fdc": 255,
+    "open": 256
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 264,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 291
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 295,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 292,
+    "dsld": 181
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 278,
+    "fdc": 317
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 270
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 276,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 289,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 308,
+    "fdc": 347
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 278,
+    "fdc": 335
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 268,
+    "dsld": 185
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 275,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 170,
+    "fdc": 269
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 300,
+    "fdc": 362
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 178
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 270,
+    "fdc": 318
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 268,
+    "open": 256
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 299,
+    "fdc": 362
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 220,
+    "open": 293,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 265
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 185,
+    "open": 288,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 276,
+    "open": 256,
+    "dsld": 163
+   },
+   "n": 695
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 279,
+    "fdc": 316
+   },
+   "cases": {
+    "dsld": 180,
+    "open": 256,
+    "fdc": 266
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 221,
+    "open": 283,
+    "fdc": 342
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 284,
+    "fdc": 329
+   },
+   "cases": {
+    "fdc": 276,
+    "dsld": 175,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 280,
+    "fdc": 348
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 278,
+    "fdc": 311
+   },
+   "cases": {
+    "fdc": 249,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 294,
+    "fdc": 289
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 235
+   },
+   "n": 676
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 264,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 274,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 286,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 289,
+    "fdc": 380
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 172
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 289,
+    "fdc": 309
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 258
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 287,
+    "fdc": 358
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 268,
+    "fdc": 351
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 290,
+    "fdc": 329
+   },
+   "cases": {
+    "fdc": 265,
+    "dsld": 169,
+    "open": 256
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 173,
+    "open": 288,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 155
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 299,
+    "fdc": 349
+   },
+   "cases": {
+    "fdc": 292,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 228,
+    "open": 278,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 274,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 294,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 283
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 288,
+    "fdc": 316
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 257,
+    "dsld": 185
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 276,
+    "fdc": 315
+   },
+   "cases": {
+    "fdc": 271,
+    "dsld": 167,
+    "open": 256
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 284,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 273,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 271,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 292,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 224,
+    "open": 277,
+    "fdc": 327
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 277,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 278,
+    "fdc": 322
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 276
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 291,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 269,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 289,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 283,
+    "open": 256,
+    "dsld": 173
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 282,
+    "fdc": 358
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 298,
+    "fdc": 357
+   },
+   "cases": {
+    "dsld": 179,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 286,
+    "fdc": 343
+   },
+   "cases": {
+    "dsld": 179,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 307,
+    "fdc": 309
+   },
+   "cases": {
+    "fdc": 256,
+    "open": 256,
+    "dsld": 169
+   },
+   "n": 681
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 295,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 181
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 305,
+    "fdc": 342
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 284,
+    "dsld": 180
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 178,
+    "open": 268,
+    "fdc": 336
+   },
+   "cases": {
+    "dsld": 157,
+    "fdc": 288,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 287,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 273,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 261,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 280,
+    "dsld": 181
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 282,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 290,
+    "dsld": 178
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 286,
+    "fdc": 319
+   },
+   "cases": {
+    "fdc": 269,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 287,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 275,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 285,
+    "fdc": 365
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 287,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 184,
+    "fdc": 268
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 303,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 180
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 278,
+    "fdc": 311
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 173
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 278,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 290,
+    "dsld": 185
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 284,
+    "fdc": 367
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 176,
+    "fdc": 294
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 267,
+    "fdc": 365
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 269,
+    "fdc": 334
+   },
+   "cases": {
+    "fdc": 285,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 310,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 169
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 280,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 181
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 267,
+    "fdc": 311
+   },
+   "cases": {
+    "fdc": 257,
+    "dsld": 176,
+    "open": 256
+   },
+   "n": 689
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 281,
+    "fdc": 340
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 185
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 284,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 263,
+    "dsld": 177
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 288,
+    "fdc": 374
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 305,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 271,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 275,
+    "fdc": 342
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 273,
+    "dsld": 185
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 271,
+    "fdc": 324
+   },
+   "cases": {
+    "dsld": 179,
+    "open": 256,
+    "fdc": 269
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 315,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 272
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 284,
+    "fdc": 359
+   },
+   "cases": {
+    "dsld": 178,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 182,
+    "open": 278,
+    "fdc": 352
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 160,
+    "fdc": 286
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 300,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 271
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 276,
+    "fdc": 346
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 178
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 265,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 184,
+    "fdc": 278
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 287,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 177,
+    "fdc": 269,
+    "open": 256
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 277,
+    "fdc": 310
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 259,
+    "dsld": 185
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 292,
+    "fdc": 334
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 284,
+    "open": 256
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 280,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 292
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 270,
+    "fdc": 338
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 285,
+    "dsld": 183
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 283,
+    "fdc": 302
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 256
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 281,
+    "fdc": 385
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 179
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 276,
+    "fdc": 359
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 261,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 174,
+    "fdc": 277
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 279,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 269
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 267,
+    "fdc": 326
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 274
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 287,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 269
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 279,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 185
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 288,
+    "fdc": 302
+   },
+   "cases": {
+    "fdc": 250,
+    "dsld": 172,
+    "open": 256
+   },
+   "n": 678
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 265,
+    "fdc": 347
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 183
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 284,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 267
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 293,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 174,
+    "fdc": 266
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 288,
+    "fdc": 357
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 281,
+    "fdc": 322
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 264
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 284,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 291,
+    "fdc": 316
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 254,
+    "dsld": 180
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 291,
+    "fdc": 330
+   },
+   "cases": {
+    "fdc": 265,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 289,
+    "fdc": 321
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 262,
+    "dsld": 180
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 259,
+    "fdc": 358
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 293
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 274,
+    "fdc": 343
+   },
+   "cases": {
+    "dsld": 176,
+    "open": 256,
+    "fdc": 289
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 276,
+    "fdc": 329
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 270
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 286,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 287,
+    "fdc": 356
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 172
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 279,
+    "fdc": 319
+   },
+   "cases": {
+    "fdc": 270,
+    "dsld": 180,
+    "open": 256
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 263,
+    "fdc": 371
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 305,
+    "fdc": 310
+   },
+   "cases": {
+    "fdc": 257,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 288,
+    "fdc": 335
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 287
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 285,
+    "fdc": 340
+   },
+   "cases": {
+    "dsld": 177,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 253,
+    "fdc": 366
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 253,
+    "fdc": 294
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 270,
+    "fdc": 362
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 292,
+    "dsld": 183
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 282,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 274,
+    "fdc": 322
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 275
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 298,
+    "fdc": 336
+   },
+   "cases": {
+    "dsld": 174,
+    "fdc": 266,
+    "open": 256
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 279,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 277,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 285,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 275,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 174
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 283,
+    "fdc": 360
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 271,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 266,
+    "dsld": 178,
+    "open": 256
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 271,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 289,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 280,
+    "fdc": 310
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 264,
+    "dsld": 183
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 294,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 178,
+    "fdc": 264,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 291,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 278
+   },
+   "n": 719
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 270,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 178
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 273,
+    "fdc": 321
+   },
+   "cases": {
+    "dsld": 170,
+    "fdc": 272,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 279,
+    "fdc": 335
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 269,
+    "fdc": 336
+   },
+   "cases": {
+    "fdc": 278,
+    "open": 256,
+    "dsld": 180
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 231,
+    "open": 265,
+    "fdc": 333
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 260,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 290,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 277,
+    "dsld": 172
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 280,
+    "fdc": 319
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 259,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 280,
+    "fdc": 339
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 280
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 292,
+    "fdc": 372
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 285,
+    "fdc": 334
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 180,
+    "fdc": 289
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 222,
+    "open": 294,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 273
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 288,
+    "fdc": 316
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 183,
+    "fdc": 273
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 273,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 176,
+    "open": 256,
+    "fdc": 274
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 285,
+    "fdc": 356
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 289,
+    "dsld": 181
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 293,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 264,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 287,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 277,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 293,
+    "fdc": 315
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 269,
+    "dsld": 185
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 274,
+    "fdc": 320
+   },
+   "cases": {
+    "fdc": 270,
+    "open": 256,
+    "dsld": 177
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 274,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 173,
+    "fdc": 278
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 221,
+    "open": 299,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 269,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 284,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 173
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 257,
+    "fdc": 301
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 252,
+    "dsld": 181
+   },
+   "n": 689
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 290,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 293,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 273,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 274,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 267,
+    "fdc": 297
+   },
+   "cases": {
+    "fdc": 247,
+    "dsld": 181,
+    "open": 256
+   },
+   "n": 684
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 287,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 281,
+    "dsld": 185
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 275,
+    "fdc": 361
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 179
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 277,
+    "fdc": 316
+   },
+   "cases": {
+    "dsld": 181,
+    "open": 256,
+    "fdc": 267
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 274,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 280,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 274,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 283,
+    "dsld": 167,
+    "open": 256
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 272,
+    "fdc": 358
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 274,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 172,
+    "fdc": 277,
+    "open": 256
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 260,
+    "fdc": 299
+   },
+   "cases": {
+    "fdc": 251,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 291,
+    "fdc": 338
+   },
+   "cases": {
+    "fdc": 281,
+    "open": 256,
+    "dsld": 175
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 186,
+    "open": 285,
+    "fdc": 376
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 170
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 183,
+    "open": 290,
+    "fdc": 348
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 294,
+    "dsld": 163
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 284,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 177
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 277,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 175,
+    "open": 256,
+    "fdc": 286
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 188,
+    "open": 278,
+    "fdc": 321
+   },
+   "cases": {
+    "dsld": 161,
+    "fdc": 268,
+    "open": 256
+   },
+   "n": 685
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 261,
+    "fdc": 325
+   },
+   "cases": {
+    "dsld": 183,
+    "fdc": 260,
+    "open": 256
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 266,
+    "fdc": 326
+   },
+   "cases": {
+    "dsld": 176,
+    "open": 256,
+    "fdc": 279
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 294,
+    "fdc": 361
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 297,
+    "fdc": 327
+   },
+   "cases": {
+    "fdc": 275,
+    "dsld": 179,
+    "open": 256
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 282,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 263,
+    "dsld": 174
+   },
+   "n": 693
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 282,
+    "fdc": 322
+   },
+   "cases": {
+    "fdc": 265,
+    "open": 256,
+    "dsld": 181
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 204,
+    "open": 284,
+    "fdc": 323
+   },
+   "cases": {
+    "dsld": 177,
+    "fdc": 271,
+    "open": 256
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 299,
+    "fdc": 358
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 279,
+    "fdc": 305
+   },
+   "cases": {
+    "fdc": 257,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 698
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 287,
+    "fdc": 340
+   },
+   "cases": {
+    "fdc": 278,
+    "open": 256,
+    "dsld": 170
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 278,
+    "fdc": 292
+   },
+   "cases": {
+    "fdc": 249,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 690
+  },
+  {
+   "candidates": {
+    "dsld": 216,
+    "open": 285,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 266
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 259,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 170,
+    "fdc": 283
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 290,
+    "fdc": 320
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 266,
+    "open": 256
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 274,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 267,
+    "open": 256
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 286,
+    "fdc": 311
+   },
+   "cases": {
+    "fdc": 259,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 700
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 278,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 282,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 247,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 245,
+    "fdc": 281
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 258,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 272,
+    "dsld": 185
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 266,
+    "fdc": 362
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 294
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 279,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 185
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 285,
+    "fdc": 357
+   },
+   "cases": {
+    "fdc": 289,
+    "dsld": 184,
+    "open": 256
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 298,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 271
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 270,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 289,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 274,
+    "fdc": 314
+   },
+   "cases": {
+    "fdc": 264,
+    "open": 256,
+    "dsld": 172
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 279,
+    "fdc": 302
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 260,
+    "dsld": 183
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 302,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 271,
+    "open": 256,
+    "dsld": 182
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 283,
+    "fdc": 321
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 270,
+    "open": 256
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 283,
+    "fdc": 348
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 287,
+    "dsld": 185
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 189,
+    "open": 286,
+    "fdc": 349
+   },
+   "cases": {
+    "dsld": 170,
+    "fdc": 286,
+    "open": 256
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 274,
+    "fdc": 331
+   },
+   "cases": {
+    "fdc": 268,
+    "dsld": 177,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 267,
+    "fdc": 309
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 177,
+    "fdc": 251
+   },
+   "n": 684
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 292,
+    "fdc": 352
+   },
+   "cases": {
+    "fdc": 288,
+    "dsld": 182,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 266,
+    "fdc": 336
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 285,
+    "dsld": 172
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 301,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 173
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 278,
+    "fdc": 343
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 293,
+    "dsld": 185
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 281,
+    "fdc": 330
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 274,
+    "open": 256
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 289,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 272,
+    "dsld": 179
+   },
+   "n": 707
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 284,
+    "fdc": 355
+   },
+   "cases": {
+    "dsld": 182,
+    "open": 256,
+    "fdc": 294
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 298,
+    "fdc": 353
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 270,
+    "fdc": 344
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 290,
+    "dsld": 185
+   },
+   "n": 731
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 284,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 267,
+    "dsld": 173
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 286,
+    "fdc": 333
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 287
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 292,
+    "fdc": 337
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 283,
+    "dsld": 174
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 282,
+    "fdc": 324
+   },
+   "cases": {
+    "fdc": 280,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 266,
+    "fdc": 345
+   },
+   "cases": {
+    "dsld": 184,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 291,
+    "fdc": 307
+   },
+   "cases": {
+    "fdc": 264,
+    "open": 256,
+    "dsld": 184
+   },
+   "n": 704
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 292,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 283,
+    "dsld": 177,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 278,
+    "fdc": 343
+   },
+   "cases": {
+    "dsld": 178,
+    "open": 256,
+    "fdc": 291
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 278,
+    "fdc": 354
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 291,
+    "dsld": 179
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 280,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 272,
+    "dsld": 181
+   },
+   "n": 709
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 300,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 276,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 191,
+    "open": 255,
+    "fdc": 348
+   },
+   "cases": {
+    "dsld": 175,
+    "fdc": 288,
+    "open": 254
+   },
+   "n": 717
+  },
+  {
+   "candidates": {
+    "dsld": 227,
+    "open": 271,
+    "fdc": 335
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 283,
+    "open": 256
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 278,
+    "fdc": 327
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 275,
+    "dsld": 174
+   },
+   "n": 705
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 279,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 171,
+    "fdc": 284
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 218,
+    "open": 282,
+    "fdc": 367
+   },
+   "cases": {
+    "fdc": 289,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 730
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 263,
+    "fdc": 332
+   },
+   "cases": {
+    "fdc": 285,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 726
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 299,
+    "fdc": 310
+   },
+   "cases": {
+    "fdc": 259,
+    "dsld": 184,
+    "open": 256
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 274,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 256,
+    "dsld": 172
+   },
+   "n": 684
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 280,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 265
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 294,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 287,
+    "open": 256
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 228,
+    "open": 276,
+    "fdc": 296
+   },
+   "cases": {
+    "fdc": 251,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 198,
+    "open": 280,
+    "fdc": 341
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 284,
+    "dsld": 184
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 219,
+    "open": 291,
+    "fdc": 337
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 277,
+    "open": 256
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 213,
+    "open": 271,
+    "fdc": 331
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 281
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 226,
+    "open": 277,
+    "fdc": 351
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 287
+   },
+   "n": 728
+  },
+  {
+   "candidates": {
+    "dsld": 192,
+    "open": 281,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 269,
+    "dsld": 172
+   },
+   "n": 697
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 272,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 272,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 713
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 295,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 291,
+    "dsld": 174
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 289,
+    "fdc": 325
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 262
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 264,
+    "fdc": 339
+   },
+   "cases": {
+    "dsld": 173,
+    "fdc": 272,
+    "open": 256
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 291,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 294,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 735
+  },
+  {
+   "candidates": {
+    "dsld": 202,
+    "open": 298,
+    "fdc": 349
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 179,
+    "fdc": 292
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 193,
+    "open": 287,
+    "fdc": 332
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 282,
+    "dsld": 173
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 197,
+    "open": 273,
+    "fdc": 324
+   },
+   "cases": {
+    "dsld": 171,
+    "fdc": 276,
+    "open": 256
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 276,
+    "fdc": 344
+   },
+   "cases": {
+    "fdc": 283,
+    "dsld": 184,
+    "open": 256
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 217,
+    "open": 304,
+    "fdc": 328
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 277
+   },
+   "n": 718
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 280,
+    "fdc": 330
+   },
+   "cases": {
+    "fdc": 272,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 294,
+    "fdc": 339
+   },
+   "cases": {
+    "fdc": 275,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 716
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 279,
+    "fdc": 333
+   },
+   "cases": {
+    "fdc": 284,
+    "open": 256,
+    "dsld": 171
+   },
+   "n": 711
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 311,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 293,
+    "open": 256,
+    "dsld": 176
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 282,
+    "fdc": 313
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 260
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 314,
+    "fdc": 328
+   },
+   "cases": {
+    "dsld": 172,
+    "open": 256,
+    "fdc": 266
+   },
+   "n": 694
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 284,
+    "fdc": 321
+   },
+   "cases": {
+    "fdc": 262,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 701
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 278,
+    "fdc": 328
+   },
+   "cases": {
+    "fdc": 284,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 723
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 293,
+    "fdc": 353
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 293,
+    "open": 256
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 194,
+    "open": 277,
+    "fdc": 329
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 279,
+    "dsld": 173
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 276,
+    "fdc": 337
+   },
+   "cases": {
+    "fdc": 271,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 300,
+    "fdc": 338
+   },
+   "cases": {
+    "dsld": 179,
+    "open": 256,
+    "fdc": 275
+   },
+   "n": 710
+  },
+  {
+   "candidates": {
+    "dsld": 199,
+    "open": 283,
+    "fdc": 348
+   },
+   "cases": {
+    "fdc": 293,
+    "open": 256,
+    "dsld": 183
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 211,
+    "open": 280,
+    "fdc": 318
+   },
+   "cases": {
+    "fdc": 258,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 699
+  },
+  {
+   "candidates": {
+    "dsld": 190,
+    "open": 284,
+    "fdc": 298
+   },
+   "cases": {
+    "fdc": 249,
+    "dsld": 173,
+    "open": 256
+   },
+   "n": 678
+  },
+  {
+   "candidates": {
+    "dsld": 207,
+    "open": 296,
+    "fdc": 341
+   },
+   "cases": {
+    "dsld": 184,
+    "open": 256,
+    "fdc": 281
+   },
+   "n": 721
+  },
+  {
+   "candidates": {
+    "dsld": 212,
+    "open": 300,
+    "fdc": 322
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 271
+   },
+   "n": 712
+  },
+  {
+   "candidates": {
+    "dsld": 215,
+    "open": 280,
+    "fdc": 324
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 274,
+    "dsld": 185
+   },
+   "n": 715
+  },
+  {
+   "candidates": {
+    "dsld": 209,
+    "open": 283,
+    "fdc": 372
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 182,
+    "fdc": 294
+   },
+   "n": 732
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 274,
+    "fdc": 345
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 292,
+    "dsld": 176
+   },
+   "n": 724
+  },
+  {
+   "candidates": {
+    "dsld": 210,
+    "open": 284,
+    "fdc": 361
+   },
+   "cases": {
+    "dsld": 184,
+    "fdc": 294,
+    "open": 256
+   },
+   "n": 734
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 287,
+    "fdc": 344
+   },
+   "cases": {
+    "dsld": 185,
+    "open": 256,
+    "fdc": 286
+   },
+   "n": 727
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 293,
+    "fdc": 339
+   },
+   "cases": {
+    "fdc": 279,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 720
+  },
+  {
+   "candidates": {
+    "dsld": 196,
+    "open": 304,
+    "fdc": 318
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 265,
+    "dsld": 175
+   },
+   "n": 696
+  },
+  {
+   "candidates": {
+    "dsld": 205,
+    "open": 293,
+    "fdc": 350
+   },
+   "cases": {
+    "fdc": 281,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 722
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 271,
+    "fdc": 345
+   },
+   "cases": {
+    "dsld": 183,
+    "open": 256,
+    "fdc": 290
+   },
+   "n": 729
+  },
+  {
+   "candidates": {
+    "dsld": 214,
+    "open": 270,
+    "fdc": 350
+   },
+   "cases": {
+    "dsld": 185,
+    "fdc": 292,
+    "open": 256
+   },
+   "n": 733
+  },
+  {
+   "candidates": {
+    "dsld": 201,
+    "open": 299,
+    "fdc": 361
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 175,
+    "fdc": 294
+   },
+   "n": 725
+  },
+  {
+   "candidates": {
+    "dsld": 221,
+    "open": 283,
+    "fdc": 326
+   },
+   "cases": {
+    "fdc": 267,
+    "dsld": 185,
+    "open": 256
+   },
+   "n": 708
+  },
+  {
+   "candidates": {
+    "dsld": 208,
+    "open": 276,
+    "fdc": 323
+   },
+   "cases": {
+    "fdc": 265,
+    "open": 256,
+    "dsld": 185
+   },
+   "n": 706
+  },
+  {
+   "candidates": {
+    "dsld": 195,
+    "open": 298,
+    "fdc": 292
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 172,
+    "fdc": 238
+   },
+   "n": 666
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 275,
+    "fdc": 323
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 175,
+    "fdc": 261
+   },
+   "n": 692
+  },
+  {
+   "candidates": {
+    "dsld": 184,
+    "open": 265,
+    "fdc": 346
+   },
+   "cases": {
+    "fdc": 294,
+    "dsld": 164,
+    "open": 256
+   },
+   "n": 714
+  },
+  {
+   "candidates": {
+    "dsld": 206,
+    "open": 284,
+    "fdc": 315
+   },
+   "cases": {
+    "open": 256,
+    "dsld": 185,
+    "fdc": 262
+   },
+   "n": 703
+  },
+  {
+   "candidates": {
+    "dsld": 200,
+    "open": 270,
+    "fdc": 303
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 270,
+    "dsld": 176
+   },
+   "n": 702
+  },
+  {
+   "candidates": {
+    "dsld": 203,
+    "open": 301,
+    "fdc": 326
+   },
+   "cases": {
+    "open": 256,
+    "fdc": 276,
+    "dsld": 180
+   },
+   "n": 712
+  }
+ ]
+}

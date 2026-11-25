@@ -1,0 +1,26 @@
+{
+"stage": "base-eval",
+"model": "qwen3.5-9b",
+"n_items": 193,
+"n_ok": 193,
+"n_errors": 0,
+"rungs": [
+32768
+],
+"by_rung": {
+"32768": {
+"n": 193,
+"parse_ok_rate": 0.9637,
+"loop_rate": 0.0259,
+"cap_hit_rate": 0.0363,
+"mean_think_tokens": 1490.64,
+"natural_finish_rate": 0.9637
+}
+},
+"wall_s": 1282.43,
+"throughput_items_per_h": 541.78,
+"mean_answer_requests": 1,
+"n_expected": 193,
+"n_missing": 0,
+"run_errors": 0
+}

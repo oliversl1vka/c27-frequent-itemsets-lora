@@ -1,0 +1,17 @@
+# D005 — rulings on GATE-0, spec v1, tokens and evaluator isolation (2026-10-25 ~01:45 Prague)
+Decided by Research under Oliver's 2026-10-25 standing order (relayed by the orchestrating session at 01:44).
+Oliver may veto within 24 h (§8). Evidence paths listed per item.
+
+| ID | Ruling | Rationale | Status / evidence |
+|---|---|---|---|
+| G0-1 | GATE-0 approved in principle: run `assign-split` and the gate's vault dispatches, fail-closed on every pre-approved criterion. | Standing order. | **Not executed — fail-closed, three independent blockers:** (a) `assign-split` is a **vault** workflow; probe 9c shows `CTL_DISPATCH_TOKEN` gets 404 on c27-vault repo, workflows and dispatch, and §7.1/Δ19 make the vault dispatchable only from Oliver's own login. No credential available to Research can dispatch it, and Research will not use Oliver's credentials. (b) §3.4 step 3 puts H1a (licence audit H1a-L4, C26 blocklist and near-copy list, near-miss review) before `assign-split`; these are not complete. (c) The §3.6 P-acq size gate fails for the open stratum and is at risk for DSLD (item SP-1). |
+| SP-1 | Spec v1 for DSLD/FDC: brand rule unchanged; union partition; giant family TRAIN-only (D004 as written). | Conservative: over-merging cannot leak. | Done. §3.6 check below. |
+| SP-2 | §3.6 size check (P-acq), on the union partitions, before C26 purge, person-level removal and H1a-L4: | Required by ruling SP-1. | evidence/families/pool_dsld_fdc.json, pool_open.json |
+|  | Open (OpenML+UCI): 397 non-giant non-pilot families (429 components incl. 30 giants). TEST alone needs 400 open families (300/300/400 cell split, §3.5), DEV/DEV2/PILOT/RESERVE need more. **FAIL** for the open stratum. |  |  |
+|  | DSLD: families that contain DSLD records, are non-giant and have ≥5 records (a transaction or attribute case needs 5–15 products of one family): 362 (≥3: 605). TEST needs 300 DSLD families plus DEV/DEV2 mirrors (~90 each at the 300/1000 share) → ≈480+ before RESERVE. **FAIL (expected)**, before the C26 purge and the same-category constraint, which only lower it. |  |  |
+|  | FDC: 2,522 non-giant families with ≥5 records. **PASS**. |  |  |
+|  | Total ≥5-record DSLD/FDC families 2,843 + open 397 = 3,240 ≥ 2,950 nominal, but the fixed source composition cannot be met. Per §3.5/§3.6 this is a **P-acq escalation to Oliver (D-21)**; the rule is **not** loosened. |  |  |
+|  | TRAIN note: 616,904 of 670,238 DSLD/FDC records sit in one giant family; under the §3.5 per-family cap (12) it needs the §3.3 "per-brand cap" to be usable for TRAIN. Defining that cap is a spec v1 item for Oliver. |  |  |
+| TOK-1 | GH_OPS_TOKEN: Oliver regenerates it (scope c27-ops). Until then nothing depends on it. | Δ17. | Hub supervisor stays without ops credential; no lane uses it. |
+| EV-1 | Evaluators A and B stay HELD. Cursor offers only account-wide ("All repositories") secrets (Δ16, T55). A compliant design is in plan v4.2 Δ20. | Fail closed. | No evaluator launched. |
+| TOK-2 | a66/a84 revocation waits until HUB_API_TOKEN is verified. | Avoid losing the only working Hub credential. | **Verification not possible programmatically now:** c27-ctl has exactly one workflow (`probe-noop.yml`, runs 40010847573, 40137199070); no Hub status workflow exists, and `CTL_DISPATCH_TOKEN` has no contents permission (403) to add one. A read-only workflow draft is in hub/ctl_hub_status_check.yml for Oliver to add to c27-ctl; after he commits it, Research dispatches it with CTL_DISPATCH_TOKEN. |

@@ -1,0 +1,149 @@
+{
+ "kind": "C27_D076_E1_SCORES",
+ "runs": {
+  "E1_s1": "E1_s1_20261110_134315",
+  "S6_s1": "S6_s1_20261110_105246"
+ },
+ "exact_all_mean": {
+  "E1_s1": 0.5647668393782384,
+  "S6_s1": 0.47668393782383417,
+  "base": 0.6424870466321243
+ },
+ "primary_E1_vs_S6": {
+  "n": 193,
+  "mean_a": 0.5647668393782384,
+  "mean_b": 0.47668393782383417,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.08808290155440414,
+   "p": 0.0033499665003349968,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.5647668393782384,
+   "mean_b": 0.47668393782383417,
+   "ci95": {
+    "point": 0.08808290155440414,
+    "lo": 0.031088082901554404,
+    "hi": 0.14507772020725387,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.08808290155440414,
+    "lo": 0.04145077720207254,
+    "hi": 0.13989637305699482,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 26,
+  "discordant_b_only": 9
+ },
+ "secondary_E1_vs_base": {
+  "n": 193,
+  "mean_a": 0.5647668393782384,
+  "mean_b": 0.6424870466321243,
+  "contrast": {
+   "n": 193,
+   "estimate": -0.07772020725388601,
+   "p": 0.968820311796882,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.5647668393782384,
+   "mean_b": 0.6424870466321243,
+   "ci95": {
+    "point": -0.07772020725388601,
+    "lo": -0.15544041450777202,
+    "hi": 0.0,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": -0.07772020725388601,
+    "lo": -0.13989637305699482,
+    "hi": -0.015544041450777202,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 30,
+  "discordant_b_only": 45
+ },
+ "sensitivity_D065": {
+  "n_excluded": 27,
+  "E1_vs_S6": {
+   "n": 166,
+   "mean_a": 0.6144578313253012,
+   "mean_b": 0.5301204819277109,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.08433734939759036,
+    "p": 0.004879951200487995,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.6144578313253012,
+    "mean_b": 0.5301204819277109,
+    "ci95": {
+     "point": 0.08433734939759036,
+     "lo": 0.030120481927710843,
+     "hi": 0.14457831325301204,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.08433734939759036,
+     "lo": 0.03614457831325301,
+     "hi": 0.13253012048192772,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 20,
+   "discordant_b_only": 6
+  },
+  "E1_vs_base": {
+   "n": 166,
+   "mean_a": 0.6144578313253012,
+   "mean_b": 0.6566265060240963,
+   "contrast": {
+    "n": 166,
+    "estimate": -0.04216867469879518,
+    "p": 0.8401115988840112,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.6144578313253012,
+    "mean_b": 0.6566265060240963,
+    "ci95": {
+     "point": -0.04216867469879518,
+     "lo": -0.12650602409638553,
+     "hi": 0.04216867469879518,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": -0.04216867469879518,
+     "lo": -0.1144578313253012,
+     "hi": 0.024096385542168676,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 29,
+   "discordant_b_only": 36
+  }
+ },
+ "pins": {
+  "parent_sha256": "35117a0df58c42f7c7d414b374009931a234f882f29c5742ca90c6debfef02db",
+  "pool_sha256": "f9b130b44dcb6a45d6a2cf74d91cf307bfdf2b1633acae0ff24715e364f540f8",
+  "mix_sha256": "516aea3dd5a1284c499fc0ea13b7d4e7cbc859680df1ad8f9d77b785d6c82c5b",
+  "train_real_sha256": "5cd9337ec4c07efcded3710d3aac62095a776e314c17faa757dc23c20d64bb08",
+  "max_len": 24576,
+  "lr": 0.0002,
+  "baseline": "S6"
+ },
+ "note": "Exploratory post-plan A/B (D011-76), not a star arm and not R* selection. Primary E1-S6 is one factor (lr 2e-4 vs 1e-4) on the same pinned S6 mix, trace_v1, 4k, 2 epochs, seed 1. The first-arm choice is outcome-aware: made after S5 and S6 DEV scores were seen (S5-RT +4.1 pp, 95% CI included 0; S6 still 16.6 pp below base). CIs cover case sampling only, not training-seed variance. Eight synthetic mix rows exceed RT inferred max_len 4729 and are kept under max_len 24576 (same disclosure as S6; pins unchanged). Not token-matched. No TEST."
+}

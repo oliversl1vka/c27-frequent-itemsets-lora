@@ -1,0 +1,63 @@
+diff --git a/hub/train_real.py b/hub/train_real.py
+index 1bc56aa..07880d2 100644
+--- a/hub/train_real.py
++++ b/hub/train_real.py
+@@ -28,6 +28,9 @@ ARMS = {
+     # D011-82 exploratory steps-matched control: identical E6 16k/20% mix pin, only epochs 2→4
+     # (expected ~924 steps vs E6's 462 / E7's 928). Not 4 epochs on E7, and not a new mix.
+     "E4": {"n_examples": 16000, "lr": 2e-4, "synthetic_frac": 0.20, "epochs": 4},
++    # D011-84 exploratory: identical E6/E4 16k/20% mix pin, only epochs 4→6
++    # (expected ~1387 steps vs E4's 925 / E6's 462). Not 6 epochs on E7, and not a new mix.
++    "E8": {"n_examples": 16000, "lr": 2e-4, "synthetic_frac": 0.20, "epochs": 6},
+     # D011-67 owner-approved trace-format PILOT (Oliver t147u): R0 recipe exactly; data must be the derived trace_v1 render
+     # of R0-s1's selection. Not a registered star arm; never replaces R0/S3 results.
+     "RT": {"n_examples": 4000, "lr": 1e-4, "synthetic_frac": 0.0, "epochs": 2},
+@@ -187,6 +190,10 @@ def validate_arm_seed(arm, seed, allow_extra_seed):
+         if seed not in (1, 2):
+             print("REFUSE: E4 seed must be 1 (D011-82) or 2 (D011-83)", flush=True)
+             sys.exit(1)
++    elif arm == "E8":
++        if seed != 1:
++            print("REFUSE: E8 seed must be 1 (D011-84); seed 2 is not registered", flush=True)
++            sys.exit(1)
+     elif arm not in ("RT", "R0M") and seed != 1 and not allow_extra_seed:
+         print(f"REFUSE: {arm} seed must be 1 (use --allow-extra-seed)", flush=True)
+         sys.exit(1)
+@@ -620,7 +627,7 @@ RT_KIND = "C27_TRAIN_RENDER_DERIVED_TRACE_V1"
+ def arm_data_kind_ok(arm, data_path):
+     """D011-67/70/72: RT, S3, and S5 must train on a derived trace_v1 render
+     (RT_KIND + parent sha + own G3 PASS). S5 reuses the existing RT 4000-row render
+-    (arm_note must not be S3). S6 and exploratory E1/E2/E6/E7/E4 are handled by the S6-family
++    (arm_note must not be S3). S6 and exploratory E1/E2/E6/E7/E4/E8 are handled by the S6-family
+     mix hook after plan-G2 (parent --data, not arm_data_kind_ok). Every other arm
+     must NOT use the derived kind."""
+     try:
+@@ -782,6 +789,19 @@ def prepare_dataset(args, arm_spec, data_sha, all_rows):
+         if os.environ.get("C27_S6_MIX_SHA256") != E6_MIX_SHA:
+             print("REFUSE: E4 requires C27_S6_MIX_SHA256 to be the E6 16k mix sha", flush=True)
+             sys.exit(1)
++    # E8 continues the duration axis: identical E6/E4 16k mix/lr/synth, epochs=6 only.
++    if args.arm == "E8":
++        e6 = ARMS["E6"]
++        if (arm_spec["lr"] != e6["lr"]
++            or arm_spec["synthetic_frac"] != e6["synthetic_frac"]
++            or arm_spec["n_examples"] != 16000
++            or arm_spec["epochs"] != 6):
++            print("REFUSE: E8 must match E6 lr/synth/n=16000 with epochs=6", flush=True)
++            sys.exit(1)
++        E6_MIX_SHA = "24db62643c960dc2d5ead74c3e7ef1c7adc738bd060f3a985882c44ec8d96cdd"
++        if os.environ.get("C27_S6_MIX_SHA256") != E6_MIX_SHA:
++            print("REFUSE: E8 requires C27_S6_MIX_SHA256 to be the E6 16k mix sha", flush=True)
++            sys.exit(1)
+     selected = select_examples(all_rows, arm_spec["n_examples"], data_sha)
+     if arm_spec["synthetic_frac"] > 0:
+         syn_path = os.environ.get("C27_SYNTHETIC_DATA")
+@@ -794,7 +814,7 @@ def prepare_dataset(args, arm_spec, data_sha, all_rows):
+             selected, data_sha, syn_rows,
+             n=arm_spec["n_examples"], synthetic_frac=arm_spec["synthetic_frac"],
+         )
+-        # C27_S6_MIX_SHA256 is the arm's expected mix sha (S6/E1 4k, E2 8k, E6/E4 16k, or E7 32k), not S6-only.
++        # C27_S6_MIX_SHA256 is the arm's expected mix sha (S6/E1 4k, E2 8k, E6/E4/E8 16k, or E7 32k), not S6-only.
+         selected = finalize_s6_mix(selected)
+     ordered = order_examples(selected, args.seed)
+     tok = get_tokenizer()

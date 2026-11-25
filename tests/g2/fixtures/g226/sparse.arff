@@ -1,0 +1,7 @@
+@relation sparse
+@attribute a numeric
+@attribute b numeric
+@attribute c numeric
+@data
+{0 1.5, 2 3}
+{1 2, 2 4}

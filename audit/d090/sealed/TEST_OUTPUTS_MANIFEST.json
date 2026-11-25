@@ -1,0 +1,55 @@
+{
+ "cipher_sha256": "adc2c180a1124eb7f3fe9ba42cea13903918ac0875200fc053249f0e35c904d0",
+ "kind": "C27_D090_SEALED_TEST_OUTPUTS",
+ "raw_file_counts": {
+  "E4_s1": 735,
+  "E4_s2": 735,
+  "base": 735
+ },
+ "recipient": "vault (manifests/vault_age_recipient.txt, sha d0603049)",
+ "summaries_numeric_only": {
+  "E4_s1": {
+   "model": "qwen3.5-9b",
+   "n_errors": 0,
+   "n_expected": 735,
+   "n_items": 735,
+   "n_missing": 0,
+   "n_ok": 735,
+   "run_errors": 0,
+   "rungs": [
+    32768
+   ],
+   "throughput_items_per_h": 1919.9,
+   "wall_s": 1378.19
+  },
+  "E4_s2": {
+   "model": "qwen3.5-9b",
+   "n_errors": 0,
+   "n_expected": 735,
+   "n_items": 735,
+   "n_missing": 0,
+   "n_ok": 735,
+   "run_errors": 0,
+   "rungs": [
+    32768
+   ],
+   "throughput_items_per_h": 2072.03,
+   "wall_s": 1277.01
+  },
+  "base": {
+   "model": "qwen3.5-9b",
+   "n_errors": 0,
+   "n_expected": 735,
+   "n_items": 735,
+   "n_missing": 0,
+   "n_ok": 735,
+   "run_errors": 0,
+   "rungs": [
+    32768
+   ],
+   "throughput_items_per_h": 166.07,
+   "wall_s": 15933.5
+  }
+ },
+ "tar_plain_sha256": "551de86f329a21e0b2f1257c85b1ce8eac5f50031aa0e6ec67695191256fc1fd"
+}

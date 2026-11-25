@@ -1,0 +1,1190 @@
+[
+ {
+  "record_id": "openml:10",
+  "family_id": "openml:10",
+  "creator": "institute of oncology ljubljana",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:1472",
+  "family_id": "openml:1472",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:1486",
+  "family_id": "openml:1486",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:164",
+  "family_id": "openml:164",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:23381",
+  "family_id": "openml:23381",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:301",
+  "family_id": "openml:301",
+  "creator": "kun zhang; wei fan; xiaojing yuan",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:313",
+  "family_id": "openml:313",
+  "creator": "infra-red astronomy satellite project database",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:4",
+  "family_id": "openml:4",
+  "creator": "collective bargaining review of labour canada",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:40966",
+  "family_id": "openml:40966",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:40978",
+  "family_id": "openml:40978",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:40985",
+  "family_id": "openml:40985",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:4153",
+  "family_id": "openml:4153",
+  "creator": "davide anguita; jorge l. reyes-ortiz; luca oneto and xavier parra",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:42",
+  "family_id": "openml:42",
+  "creator": "r.l. chilausky; r.s. michalski",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:42365",
+  "family_id": "openml:42365",
+  "creator": "cigdem inan aci; mehmet fatih akay",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:42901",
+  "family_id": "openml:42901",
+  "creator": "amir ali; muhammad zain amin",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:44069",
+  "family_id": "openml:44069",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:45282",
+  "family_id": "openml:45282",
+  "creator": "s. h. muhammad, i. abdulmumin, a. a. ayele, n. ousidhoum, d. i. adelani, s. m. yimam, i. s. ahmad, et al.",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:45569",
+  "family_id": "openml:45569",
+  "creator": "debayan banerjee, sushil awale, chris biemann, ricardo usbeck",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:46292",
+  "family_id": "openml:46292",
+  "creator": "ulrich,karl",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:46958",
+  "family_id": "openml:46958",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:46969",
+  "family_id": "openml:46969",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:48",
+  "family_id": "openml:48",
+  "creator": "wei-yin loh",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:62",
+  "family_id": "openml:62",
+  "creator": "richard s. forsyth",
+  "fetch_error": null
+ },
+ {
+  "record_id": "openml:7",
+  "family_id": "openml:7",
+  "creator": "professor jergen at baylor college of medicine",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:100",
+  "family_id": "openml:48",
+  "creator": "wei-yin loh",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1031",
+  "family_id": "uci:1031",
+  "creator": "ana i. pereira; beatriz flamia azevedo; florbela p. fernandes; m. fátima pacheco",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1081",
+  "family_id": "uci:1081",
+  "creator": "fengchun tian; leilei zhao; siyuan deng",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1091",
+  "family_id": "uci:1091",
+  "creator": "nguyen huu tiep",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1101",
+  "family_id": "uci:1101",
+  "creator": "muhammad emad-ud-din",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1104",
+  "family_id": "uci:1104",
+  "creator": "xiaojie huang",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:111",
+  "family_id": "openml:62",
+  "creator": "richard forsyth",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1134",
+  "family_id": "uci:1134",
+  "creator": "najmusseher .; nizar  banu p k",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:1186",
+  "family_id": "uci:1186",
+  "creator": "muthukumaran subramaniyan",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:119",
+  "family_id": "uci:119",
+  "creator": "michael ortega-binderberger",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:128",
+  "family_id": "uci:128",
+  "creator": "jun toyama; masaru shimbo; mineichi kudo",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:129",
+  "family_id": "uci:129",
+  "creator": "ismail parsa",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:130",
+  "family_id": "uci:130",
+  "creator": "andreas prodromidis; philip chan; salvatore stolfo; wei fan; wenke lee",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:138",
+  "family_id": "uci:138",
+  "creator": "luis camarinha-matos; luis lopes",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:148",
+  "family_id": "uci:148",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:156",
+  "family_id": "uci:156",
+  "creator": "jon hutchins",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:157",
+  "family_id": "uci:156",
+  "creator": "jon hutchins",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:167",
+  "family_id": "uci:167",
+  "creator": "asa ben-hur; gideon dror; isabelle guyon; steve gunn",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:170",
+  "family_id": "uci:170",
+  "creator": "asa ben-hur; gideon dror; isabelle guyon; steve gunn",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:171",
+  "family_id": "uci:171",
+  "creator": "isabelle guyon",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:172",
+  "family_id": "openml:301",
+  "creator": "kun zhang; wei fan; xiaojing yuan",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:178",
+  "family_id": "uci:178",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:182",
+  "family_id": "uci:182",
+  "creator": "i-cheng yeh",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:199",
+  "family_id": "uci:199",
+  "creator": "byron roe",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:212",
+  "family_id": "uci:212",
+  "creator": "ajalmar neto; guilherme barreto",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:217",
+  "family_id": "uci:130",
+  "creator": "zhi liu",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:220",
+  "family_id": "uci:220",
+  "creator": "muhammad naeem; sohail asghar",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:221",
+  "family_id": "uci:221",
+  "creator": "muhammad naeem; sohail asghar",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:224",
+  "family_id": "uci:224",
+  "creator": "alexander vergara",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:228",
+  "family_id": "uci:228",
+  "creator": "jos hidalgo; tiago almeida",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:232",
+  "family_id": "uci:232",
+  "creator": "juan serna; rafael medelln",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:233",
+  "family_id": "uci:233",
+  "creator": "elias oliveira; patrick ciarelli",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:235",
+  "family_id": "uci:235",
+  "creator": "alice berard; georges hebrail",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:236",
+  "family_id": "uci:236",
+  "creator": "jerzy niewczas; magorzata charytanowicz; piotr kowalski; piotr kulczycki; szymon lukasik",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:242",
+  "family_id": "openml:1472",
+  "creator": "angeliki xifara; athanasios tsanas",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:243",
+  "family_id": "uci:243",
+  "creator": "a. versluis; j. gerritsma; r. onnink",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:245",
+  "family_id": "uci:245",
+  "creator": "daniel roggen; jeff hausdorff; meir plotnik",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:247",
+  "family_id": "uci:247",
+  "creator": "oguz akbilgic",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:252",
+  "family_id": "uci:252",
+  "creator": "d. d.; d. domyancic; d. ivanova; d. lucas; j. tannahill; r. klein; s. brandon; y. zhang",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:257",
+  "family_id": "uci:257",
+  "creator": "hamdi kahraman; ilhami colak; seref sagiroglu",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:264",
+  "family_id": "uci:264",
+  "creator": "oliver roesler",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:265",
+  "family_id": "uci:265",
+  "creator": "prashant rana",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:270",
+  "family_id": "uci:270",
+  "creator": "alexander vergara",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:271",
+  "family_id": "uci:271",
+  "creator": "francisco ordez",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:274",
+  "family_id": "uci:274",
+  "creator": "francisco zamora-martinez; pablo romeu-guallart",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:285",
+  "family_id": "uci:285",
+  "creator": "brian johnson",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:288",
+  "family_id": "uci:288",
+  "creator": "andr maral; pedro silva",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:29",
+  "family_id": "uci:29",
+  "creator": "jacob feldmesser",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:290",
+  "family_id": "openml:40985",
+  "creator": "k.kalyani k.kalyani",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:291",
+  "family_id": "uci:291",
+  "creator": "d. pope; michael marcolini; thomas brooks",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:294",
+  "family_id": "uci:294",
+  "creator": "heysem kaya; pnar tfekci",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:299",
+  "family_id": "uci:299",
+  "creator": "thomas weber",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:300",
+  "family_id": "uci:300",
+  "creator": "aniket morankar; ernest fokoue; shruti jauhari",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:302",
+  "family_id": "uci:302",
+  "creator": "priscilla wagner; renata madeo; sarajane peres",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:304",
+  "family_id": "uci:304",
+  "creator": "krisztian buza",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:308",
+  "family_id": "uci:308",
+  "creator": "andrey ziyatdinov; jordi fonollosa",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:309",
+  "family_id": "uci:309",
+  "creator": "jordi fonollosa",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:310",
+  "family_id": "uci:310",
+  "creator": "adolfo martnez-us; joan avariento; joaqun torres-sospedra; raul montoliu; tomar arnau",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:315",
+  "family_id": "uci:315",
+  "creator": "fang zhou",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:316",
+  "family_id": "uci:316",
+  "creator": "alessandro ghio; andrea coraddu; davide anguita; luca oneto; massimo figari; stefano savio",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:317",
+  "family_id": "uci:317",
+  "creator": "felipe barbosa; fernando freitas; sarajane peres",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:324",
+  "family_id": "uci:324",
+  "creator": "mehmet vurka",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:328",
+  "family_id": "uci:328",
+  "creator": "d. lucas",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:330",
+  "family_id": "uci:330",
+  "creator": "thorsteinn rgnvaldsson",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:332",
+  "family_id": "uci:332",
+  "creator": "kelwin fernandes; paulo cortez; pedro sernadela; pedro vinagre",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:333",
+  "family_id": "uci:333",
+  "creator": "brian johnson",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:339",
+  "family_id": "uci:339",
+  "creator": "j. j.; joao mendes-moreira; l. l.; luis moreira-matias; michel ferreira",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:341",
+  "family_id": "openml:4153",
+  "creator": "davide anguita; jorge reyes-ortiz; luca oneto; xavier parra",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:342",
+  "family_id": "openml:40966",
+  "creator": "clara higuera; katheleen gardiner; krzysztof cios",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:343",
+  "family_id": "uci:343",
+  "creator": "david rambla; joaqun huerta; joaqun torres-sospedra; oscar belmonte; raul montoliu",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:348",
+  "family_id": "uci:348",
+  "creator": "alessio micheli; claudio gallicchio; davide bacciu; paolo barsocchi; stefano chessa",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:352",
+  "family_id": "uci:352",
+  "creator": "daqing chen",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:361",
+  "family_id": "uci:361",
+  "creator": "jordi fonollosa",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:362",
+  "family_id": "uci:362",
+  "creator": "flavia huerta; ramon huerta",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:366",
+  "family_id": "uci:366",
+  "creator": "alessio micheli; claudio gallicchio; filippo palumbo; rita pucci",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:367",
+  "family_id": "uci:367",
+  "creator": "stephen tridgell",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:369",
+  "family_id": "uci:369",
+  "creator": "reza rawassizadeh",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:372",
+  "family_id": "uci:372",
+  "creator": "robert lyon",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:374",
+  "family_id": "uci:374",
+  "creator": "luis candanedo",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:378",
+  "family_id": "uci:378",
+  "creator": "antonio lpez; aura hernndez-sabat; katerine diaz-chito",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:390",
+  "family_id": "uci:390",
+  "creator": "i-cheng yeh",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:391",
+  "family_id": "uci:391",
+  "creator": "a. gardner; j. kanno; r. selmic",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:396",
+  "family_id": "uci:396",
+  "creator": "james tan",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:400",
+  "family_id": "uci:400",
+  "creator": "brian johnson",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:402",
+  "family_id": "uci:402",
+  "creator": "judit tams; zsolt tth",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:405",
+  "family_id": "uci:391",
+  "creator": "a. gardner; j. kanno; r. selmic",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:406",
+  "family_id": "uci:406",
+  "creator": "eduardo nakamura; juan colonna; marcelo gordo; marco cristo",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:408",
+  "family_id": "uci:408",
+  "creator": "daniel pizarro; pablo mesejo",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:414",
+  "family_id": "uci:414",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:416",
+  "family_id": "uci:416",
+  "creator": "shan-hung wu",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:421",
+  "family_id": "uci:421",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:422",
+  "family_id": "uci:422",
+  "creator": "rajen bhatt",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:423",
+  "family_id": "uci:423",
+  "creator": "adelia simao; armando carvalho; miriam santos; pedro abreu; pedro garcia-laencina",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:433",
+  "family_id": "uci:433",
+  "creator": "craig marshall; kojo gyamfi",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:435",
+  "family_id": "uci:435",
+  "creator": "ala al-fuqaha; mehdi mohammadi",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:442",
+  "family_id": "uci:442",
+  "creator": "asaf; asaf shabtai; dominik breitenbacher; michael bohadana; yael mathov; yair meidan; yisroel mirsky",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:447",
+  "family_id": "uci:447",
+  "creator": "andreas schtze; eliseo pignanelli; nikolai helwig",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:449",
+  "family_id": "openml:42365",
+  "creator": "mehmet akay",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:450",
+  "family_id": "uci:130",
+  "creator": "mariette awad; yara rizk",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:452",
+  "family_id": "uci:452",
+  "creator": "christos anagnostopoulos",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:453",
+  "family_id": "uci:453",
+  "creator": "gianni d'angelo",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:456",
+  "family_id": "uci:130",
+  "creator": "hussein mouzannar; mariette awad; yara rizk",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:457",
+  "family_id": "uci:457",
+  "creator": "m. aceves-fernandez",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:459",
+  "family_id": "uci:459",
+  "creator": "alessandra freca; claudio stefano; francesco fontanella; marilena maniaci",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:463",
+  "family_id": "uci:463",
+  "creator": "ahmad aseeri; mohammed alkatheiri; yu zhuang",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:472",
+  "family_id": "openml:42901",
+  "creator": "amir ali; muhammad amin",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:475",
+  "family_id": "uci:475",
+  "creator": "nishtha hooda",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:480",
+  "family_id": "uci:480",
+  "creator": "mohamed alhajri; nazar ali; raed shubair",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:483",
+  "family_id": "uci:483",
+  "creator": "andrea martiniano; renato sassi; ricardo ferreira",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:484",
+  "family_id": "uci:484",
+  "creator": "shini renjith",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:485",
+  "family_id": "uci:485",
+  "creator": "shini renjith",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:496",
+  "family_id": "uci:496",
+  "creator": "m. adak; nejat yumusak; peter lieberzeit; purim jarujamrus",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:498",
+  "family_id": "uci:498",
+  "creator": "claudio amaral; marcelo fantinato; sarajane peres",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:501",
+  "family_id": "uci:501",
+  "creator": "song chen",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:504",
+  "family_id": "uci:504",
+  "creator": "davide ballabio; matteo cassotti; roberto todeschini; viviana consonni",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:505",
+  "family_id": "uci:505",
+  "creator": "davide ballabio; matteo cassotti; roberto todeschini; viviana consonni",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:508",
+  "family_id": "uci:508",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:509",
+  "family_id": "uci:508",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:51",
+  "family_id": "openml:40978",
+  "creator": "nicholas kushmerick",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:510",
+  "family_id": "uci:510",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:511",
+  "family_id": "uci:511",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:514",
+  "family_id": "uci:514",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:518",
+  "family_id": "uci:518",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:52",
+  "family_id": "uci:52",
+  "creator": "k. baker; l. hutton; s. wing; v. sigillito",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:528",
+  "family_id": "uci:528",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:535",
+  "family_id": "uci:535",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:536",
+  "family_id": "uci:536",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:54",
+  "family_id": "uci:54",
+  "creator": "mark fanty; ron cole",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:545",
+  "family_id": "uci:545",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:547",
+  "family_id": "uci:547",
+  "creator": "faroudja abid",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:551",
+  "family_id": "uci:551",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:552",
+  "family_id": "uci:552",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:56",
+  "family_id": "openml:4",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:562",
+  "family_id": "uci:562",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:60",
+  "family_id": "uci:60",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:607",
+  "family_id": "uci:607",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:63",
+  "family_id": "openml:10",
+  "creator": "m. soklic; m. zwitter",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:64",
+  "family_id": "uci:64",
+  "creator": "a. giordana; f. bergadano; l. saitta",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:692",
+  "family_id": "uci:692",
+  "creator": "alexander  ogren; chiara daraio; cynthia rudin; l. catherine brinson; mary bastawrous; zhi chen",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:7",
+  "family_id": "openml:7",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:713",
+  "family_id": "uci:713",
+  "creator": "ann-katrin fleck; elaheh ordoni; jakob bach",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:715",
+  "family_id": "uci:715",
+  "creator": "abhilash singh",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:722",
+  "family_id": "openml:46969",
+  "creator": "akshay mathur",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:732",
+  "family_id": "uci:732",
+  "creator": "francesco fontanella",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:748",
+  "family_id": "uci:748",
+  "creator": "fatih rahim; mehmet tardu",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:750",
+  "family_id": "uci:750",
+  "creator": "enrico gandini",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:755",
+  "family_id": "uci:755",
+  "creator": "abdullah alsahly",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:760",
+  "family_id": "uci:760",
+  "creator": "elizabeth hsiao-wecksler; nathaniel helwig",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:763",
+  "family_id": "uci:763",
+  "creator": "hamdi tolga kahraman",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:791",
+  "family_id": "uci:791",
+  "creator": "bruno veloso; joao gama; narjes davari; rita ribeiro",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:799",
+  "family_id": "uci:799",
+  "creator": "alexandre perera; daniel marín; daniel marín lópez; jordi fonollosa; joshua llano; zouhair haddi",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:8",
+  "family_id": "openml:7",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:80",
+  "family_id": "uci:80",
+  "creator": "c. kaynak; e. alpaydin",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:813",
+  "family_id": "uci:813",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:844",
+  "family_id": "uci:844",
+  "creator": "abhilash singh; cheng-chi lee; jaiprakash nagar; sandeep sharma; vaibhav kotiyal",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:845",
+  "family_id": "uci:844",
+  "creator": "bharathi raja; john p.; r. priyadharshini; v. muralidaran",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:846",
+  "family_id": "uci:846",
+  "creator": "arnaldo rabello de aguiar vallim filho; gustavo scalabrini sampaio; leandro augusto da silva; leilton santos de silva",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:849",
+  "family_id": "uci:849",
+  "creator": "abdelaaziz el hibaoui; abdulwahed salam",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:850",
+  "family_id": "uci:850",
+  "creator": "i̇̇lkay çinar; murat koklu; sakir tasdemir",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:851",
+  "family_id": "uci:851",
+  "creator": "changsun shin; sathishkumar v e; yongyun cho",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:855",
+  "family_id": "uci:813",
+  "creator": "dhruba k. bhattacharyya; parthajit borah",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:858",
+  "family_id": "uci:858",
+  "creator": "romain mathonat",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:864",
+  "family_id": "uci:864",
+  "creator": "adarsh pal singh; sachin chaudhari",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:87",
+  "family_id": "openml:46292",
+  "creator": "karl ulrich",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:879",
+  "family_id": "uci:879",
+  "creator": "ghassan bati",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:88",
+  "family_id": "uci:88",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:882",
+  "family_id": "uci:882",
+  "creator": "bradley alexander; markus wagner; mehdi neshat; nataliia sergiienko",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:90",
+  "family_id": "openml:42",
+  "creator": "r.l. chilausky; r.s. michalski",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:91",
+  "family_id": "openml:42",
+  "creator": "r. michalski",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:913",
+  "family_id": "uci:913",
+  "creator": "alan  mario zuffo; bruno  rodrigues de oliveira",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:92",
+  "family_id": "uci:92",
+  "creator": "david draper",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:93",
+  "family_id": "openml:313",
+  "creator": null,
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:97",
+  "family_id": "uci:97",
+  "creator": "iosune uriz; marta domingo",
+  "fetch_error": null
+ },
+ {
+  "record_id": "uci:990",
+  "family_id": "uci:990",
+  "creator": "swee chuan tan",
+  "fetch_error": null
+ }
+]

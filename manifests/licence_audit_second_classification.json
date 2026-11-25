@@ -1,0 +1,4324 @@
+{
+ "auditor_model": "Claude Opus 5.5 (claude-opus-5-5)",
+ "method": "Blind second classification from manifests/licence_audit_input_blind.json only. All 486 unique upstream_url pages fetched read-only on 2026-10-25 (HTTP 200; doi.org links followed to UCI). Verdict ALLOWED only if the publisher-page string maps to one allowed SPDX id AND the fetched page shows the same licence AND the page title/identity matches the dataset name. Aggregator \"Public\"/\"public\"/\"Publicly available\" ignored (never sufficient alone); aggregator CC0 vs publisher CC-BY-4.0 treated as conflicting strings -> EXCLUDE per plan s3.1. Metadata mismatch checked via page titles and URL ids vs names. spdx is null for EXCLUDE rows.",
+ "rows": [
+  {
+   "record_id": "openml:10",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1116",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:13",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1455",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1461",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1472",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1480",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1483",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1486",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1495",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:150",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1511",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1556",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1557",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1558",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1590",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:1596",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:164",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:179",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:194",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:2",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:20",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:23",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:23381",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:24",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:25",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:27",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:285",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:29",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:301",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:31",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:313",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:327",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:328",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:336",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:34",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:372",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:378",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone); note: IPUMS-origin data, original creator terms not checked (out of fetch scope)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:38",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:381",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone); note: IPUMS-origin data, original creator terms not checked (out of fetch scope)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:382",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone); note: IPUMS-origin data, original creator terms not checked (out of fetch scope)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:4",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40474",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40475",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40476",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40477",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40478",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40686",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40687",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40966",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40978",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40981",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40985",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:40992",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "metadata mismatch: sylva_agnostic is the WCCI-2006 agnostic-learning SYLVA challenge derivative, upstream_url is UCI #31 Covertype (different feature set/redistributor)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:4153",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42363",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42365",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42585",
+   "verdict": "ALLOWED",
+   "spdx": "CC0-1.0",
+   "reason": "CC0-1.0 stated on publisher page (github.com), confirmed by fetch; aggregator \"CC0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42712",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42713",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42836",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42838",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42844",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42847",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42848",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42851",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42853",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42855",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42856",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42857",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42858",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42859",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42860",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42863",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42864",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42867",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42870",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42871",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42872",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42877",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "metadata mismatch: name SCADI but upstream_url is UCI #272 SkillCraft1 Master Table (SCADI is UCI #446)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42878",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42887",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42898",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42901",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42909",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:42993",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "metadata mismatch: name online-shoppers-intention but upstream_url is UCI #384 Quality Assessment of Digital Colposcopies",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:43",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:4329",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:43874",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:43903",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:43922",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:43948",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:43972",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44036",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44069",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44071",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44074",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44086",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44096",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44097",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44098",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44155",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44159",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44966",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44967",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:44974",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45036",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45060",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45077",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45282",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (github.com), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:4534",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45562",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45569",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (zenodo.org), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45686",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45705",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45706",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45707",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45727",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45734",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45736",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45737",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45741",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:45746",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "conflicting licence strings: publisher page (fetched) states CC-BY-4.0, aggregator states CC0 -> conflict rule",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46237",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (zenodo.org), confirmed by fetch; aggregator \"Creative Commons Attribution 4.0 International\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46281",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46292",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46297",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46320",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46328",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46331",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46332",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46333",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46900",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent; note: test upload of anneal, same dataset",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46901",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent; note: test upload of anneal, same dataset",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46906",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46910",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46916",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46918",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46919",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46922",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46937",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46943",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46946",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46947",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46948",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46952",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46956",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46957",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46958",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46959",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46960",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46963",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46969",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46978",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:46980",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:47250",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (frontdeskreview.com), confirmed by fetch; aggregator \"CC-BY-4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:47251",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (frontdeskreview.com), confirmed by fetch; aggregator \"CC-BY-4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:47252",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "metadata mismatch: name claims full 133-category SaaS pricing corpus; upstream page describes only 4 front-office sections / 80 vendors",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:47589",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"CC BY 4.0\" consistent",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:48",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:49",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:5",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:55",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:56",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:566",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:567",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:568",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:569",
+   "verdict": "EXCLUDE",
+   "spdx": null,
+   "reason": "metadata mismatch: auto93 is the 93-cars-1993 dataset (Lock 1993, JSE), upstream_url is UCI #9 Auto MPG",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:57",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:570",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:575",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:576",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:577",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:578",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:62",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:6332",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:7",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "openml:9",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator \"Public\" ignored (insufficient alone)",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:10",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:100",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:102",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1031",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1035",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:104",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:105",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1050",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:106",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1081",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:109",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1091",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:110",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1101",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1104",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:111",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1134",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:114",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:115",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:118",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1186",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:119",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1198",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:1202",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:121",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:125",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:126",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:127",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent; note: IPUMS-origin data, original creator terms not checked (out of fetch scope)",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:128",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:129",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:130",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:132",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:138",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:140",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:143",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:146",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:147",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:148",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:149",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:15",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:150",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:151",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:155",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:156",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:157",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:159",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:16",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:160",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:162",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:165",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:167",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:168",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:169",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:17",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:170",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:171",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:172",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:173",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:174",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:176",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:177",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:178",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:179",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:18",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:180",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:181",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:182",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:184",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:186",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:187",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:188",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:190",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:192",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:193",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:194",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:195",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:198",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:199",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:2",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:203",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:204",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:208",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:210",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:212",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:215",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:217",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:220",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:221",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:224",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:226",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:228",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:231",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:232",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:233",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:235",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:236",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:237",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:240",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:242",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:243",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:245",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:247",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:248",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:249",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:251",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:252",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:253",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:254",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:255",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:256",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:257",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:259",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:260",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:262",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:264",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:265",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:266",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:267",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:269",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:27",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:270",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:271",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:272",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:273",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:274",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:275",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:276",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:278",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:28",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:281",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:282",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:285",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:288",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:29",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:290",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:291",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:292",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:294",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:295",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:299",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:3",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:300",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:301",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:302",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:304",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:305",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:307",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:308",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:309",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:31",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:310",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:314",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:315",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:316",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:317",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:318",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:319",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:32",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:322",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:323",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:324",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:325",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:326",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:327",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:328",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:329",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:330",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:332",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:333",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:334",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:335",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:338",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:339",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:340",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:341",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:342",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:343",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:344",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:346",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:347",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:348",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:351",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:352",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:353",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:354",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:355",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:357",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:358",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:359",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:360",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:361",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:362",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:363",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:365",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:366",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:367",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:368",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:369",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:372",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:374",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:376",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:377",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:378",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:379",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:38",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:381",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:382",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:384",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:385",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:386",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:387",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:39",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:390",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:391",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:392",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:394",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:395",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:396",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:399",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:400",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:401",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:402",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:403",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:405",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:406",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:408",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:411",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:412",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:413",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:414",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:416",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:417",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:42",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:420",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:421",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:422",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:423",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:424",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:429",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:430",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:431",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:432",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:433",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:434",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:435",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:437",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:441",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:442",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:446",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:447",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:449",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:450",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:452",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:453",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:456",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:457",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:459",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:46",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:460",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:461",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:463",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:464",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:466",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:467",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:468",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:470",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:472",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:475",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:476",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:477",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:479",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:480",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:482",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:483",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:484",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:485",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:486",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:487",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:488",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:489",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:492",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:493",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:494",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:495",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:496",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:498",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:5",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:50",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:501",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:502",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:504",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:505",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:506",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:507",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:508",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:509",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:51",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:510",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:511",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:512",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:513",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:514",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:515",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:516",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:517",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:518",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:52",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:520",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:522",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:523",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:524",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:525",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:526",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:527",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:528",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:53",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:531",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:533",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:534",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:535",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:536",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:537",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:538",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:539",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:54",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:540",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:541",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:542",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:545",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:546",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:547",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:548",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:549",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:551",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:552",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:553",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:555",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:557",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:56",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:560",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:561",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:562",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:564",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:566",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:568",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:572",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:573",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:577",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:583",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:585",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:588",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:59",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:595",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:596",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:597",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:598",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:599",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:60",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:600",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:601",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:602",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:604",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:607",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:608",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:62",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:63",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:64",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:690",
+   "verdict": "ALLOWED",
+   "spdx": "CC0-1.0",
+   "reason": "CC0-1.0 stated on publisher page (allisonhorst.github.io), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:692",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:695",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:7",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:713",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:715",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:72",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:722",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:728",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:729",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:73",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:732",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:74",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:747",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:748",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:75",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:750",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:754",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:755",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:760",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:763",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:779",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:78",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:780",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:791",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:799",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:8",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:80",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:81",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:813",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:82",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:830",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:837",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:844",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:845",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:846",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:848",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:849",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:850",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:851",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:855",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:857",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:858",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:860",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:861",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:862",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:864",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:87",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:879",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:88",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:882",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:89",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:9",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:90",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:91",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:911",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:913",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:92",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:93",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:94",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:942",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:95",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:96",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:963",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:967",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:97",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:990",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  },
+  {
+   "record_id": "uci:994",
+   "verdict": "ALLOWED",
+   "spdx": "CC-BY-4.0",
+   "reason": "CC-BY-4.0 stated on publisher page (archive.ics.uci.edu), confirmed by fetch; aggregator absent",
+   "fetched": true
+  }
+ ],
+ "summary": {
+  "total": 615,
+  "ALLOWED": 577,
+  "EXCLUDE": 38,
+  "by_class": {
+   "ALLOWED_CC-BY-4.0": 575,
+   "ALLOWED_CC0-1.0": 2,
+   "EXCLUDE_conflict_publisher_vs_aggregator": 33,
+   "EXCLUDE_metadata_mismatch": 5
+  },
+  "fetched_rows": 615,
+  "unique_upstream_urls_fetched": 486
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "kind": "C27_D081_E7S2_SCORES",
+ "runs": {
+  "E7_s2": "E7_s2_20261112_004127",
+  "E7_s1": "E7_s1_20261111_104432",
+  "E6_s1": "E6_s1_20261110_202755",
+  "E6_s2": "E6_s2_20261111_033917"
+ },
+ "observed_steps": {
+  "E7_s2": 928,
+  "E7_s1": 928,
+  "E6_s1": 462,
+  "E6_s2": 462
+ },
+ "exact_all_mean": {
+  "E7_s2": 0.8704663212435233,
+  "E7_s1": 0.8601036269430051,
+  "E6_s1": 0.7875647668393783,
+  "E6_s2": 0.8186528497409327,
+  "base": 0.6424870466321243,
+  "E7_pooled": 0.8652849740932642,
+  "E6_pooled": 0.8031088082901554
+ },
+ "primary_E7_s2_vs_base": {
+  "n": 193,
+  "mean_a": 0.8704663212435233,
+  "mean_b": 0.6424870466321243,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.22797927461139897,
+   "p": 9.99990000099999e-06,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.8704663212435233,
+   "mean_b": 0.6424870466321243,
+   "ci95": {
+    "point": 0.22797927461139897,
+    "lo": 0.16580310880829016,
+    "hi": 0.29533678756476683,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.22797927461139897,
+    "lo": 0.17098445595854922,
+    "hi": 0.27979274611398963,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 51,
+  "discordant_b_only": 7
+ },
+ "secondary_E7_s2_vs_E6_s2": {
+  "n": 193,
+  "mean_a": 0.8704663212435233,
+  "mean_b": 0.8186528497409327,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.05181347150259067,
+   "p": 0.011129888701112988,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.8704663212435233,
+   "mean_b": 0.8186528497409327,
+   "ci95": {
+    "point": 0.05181347150259067,
+    "lo": 0.015544041450777202,
+    "hi": 0.09326424870466321,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.05181347150259067,
+    "lo": 0.02072538860103627,
+    "hi": 0.08290155440414508,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 13,
+  "discordant_b_only": 3
+ },
+ "secondary_pooled_E7_vs_pooled_E6": {
+  "n": 193,
+  "mean_a": 0.8652849740932642,
+  "mean_b": 0.8031088082901554,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.06217616580310881,
+   "p": 0.0006699933000669994,
+   "alternative": "greater",
+   "B": 100000,
+   "mean_a": 0.8652849740932642,
+   "mean_b": 0.8031088082901554,
+   "ci95": {
+    "point": 0.06217616580310881,
+    "lo": 0.025906735751295335,
+    "hi": 0.09844559585492228,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.06217616580310881,
+    "lo": 0.031088082901554404,
+    "hi": 0.09326424870466321,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": false
+  },
+  "discordant_a_only": 26,
+  "discordant_b_only": 9
+ },
+ "descriptive_E7_s2_vs_E7_s1": {
+  "n": 193,
+  "mean_a": 0.8704663212435233,
+  "mean_b": 0.8601036269430051,
+  "contrast": {
+   "n": 193,
+   "estimate": 0.010362694300518135,
+   "p": 0.7904220957790422,
+   "alternative": "two-sided",
+   "B": 100000,
+   "mean_a": 0.8704663212435233,
+   "mean_b": 0.8601036269430051,
+   "ci95": {
+    "point": 0.010362694300518135,
+    "lo": -0.025906735751295335,
+    "hi": 0.046632124352331605,
+    "level": 0.95,
+    "n_boot": 10000
+   },
+   "ci90": {
+    "point": 0.010362694300518135,
+    "lo": -0.02072538860103627,
+    "hi": 0.04145077720207254,
+    "level": 0.9,
+    "n_boot": 10000
+   },
+   "equivalent_at_sesoi": true
+  },
+  "discordant_a_only": 8,
+  "discordant_b_only": 6
+ },
+ "sensitivity_D065": {
+  "n_excluded": 27,
+  "E7_s2_vs_base": {
+   "n": 166,
+   "mean_a": 0.9156626506024096,
+   "mean_b": 0.6566265060240963,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.25903614457831325,
+    "p": 9.99990000099999e-06,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.9156626506024096,
+    "mean_b": 0.6566265060240963,
+    "ci95": {
+     "point": 0.25903614457831325,
+     "lo": 0.1927710843373494,
+     "hi": 0.3253012048192771,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.25903614457831325,
+     "lo": 0.20481927710843373,
+     "hi": 0.3192771084337349,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 46,
+   "discordant_b_only": 3
+  },
+  "E7_s2_vs_E6_s2": {
+   "n": 166,
+   "mean_a": 0.9156626506024096,
+   "mean_b": 0.8614457831325302,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.05421686746987952,
+    "p": 0.017539824601753982,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.9156626506024096,
+    "mean_b": 0.8614457831325302,
+    "ci95": {
+     "point": 0.05421686746987952,
+     "lo": 0.012048192771084338,
+     "hi": 0.0963855421686747,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.05421686746987952,
+     "lo": 0.018072289156626505,
+     "hi": 0.09036144578313253,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 12,
+   "discordant_b_only": 3
+  },
+  "pooled_E7_vs_pooled_E6": {
+   "n": 166,
+   "mean_a": 0.9096385542168675,
+   "mean_b": 0.8493975903614458,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.060240963855421686,
+    "p": 0.002899971000289997,
+    "alternative": "greater",
+    "B": 100000,
+    "mean_a": 0.9096385542168675,
+    "mean_b": 0.8493975903614458,
+    "ci95": {
+     "point": 0.060240963855421686,
+     "lo": 0.02108433734939759,
+     "hi": 0.09939759036144578,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.060240963855421686,
+     "lo": 0.02710843373493976,
+     "hi": 0.09337349397590361,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": false
+   },
+   "discordant_a_only": 21,
+   "discordant_b_only": 8
+  },
+  "E7_s2_vs_E7_s1": {
+   "n": 166,
+   "mean_a": 0.9156626506024096,
+   "mean_b": 0.9036144578313253,
+   "contrast": {
+    "n": 166,
+    "estimate": 0.012048192771084338,
+    "p": 0.7530124698753012,
+    "alternative": "two-sided",
+    "B": 100000,
+    "mean_a": 0.9156626506024096,
+    "mean_b": 0.9036144578313253,
+    "ci95": {
+     "point": 0.012048192771084338,
+     "lo": -0.024096385542168676,
+     "hi": 0.04819277108433735,
+     "level": 0.95,
+     "n_boot": 10000
+    },
+    "ci90": {
+     "point": 0.012048192771084338,
+     "lo": -0.018072289156626505,
+     "hi": 0.04216867469879518,
+     "level": 0.9,
+     "n_boot": 10000
+    },
+    "equivalent_at_sesoi": true
+   },
+   "discordant_a_only": 6,
+   "discordant_b_only": 4
+  }
+ },
+ "pins": {
+  "parent_sha256": "35117a0df58c42f7c7d414b374009931a234f882f29c5742ca90c6debfef02db",
+  "pool_sha256": "0a1628ea900b7f4b32a1e981590cabb11334e8f76c0a081c30077ab7f2771048",
+  "mix_sha256": "37d6381c9e70c15a9cb7f34f15a3604e320901eb20c49d065ac8632073945927",
+  "e6_mix_sha256": "24db62643c960dc2d5ead74c3e7ef1c7adc738bd060f3a985882c44ec8d96cdd",
+  "train_real_sha256": "b1cd07a615f280b1a4037f34c128eeb8d164b17d6ecd0fbb45e635544fc507a7",
+  "e7_s1_train_real_sha256": "3da740fdf2d4fea2df7df3ffa35a25184c612166e6153fe95442dea64bc9d55b",
+  "max_len": 24576,
+  "lr": 0.0002,
+  "n_examples": 32000,
+  "epochs": 2,
+  "synthetic_frac": 0.2,
+  "seed": 2,
+  "e7_s1_run": "E7_s1_20261111_104432",
+  "e6_s1_run": "E6_s1_20261110_202755",
+  "e6_s2_run": "E6_s2_20261111_033917",
+  "base_run": "d50_20261104_174758",
+  "d80_scores_sha256": "32fcf0dc06b5e96a16f0fa1faa0a3de88e39bd12d02b406cb59c239db47cf5f8",
+  "baseline": "E7"
+ },
+ "note": "Exploratory post-plan A/B (D011-81), not a star arm and not R* selection. E7 seed-2 replicate of the D011-80 32k/20% c27gen pin (lr 2e-4, trace_v1, 2 epochs, max_len 24576, mix sha 37d6381c..., pool sha 0a1628ea...). The only registered change vs E7_s1 is the training seed (2 vs 1), which reorders packing and the optimizer path; the mix row set is identical. Primary reading is E7_s2 vs base on DEV 193 x draw 0 at B*=32768; this is a training-seed robustness check of the vs-base result on the same DEV draw, not a check of DEV reuse or winner's-curse. Secondary: E7_s2 vs E6_s2 is the seed-2 n contrast and is not a pure one-factor n contrast (pool extension, slot re-derivation / evictions, and about 2x optimizer steps remain disclosed confounds, as in D011-80). Also secondary: the pooled contrast is the paired case-level mean of E7 s1 and s2 exact scores minus the case-level mean of E6 s1 and s2 on the same 193 cases (bootstrap resamples cases, not seed-case cells; one-sided greater). That pooled n-contrast is not independent of E7_s1, which was selected outcome-aware, and is never headlined if E7_s2 vs E6_s2 fails to show a gain in the same direction. E7_s2 vs E7_s1 is a descriptive two-sided seed difference, not a one-factor improvement claim. This replicate was chosen after E7_s1 scored above E6_s1 and base (outcome-aware). train_real.py sha b1cd07a6... differs from the E7_s1 trainer (3da740fd...) only by officially allowing E7 seed 2; the mix and hparams path is otherwise unchanged. CIs cover case sampling only. Two seeds do not estimate a full seed-variance component. Not token-matched. The series reuses DEV 193 x draw 0 with no multiplicity adjustment. No TEST. Step count is not asserted: E7_s1 recorded 928 steps, but seed-2 packing may differ slightly."
+}

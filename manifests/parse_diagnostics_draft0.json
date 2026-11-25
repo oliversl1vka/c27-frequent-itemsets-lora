@@ -1,0 +1,36 @@
+{
+ "parser": "c27-parse-draft-0",
+ "dsld_name": {
+  "rows": 214780,
+  "empty_rows": 969,
+  "rows_ge3_items": 104188,
+  "median_items": 2.0,
+  "capped_rows": 13505,
+  "items_dropped_too_long": 1555,
+  "items_dropped_empty": 0,
+  "items_dropped_dup": 6383,
+  "allergen_tail_cut_rows": 0
+ },
+ "dsld_group": {
+  "rows": 214780,
+  "empty_rows": 280,
+  "rows_ge3_items": 102602,
+  "median_items": 2.0,
+  "capped_rows": 13356,
+  "items_dropped_too_long": 1806,
+  "items_dropped_empty": 0,
+  "items_dropped_dup": 29752,
+  "allergen_tail_cut_rows": 0
+ },
+ "fdc": {
+  "rows": 455458,
+  "empty_rows": 3591,
+  "rows_ge3_items": 386165,
+  "median_items": 8.0,
+  "capped_rows": 38617,
+  "items_dropped_too_long": 9211,
+  "items_dropped_empty": 54697,
+  "items_dropped_dup": 83603,
+  "allergen_tail_cut_rows": 11449
+ }
+}

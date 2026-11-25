@@ -1,0 +1,47 @@
+{
+ "assign_split": {
+  "assets": {
+   "assignment_public.json": "f56aec75537e5e8d7c96af7c1c1cb313ec053c9c861440ebf5ff161d4189f51e",
+   "test_candidates.age": "5e0657cb9294b2c09c05648a82fa566101742c1259d8d8e0e5b24ec0a736fe84",
+   "test_candidates.vault.age": "785b29aaeb03cbd68d88d89c327324e623bbce8e4804191f8c0b89874cce8b77",
+   "test_commitment.json": "b691cd082ea7c3bf8538983bd33ac29e19ecb386334623f18b39064c8964b481"
+  },
+  "handoff_sha256": "a12b59b100bf215ecd08f1f8d0e6c313e09d7dad1413e0237cc618c730a85699",
+  "orig_run_id": "40181590067",
+  "run_id": "41764504870",
+  "tag": "assign-split-41764504870"
+ },
+ "canary_plant": {
+  "addendum_equals_d045": true,
+  "assets": {
+   "canary_addendum.json": "53a573c15fd10fd871c3f1004803d0afc43880869c1c7eb224dd2466c6d8e8b5",
+   "canary_answer.age": "15fbaeeb7b6ad9dd7efff77c613c4a9283a1e4c1391d85afb7b185ddd0878619",
+   "canary_commit.json": "518714d255145cc6682bf6f3be41cdb56ba3744465b167106ca1ba5e60f107c1"
+  },
+  "handoff_sha256": "1868c338f55cbff342a0ffd9233a3c51dab6214637d4a1ca4605a7039703c96b",
+  "orig_run_id": "40182582903",
+  "run_id": "41765282018",
+  "tag": "canary-plant-41765282018"
+ },
+ "decision": "D011-46",
+ "kind": "C27_VAULT_HANDOFF_D046",
+ "sample_c27_sha": "55184291024e58017a0b67d7b638c8fe1609f01f",
+ "test_sample": {
+  "assets": {
+   "sample_summary.json": "44046af8985b41533ac663fdaca7184ac52517c118c69b9d8662c22ae6790faf",
+   "test_cases.age": "0120642bb46966d6c015e33c1a036c97d7fd5296c35df7e5b739b8002c4aca87",
+   "test_reserve.age": "13091f45ab0a712a9b7d628c59fa7bf495ec9190713b6a7e5639a26a9d67cceb"
+  },
+  "handoff_sha256": "95b9c914d4da6aa4855fbb3f859d783e55f717bd5f65338713de5ef70bdf6cc2",
+  "orig_run_id": "40181879863",
+  "plain": {
+   "test_cases.jsonl": "4d3d34c4567ae72c9d9bf1e4ca2b9be67239933f4c7299f0c2617a0f53d2002d",
+   "test_reserve.txt": "50095bd6540db7a221bda4687f8813ee3e47825639eb122c4e3733613c26b36d"
+  },
+  "run_id": "41765002631",
+  "summary_equals_manifests_test_sample_summary": true,
+  "tag": "test-sample-41765002631"
+ },
+ "vault_head_sha": "40c8320ccd9733ecf8935a970c0d960963e768c1",
+ "vault_repo": "c27-ctl-oliver/c27-vault"
+}

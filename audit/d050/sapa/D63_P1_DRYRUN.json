@@ -1,0 +1,37 @@
+{
+  "kind": "C27_SAPA_P1_DEV_DRYRUN_D011-63",
+  "n_cases": 196,
+  "n_draws": 2,
+  "n_missing_raw": 0,
+  "equal_weight_acc_by_rung": {
+    "8192": 0.625,
+    "16384": 0.6785714285714286,
+    "32768": 0.7244897959183674,
+    "65536": 0.673469387755102,
+    "131072": 0.6938775510204082
+  },
+  "branch": "midrange",
+  "branch_planned_weight": "midrange",
+  "branch_estimands_disagree": false,
+  "h1_equal_weight": {
+    "estimate": 0.06887755102040816,
+    "p": 0.0055599444005559944,
+    "mean_131072": 0.6938775510204082,
+    "mean_8192": 0.625,
+    "ci95": {
+      "lo": 0.017857142857142856,
+      "hi": 0.11989795918367346
+    }
+  },
+  "h1_planned_weight": {
+    "estimate": 0.0667878787878788,
+    "p": 0.00909990900090999,
+    "mean_131072": 0.6872508991008991,
+    "mean_8192": 0.6204630203130204,
+    "ci95": {
+      "lo": 0.01618571428571429,
+      "hi": 0.1173945054945055
+    }
+  },
+  "note": "DEV descriptive H1 (131072 vs 8192). Matches D011-55 published equal-weight rates. Not TEST confirmatory."
+}

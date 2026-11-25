@@ -1,0 +1,1624 @@
+{
+  "auditor_model": "Cursor Grok 4.6",
+  "method": "EU hub landing_page → publisher CKAN/ODS/HTML/API licence; aggregator strings ignored",
+  "rows": [
+    {
+      "record_id": "eu:782df44c92125925",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.schleswig-holstein.de/api/3/action/package_show?id=wasserstand-pegel-kruckau-sperrwerk-dma-kruckau"
+    },
+    {
+      "record_id": "eu:2ed3e48ae8bbcca7",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=b72e2b3b-7985-4e76-b041-c3097941e3f5"
+    },
+    {
+      "record_id": "eu:5bbbb7220820beb6",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-lead_measurements_counts_all_years_2024"
+    },
+    {
+      "record_id": "eu:c08a6d98fd7d8987",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.aspambitonove.it/chisiamo/open-data"
+    },
+    {
+      "record_id": "eu:1b0731869ff4baf9",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-tbt_-measurementscount-_all_years"
+    },
+    {
+      "record_id": "eu:63c6b1668a428979",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-maroussi-wms-maroussi-ord_pol_artiotita"
+    },
+    {
+      "record_id": "eu:5e368dd999578161",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.lecce.it/api/3/action/package_show?id=analisi-inquinante-co2-nella-citta-di-lecce"
+    },
+    {
+      "record_id": "eu:d6f882981c50a739",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.aeronomie.be/api/3/action/package_show?id=0e0835df-7456-4947-a3a9-d4dcdad8b14f"
+    },
+    {
+      "record_id": "eu:9630633d3b2a7c99",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.trentino.it/api/3/action/package_show?id=figure-professionali-richieste-anno-2016"
+    },
+    {
+      "record_id": "eu:be433d253f93d0e1",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "IODL not in allowed list",
+      "fetched": true,
+      "upstream_url": "https://dati.istruzione.it/opendata/opendata/catalog/INFANZIACLASTA"
+    },
+    {
+      "record_id": "eu:deb47bd48ac471c5",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://santafiora.ldpgis.it/metarepo2/api/datasets/accessi_portale_opendata_2026/download-metadata"
+    },
+    {
+      "record_id": "eu:cc28615ec1aacea3",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=d2d87b90-e6a1-422f-874e-854b90e6f174"
+    },
+    {
+      "record_id": "eu:02eb1f5cf9f6e1c9",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.arcgis.com/apps/mapviewer/index.html?webmap=14dd7c3b300342359e552a1e0ff6af3d"
+    },
+    {
+      "record_id": "eu:a9a9a9ca9c892c62",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "IODL not in allowed list",
+      "fetched": true,
+      "upstream_url": "https://www.dati.friuliveneziagiulia.it/api/views/5tim-e7qy.json"
+    },
+    {
+      "record_id": "eu:f34dd1c2a42efb09",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://data.smartdublin.ie/api/3/action/package_show?id=ee3c9aa5-c03d-4a4d-b8f9-373389ac27a4"
+    },
+    {
+      "record_id": "eu:abc4b2921d092afb",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "IODL not in allowed list",
+      "fetched": true,
+      "upstream_url": "https://dati.istruzione.it/opendata/opendata/catalog/EDIAMBIENTESTA"
+    },
+    {
+      "record_id": "eu:cc932b9784aa2c3a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.bari.it/api/3/action/package_show?id=adc861b8-fc2e-4544-b876-fe1322ced611"
+    },
+    {
+      "record_id": "eu:1daef265d48d7faa",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: HTTP 403",
+      "fetched": false,
+      "upstream_url": "https://avoindata.suomi.fi/api/3/action/package_show?id=3f7ba58e-e42e-4c1c-af01-0bebc71418ac"
+    },
+    {
+      "record_id": "eu:f8f2209e9acc22f3",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=fcc3822b-2901-41da-9538-55e1b3a56adf"
+    },
+    {
+      "record_id": "eu:25d780694775f0a7",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_a334_dataset_delibere"
+    },
+    {
+      "record_id": "eu:8ad2035ad5204240",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_d429_dataset_delibere"
+    },
+    {
+      "record_id": "eu:e27442f4f82222dc",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=4cd2608c-8663-451e-87f5-000a17191d43"
+    },
+    {
+      "record_id": "eu:3e861b44919fa5f0",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.lecce.it/api/3/action/package_show?id=programma-di-riqualificazione-urbana-citta-rurale-2017"
+    },
+    {
+      "record_id": "eu:8b5c6435f9cbc40b",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=74ec936a-8eaa-4ea3-8ecb-cdb9754b8d05"
+    },
+    {
+      "record_id": "eu:015e7f2d4b71009b",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.schleswig-holstein.de/api/3/action/package_show?id=wasserstand-pegel-sarlhusen-bunzau"
+    },
+    {
+      "record_id": "eu:f2b868b4de8f9be1",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-dytiki-lesvos-wms-lesvosvec-ftp_pol_oria_diagrammaton"
+    },
+    {
+      "record_id": "eu:d6ad78d22ce5baa9",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=645180dc-1954-4514-b3e2-fbcb429cd4ac"
+    },
+    {
+      "record_id": "eu:65e1a12afccf7c3a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=da6ef232-c873-4512-ae50-12926933b142"
+    },
+    {
+      "record_id": "eu:0b1c78ffe3a669cf",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.re.it/api/3/action/package_show?id=90899570-6d7f-4aa0-8f66-e79dc9ebe18e"
+    },
+    {
+      "record_id": "eu:c6fb0beedff71556",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/27f3b186-f92a-4d78-a7d0-82eea3421a92"
+    },
+    {
+      "record_id": "eu:cdce1a3ae064bc26",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://aperto.comune.torino.it/api/3/action/package_show?id=emigrazioni-per-stato-civile-2014-2018"
+    },
+    {
+      "record_id": "eu:0f3e2f9e6a5bc42d",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/namur-mobilite-amenagements-cyclables"
+    },
+    {
+      "record_id": "eu:55a1cc6f928a20df",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://dati.bim-teramo.it/datasets/salute/statistiche-incidenti-stradali-nei-comuni-del-consorzio-bim-teramo-nel-2023"
+    },
+    {
+      "record_id": "eu:97308f35d46aeefc",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/93c6dd13-1eac-48ea-bb6a-d1de838a8dee"
+    },
+    {
+      "record_id": "eu:ffc8c456d4525acd",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "IODL not in allowed list",
+      "fetched": true,
+      "upstream_url": "https://dati.istruzione.it/opendata/opendata/catalog/EDIRIDUZCONSENESTA"
+    },
+    {
+      "record_id": "eu:c995a28aa5daef16",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.re.it/api/3/action/package_show?id=719daba7-4189-4996-9ad7-ae22d2606246"
+    },
+    {
+      "record_id": "eu:a43e0b3141c43e3f",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dados.gov.pt/en/datasets/prevalencia-de-quedas-e-incidencias-de-ulceras-de-pressao-1"
+    },
+    {
+      "record_id": "eu:3c693a8be0434c2a",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.palermo.it/opendata-dataset.php?dataset=62"
+    },
+    {
+      "record_id": "eu:9ab9c5f94e0ffa05",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_f479_dataset_ricette-della-tradizione"
+    },
+    {
+      "record_id": "eu:8f5b774ea0f0641e",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://aperto.comune.torino.it/api/3/action/package_show?id=indicatori-di-performance-dei-servizi-della-polizia-municipale-2018"
+    },
+    {
+      "record_id": "eu:b317fb7a8943f0c8",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=afb1e302-42ca-4f69-94ce-84d1a4ce046f"
+    },
+    {
+      "record_id": "eu:65942de23afb927f",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=56d2b260-d62a-4850-b754-1d33cc716f3f"
+    },
+    {
+      "record_id": "eu:89de681c37e5c255",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.unict.it/it/open-data"
+    },
+    {
+      "record_id": "eu:26bcdb14f4f3d782",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.roseto.te.it/datasets/ambiente/rapporti-analisi-acque-di-balneazione-del-comune-di-roseto-degli-abruzzi-2025"
+    },
+    {
+      "record_id": "eu:db647c163a6a88c0",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=f0c99ca5-87bb-457c-b13c-49a62f65d813"
+    },
+    {
+      "record_id": "eu:e1342e9411966ab7",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=22562611-5ae1-46e8-91c9-bd09a5b01496"
+    },
+    {
+      "record_id": "eu:e8f8ac8af12ea831",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.bologna.it/api/explore/v2.1/catalog/datasets/presenze-musei"
+    },
+    {
+      "record_id": "eu:cb8dcbdd21c5f947",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=plithos-aitisewn-meteggrafwn"
+    },
+    {
+      "record_id": "eu:20b53d049885f337",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "http://www.opendataipres.it/api/3/action/package_show?id=68235682-c4b3-4f4d-9bb6-bd9b1ca8400e"
+    },
+    {
+      "record_id": "eu:ac211e3263f5d602",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/winddays-ta-resoconto"
+    },
+    {
+      "record_id": "eu:ce9c8803d0fef7c2",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_l517_dataset_ricette-della-tradizione"
+    },
+    {
+      "record_id": "eu:ad39584395b6696a",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-ilion-wms-ilionvec-ugs_pol_pinakes_apochetefsis"
+    },
+    {
+      "record_id": "eu:3f0cdd355b658f30",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=9420724c-8e5f-4d4c-94d4-0b8cdd04257b"
+    },
+    {
+      "record_id": "eu:fb3b9c799a1922a3",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "CC-BY-SA excluded",
+      "fetched": true,
+      "upstream_url": "https://opendata.uniba.it/api/3/action/package_show?id=31d7c793-ae94-41bc-af26-2b07bb39cfa8"
+    },
+    {
+      "record_id": "eu:d1ee570ce93f4edd",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-bildung_-_grund-_und_mittelschulen_-_durchschnittliche_klassenstaerke.jsonld"
+    },
+    {
+      "record_id": "eu:6db051e1edd92873",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_d429_dataset_prodotti-enogastronomici"
+    },
+    {
+      "record_id": "eu:000b0a4b72db4859",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/delibere-di-giunta-pubblicate-comune-di-massafra-2024"
+    },
+    {
+      "record_id": "eu:7adec4a0726a8ac6",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.data.gv.at/katalog/dataset/44d6c71e-d956-41f9-ada6-d31b7793236f"
+    },
+    {
+      "record_id": "eu:99e9422335934a32",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/2a419c25-6ce1-4e56-8015-a9f7be221bef"
+    },
+    {
+      "record_id": "eu:d86d681463360b4a",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-agrinio-wms-agriniovec-prp_poi_nekrotafeio_v"
+    },
+    {
+      "record_id": "eu:e1d3dfc1128de8ed",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=c46fa8a9-b073-4b1b-b724-23bf8028deac"
+    },
+    {
+      "record_id": "eu:42148d2ff0487e57",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=32b64b48-d0c6-4006-bed5-ef4e1b7cbabd"
+    },
+    {
+      "record_id": "eu:2438f9d6c606318d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=57afffad-7a63-436a-9e92-530d674ba0a9"
+    },
+    {
+      "record_id": "eu:7fc9ff75d62a6ecc",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=94db49f1-464c-4365-979f-d6e0df2b0ad7"
+    },
+    {
+      "record_id": "eu:af59a0c48c43e09d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=9f687a83-9a98-417a-abe1-9818c4a14ffc"
+    },
+    {
+      "record_id": "eu:fb1854033b76e4d2",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "IODL not in allowed list",
+      "fetched": true,
+      "upstream_url": "https://www.dati.friuliveneziagiulia.it/api/views/669j-rmmb.json"
+    },
+    {
+      "record_id": "eu:a4661d749ad3ba4d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.regione.umbria.it/api/3/action/package_show?id=aaef7835-07af-4e03-a20f-769ae82bb41b"
+    },
+    {
+      "record_id": "eu:56fa7381d7d6ad50",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=7490df7f-3919-4060-ae34-bc533bc20bea"
+    },
+    {
+      "record_id": "eu:436c09367354864d",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=79ad2a5b-058a-4bcd-afe1-51818be07e31"
+    },
+    {
+      "record_id": "eu:4a4b39a3cca7b5f4",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=c7af731f-7137-42c7-a6b0-14108e7fac3e"
+    },
+    {
+      "record_id": "eu:274e32ce9047c0bf",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://opendata.inps.it/opendata/dataset/cig-ore-autorizzate-per-regioni-e-area-geografica-2019-2021"
+    },
+    {
+      "record_id": "eu:8962142e3708cda8",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-chalandri-wms-v_akiniti_periousia_dimou_poi"
+    },
+    {
+      "record_id": "eu:160be025cd5863ad",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=b6890b72-a4ad-4c22-a5dd-19dac76c35ff"
+    },
+    {
+      "record_id": "eu:79491540d15969e2",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.dati.gov.it/view-dataset/dataset_id/sinistri-per-via-e-numero-persone-coinvolte-per-gravita-dal-2010-al-2016"
+    },
+    {
+      "record_id": "eu:a01f109bfbefc19a",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=8c9b14fb-27b9-499d-947f-86d3705dc1e8"
+    },
+    {
+      "record_id": "eu:cf2861efe5f03847",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.comune.sassari.it/it/service/amministrazione-trasparente/altri-contenuti/accessibilita-e-catalogo-dei-dati-metadati-e-banche-dati/catalogo-dei-dati-metadati-e-delle-banche-dati/open-data"
+    },
+    {
+      "record_id": "eu:9bff797b04dd02cd",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-bau-_und_wohnungswesen_-_bauueberhang_im_neubau_am_jahresende.jsonld"
+    },
+    {
+      "record_id": "eu:9717aac48a14c5ff",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.emilia-romagna.it/api/3/action/package_show?id=toponomastica-stradale"
+    },
+    {
+      "record_id": "eu:d9810dfec9411b1a",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.smartdublin.ie/api/3/action/package_show?id=pay-and-display-fees-areas-2026-fcc"
+    },
+    {
+      "record_id": "eu:994b1ca8ad46dc85",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-triphenyltin_concentration_median_values"
+    },
+    {
+      "record_id": "eu:4006e4eecd4805ec",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=1c805cac-1aac-4890-8bef-73c404f41575"
+    },
+    {
+      "record_id": "eu:b6264b5a865b2069",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.apdkritis.gov.gr/el"
+    },
+    {
+      "record_id": "eu:e8036171f0fa2113",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=a155df8a-09a8-46e3-871f-066caf949909"
+    },
+    {
+      "record_id": "eu:43f71382a4d09df2",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=57b9c0f4-e57a-490b-9bb9-186e93172786"
+    },
+    {
+      "record_id": "eu:bc1a78853a5db1ec",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.unite.it/UniTE/Amministrazione_trasparente/Amministrazione_Trasparente_Altri_contenuti/Altri_contenuti_-_Accessibilita_e_Catalogo_dati_metadati_e_banche_dati/Open_Data"
+    },
+    {
+      "record_id": "eu:c3142fc5bf655fc3",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.napoli.it/api/3/action/package_show?id=717e6fca-13f1-47f5-9ba6-083a978b7ebc"
+    },
+    {
+      "record_id": "eu:988c02ca597ce2fc",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=e9381e62-84e5-4b1b-8d01-6533da84e3be"
+    },
+    {
+      "record_id": "eu:90ac7404b6b3a618",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=provvedimenti-organo-di-indirizzo-politico"
+    },
+    {
+      "record_id": "eu:638a15384c6d3a0c",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-all_ddt-measurementscount"
+    },
+    {
+      "record_id": "eu:a800c3eec042fca5",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_d853_dataset_ricette-della-tradizione"
+    },
+    {
+      "record_id": "eu:33f8ec7e190d7a31",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=5a58d73b-e101-4401-ada5-0507b3f7e6d5"
+    },
+    {
+      "record_id": "eu:fdca8492c7aeac03",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=80e3abc1-0ec2-4919-b623-2ed202dadd1f"
+    },
+    {
+      "record_id": "eu:fee88a55b357766b",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-mercury-measurementscount"
+    },
+    {
+      "record_id": "eu:ea6bbc6bdbe64628",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.bologna.it/api/explore/v2.1/catalog/datasets/disponibilita-parcheggi-storico"
+    },
+    {
+      "record_id": "eu:fdd886d019660cdd",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=55a1dbf1-0442-48df-bffe-4f2615b1c473"
+    },
+    {
+      "record_id": "eu:fbc75531843dc510",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_g690_dataset_delibere"
+    },
+    {
+      "record_id": "eu:278073837b402573",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=a8da3d1a-fcf7-4223-8a85-27184bddfe8f"
+    },
+    {
+      "record_id": "eu:ea39ae0fcb10d90b",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.regione.umbria.it/api/3/action/package_show?id=ce7b15fc-ea05-43db-a619-6fb57ebb92f9"
+    },
+    {
+      "record_id": "eu:56310b270676d4e6",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=c0c422ba-5533-43cc-a324-31d8e459b6e1"
+    },
+    {
+      "record_id": "eu:4720d2e6d7c28b6a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=2f601e5a-65c2-4db3-af0c-641ad7ebb721"
+    },
+    {
+      "record_id": "eu:26d61c322f3f32c5",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing publisher landing page",
+      "fetched": false,
+      "upstream_url": null
+    },
+    {
+      "record_id": "eu:3369c0188d48544c",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "CC-BY-NC excluded",
+      "fetched": true,
+      "upstream_url": "https://odn.comune.prato.it/api/3/action/package_show?id=c8468757-ba41-4a0b-a91b-362936cc2b86"
+    },
+    {
+      "record_id": "eu:784e2198db14e6ed",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-nickel_measurements_counts_all_years_2024"
+    },
+    {
+      "record_id": "eu:c13f9d565923a628",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.sicilia.it/api/3/action/package_show?id=bb85cc80-ff74-438b-9714-1aee8a68339b"
+    },
+    {
+      "record_id": "eu:951bf5ec96ac7955",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.smartdublin.ie/api/3/action/package_show?id=fingal-county-council-development-plan-2017-to-2023-specific-objective-linesfcc2"
+    },
+    {
+      "record_id": "eu:75bccfe962922530",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=sxooap-d-eyrymenwn-n-iwanninwn"
+    },
+    {
+      "record_id": "eu:861b00806508a15d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",
+      "fetched": false,
+      "upstream_url": "https://www.izsum.it"
+    },
+    {
+      "record_id": "eu:d9bd1c95486221c0",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.istanze.spezianet.it/opendata/attivita-edilizia-2024"
+    },
+    {
+      "record_id": "eu:bc973165d1731a2d",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.bologna.it/api/explore/v2.1/catalog/datasets/referendum-2025-quesito-5-affluenza"
+    },
+    {
+      "record_id": "eu:2f9800fb50ed7468",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.schleswig-holstein.de/api/3/action/package_show?id=wasserstand-pegel-schonweide-kossau"
+    },
+    {
+      "record_id": "eu:3638ccde377b595c",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.emilia-romagna.it/api/3/action/package_show?id=bilancio-consuntivo-rendiconto-spese-per-ordine-pubblico-e-sicurezza"
+    },
+    {
+      "record_id": "eu:5babbda9a8bbf172",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=c7d739b7-f61c-4174-86b2-f0e1a29f2d66"
+    },
+    {
+      "record_id": "eu:86a35cc3526adc54",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://aperto.comune.torino.it/api/3/action/package_show?id=aziende-turistiche-locali-2016"
+    },
+    {
+      "record_id": "eu:49b5bf1d33bb11fd",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.duva-server.de/psp2dcat/dataset/de-bw-pforzheim-oeffentliche_versorgung_strom_gas_waerme_und_entsorgung_seit_1997.jsonld"
+    },
+    {
+      "record_id": "eu:ff07d0b61e058536",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_c770_dataset_suap-perido-eventi_2020"
+    },
+    {
+      "record_id": "eu:e0276c8fea2cedeb",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=2f3577f7-8e5e-4828-831e-a08e2b69b657"
+    },
+    {
+      "record_id": "eu:4915a0c0f42bef72",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=376d8b11-434d-4d21-adcd-25aaab08f331"
+    },
+    {
+      "record_id": "eu:a359bf5f217729f5",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=c1f21681-adcb-4326-83f4-fd1cbb3219b6"
+    },
+    {
+      "record_id": "eu:902e8e555796f87a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.sicilia.it/api/3/action/package_show?id=449c6ecb-0030-4fce-aa17-2b20b90b22ca"
+    },
+    {
+      "record_id": "eu:d463b4a62348a467",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-mercury_-measurementscount-_all_years"
+    },
+    {
+      "record_id": "eu:0d2dcda4407506f0",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=fb7fe1f0-c8e9-44d2-b278-5ca9d70a8b3b"
+    },
+    {
+      "record_id": "eu:d4c69fd11f2af197",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.dati.gov.it/view-dataset/dataset_id/5c1efafda372b5df061d7e928435069b7b57465120773f0917e407c8c684f892"
+    },
+    {
+      "record_id": "eu:6e75217c57bd7c79",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://aperto.comune.torino.it/api/3/action/package_show?id=votazioni-consiglio-comunale-2018"
+    },
+    {
+      "record_id": "eu:ad9a7ccf2b9741b1",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_h323_dataset_delibere"
+    },
+    {
+      "record_id": "eu:ad03064fb0f214ca",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.regione.umbria.it/api/3/action/package_show?id=e730d034-4f71-4598-bb04-27f2023b476e"
+    },
+    {
+      "record_id": "eu:93de854b15a8a94d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.tortoreto.te.it/datasets/ambiente/rapporti-analisi-acque-di-balneazione-del-comune-di-tortoreto-2024"
+    },
+    {
+      "record_id": "eu:8f22ebeb54700821",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=0339490b-6382-4a22-a91f-5ab8cf1614e9"
+    },
+    {
+      "record_id": "eu:a92dca98f2780e0c",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/imprese-della-provincia-di-lecce-iii-trimestre-2016"
+    },
+    {
+      "record_id": "eu:407bbb40c3725e0e",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dadosabertos.cascais.pt/api/3/action/package_show?id=74d9d6d3-d12c-4a2e-aa2b-94e8377edc04"
+    },
+    {
+      "record_id": "eu:c1a2de72b04efc50",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-dytiki-lesvos-wms-lesvosvec-ugs_poi_pisines"
+    },
+    {
+      "record_id": "eu:d8d240809fe1f27d",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/conteneurs-enterres-verviers"
+    },
+    {
+      "record_id": "eu:1ce0c76a0db8fe36",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/ores-gaz-nombre-de-points-de-prelevement-par-type-de-consommation-annuel-apd-202"
+    },
+    {
+      "record_id": "eu:ed80c34b58d65966",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.agcm.it/api/3/action/package_show?id=ae963768-2814-4d32-babd-73ae9f47a973"
+    },
+    {
+      "record_id": "eu:f1575c76fa07a472",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.emilia-romagna.it/api/3/action/package_show?id=incidenti-testata"
+    },
+    {
+      "record_id": "eu:f7e43863e8e8d824",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=a17359c0-a6cb-426f-93ac-f8a41376c81c"
+    },
+    {
+      "record_id": "eu:20e3cf0020e085ef",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "http://lod.aci.it/dataset/prime-iscrizioni-veicoli-nuovi-nel-2022-autovetture-per-ente-territoriale"
+    },
+    {
+      "record_id": "eu:188d5fb836fa75fd",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing publisher landing page",
+      "fetched": false,
+      "upstream_url": null
+    },
+    {
+      "record_id": "eu:24c7eb48ff0053b4",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=98f7b512-b62b-497b-927b-bf8d44508011"
+    },
+    {
+      "record_id": "eu:5bb6efbd13983bf5",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=e4a8a01b-54b5-4084-bf44-a3a84c94f1d9"
+    },
+    {
+      "record_id": "eu:6834e946a13d43cb",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=e555649e-0f69-41e4-96e0-e4306fe693ff"
+    },
+    {
+      "record_id": "eu:73f1ac0fd6f94c6a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.lecce.it/api/3/action/package_show?id=popolazione-residente-e-bilancio-demografico-al-31-dicembre-2015-dato-definitivo"
+    },
+    {
+      "record_id": "eu:4882c02bf397b3bb",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=d9ab2e93-c7df-4f3e-bfe3-ca8019900205"
+    },
+    {
+      "record_id": "eu:eb4a4d0a98f63332",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.rimini.it/api/3/action/package_show?id=6239e21d-33e8-46a3-9957-151f875c0ff4"
+    },
+    {
+      "record_id": "eu:3c28657b76ee38a1",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_b398_dataset_prodotti-enogastronomici"
+    },
+    {
+      "record_id": "eu:cc3a060c60e66085",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=ab9a53c0-a4a7-4ae1-aa77-4fdd569b951e"
+    },
+    {
+      "record_id": "eu:342890ef40e7da13",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "http://www.opendataipres.it/api/3/action/package_show?id=c6fc937e-f728-4727-94e4-ef766b37dbd9"
+    },
+    {
+      "record_id": "eu:7fcaac0128374225",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-peiraias-wms-gis_vec_piraeus-v_pol_line"
+    },
+    {
+      "record_id": "eu:b1125f459e89cb39",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-sozialwesen_-_heime_und_betreute_wohnformen_fuer_volljaehrige_menschen_mit_behinderung.jsonld"
+    },
+    {
+      "record_id": "eu:69536ba89f16e7ed",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.emilia-romagna.it/api/3/action/package_show?id=osservazioni-riguardanti-le-condizioni-atmosferiche-rilevate-dai-sensori-sul-complesso-monument"
+    },
+    {
+      "record_id": "eu:ca82d799a9bbd81b",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-dimos-delta-wms-delta_vec-roa_lin_dmeo"
+    },
+    {
+      "record_id": "eu:d3aafa443cf239e6",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.lecce.it/api/3/action/package_show?id=187be56e-85c4-48cf-926f-548f84044d4a"
+    },
+    {
+      "record_id": "eu:e7999951483f4180",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://opendata.schleswig-holstein.de/api/3/action/package_show?id=wasserstand-pegel-habernis-1-0-habernisau"
+    },
+    {
+      "record_id": "eu:cd7e91d846fd081a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/imprese-artigiane-prov-lecce-2017"
+    },
+    {
+      "record_id": "eu:275ec57523f4cf0f",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/imprese-della-provincia-di-lecce-anno-2017"
+    },
+    {
+      "record_id": "eu:e40c433ef984fb4e",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=7f5317e4-e40e-4fe9-9d36-4feba81dc94e"
+    },
+    {
+      "record_id": "eu:8fe8d5b8cb9e51fd",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.trentino.it/api/3/action/package_show?id=societa-sportive-che-aderiscono-al-progetto-voucher-sportivo-2026"
+    },
+    {
+      "record_id": "eu:3860d6dd18fdcec8",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=c82e8b06-f4da-4415-83f2-8f8357e38799"
+    },
+    {
+      "record_id": "eu:7b90b08b87287bfd",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dados.gov.pt/en/datasets/evolucao-mensal-da-distribuicao-da-reserva-estrategica-de-dm-e-epi-1"
+    },
+    {
+      "record_id": "eu:1ca1b417d5048d36",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://open.bydata.de/datasets/bedarfsgemeinschaften_mit_kindern_unterbezirksebene_ingolstadt"
+    },
+    {
+      "record_id": "eu:5d4fdea35a55a159",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=55f2674f-2921-4c44-9054-f56ee430cc70"
+    },
+    {
+      "record_id": "eu:e41d976902b7ce67",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/bebat-locations"
+    },
+    {
+      "record_id": "eu:726db90054a2e511",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=e566d942-91c0-451c-ba0e-3c06ed3d9ac0"
+    },
+    {
+      "record_id": "eu:703961c012e5ccca",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=89b48df4-c46c-42fc-a977-2a40b268e843"
+    },
+    {
+      "record_id": "eu:559a69dca0f81f27",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://offenedaten.kdvz.nrw/dataset/d07-familien-mit-anzahl-kinder-gemeinde-vettwei%C3%9F/resource/29ba3cc9-78d3-487a-8c46"
+    },
+    {
+      "record_id": "eu:4821a5eeffe46067",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "CC-BY-SA excluded",
+      "fetched": true,
+      "upstream_url": "https://opendata.comune.bari.it/api/3/action/package_show?id=5349df40-0d9e-4ca2-8104-d6e2f95d6267"
+    },
+    {
+      "record_id": "eu:55b6134c19fec143",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.ats-pavia.it/open-data"
+    },
+    {
+      "record_id": "eu:ca5439cef33bbc44",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=85a0893a-70cb-42f6-9855-65cb493795d5"
+    },
+    {
+      "record_id": "eu:ae3085eeb4ba2115",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=25cadd0f-3e91-4352-b350-86c44a85fbc2"
+    },
+    {
+      "record_id": "eu:439267ebd72fb25e",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.lecce.it/api/3/action/package_show?id=e45ccfa9-6f77-46fe-9de3-6201b5146377"
+    },
+    {
+      "record_id": "eu:cca943c64ae2c75e",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/972a43ef-a492-45e5-9c0f-203f43cd3509"
+    },
+    {
+      "record_id": "eu:937804a1720aeaa6",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dadosabertos.cascais.pt/api/3/action/package_show?id=9c3a99ef-9e7b-4ef4-b633-e4ab8f42240b"
+    },
+    {
+      "record_id": "eu:b4045dffea2b9369",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/reutilisation_odwb"
+    },
+    {
+      "record_id": "eu:53f57639e9811680",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/namur-voiries-entretenues-proportion"
+    },
+    {
+      "record_id": "eu:5d3bb6e93573d10a",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.provincia.parma.it/home/open-data/economia-finanza"
+    },
+    {
+      "record_id": "eu:3747b470750a4616",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.comune.milano.it/api/3/action/package_show?id=1482f815-ff49-4417-be57-103fde02e69d"
+    },
+    {
+      "record_id": "eu:1fdc294488b0d0af",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=9d4b277d-6a3a-477f-828f-938836901d9f"
+    },
+    {
+      "record_id": "eu:1da1c19c9f3d5c8d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.stmd.bayern.de/themen/digitalplan-bayern"
+    },
+    {
+      "record_id": "eu:f880264085d5002d",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "IODL not in allowed list",
+      "fetched": true,
+      "upstream_url": "https://dati.istruzione.it/opendata/opendata/catalog/SCUANAAUTSTAT"
+    },
+    {
+      "record_id": "eu:db19d59342478793",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.dati.gov.it/view-dataset/dataset_id/archivio-dei-prezzi"
+    },
+    {
+      "record_id": "eu:343886aa28ff87f2",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://open.bydata.de/datasets/haushalte_mit_zwei_kindern_unterbezirksebene_ingolstadt"
+    },
+    {
+      "record_id": "eu:873c27c533af531c",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dati.puglia.it/v2/dataset/imprese-femminili-dei-comuni-della-provincia-di-lecce-primo-trimestre-2019"
+    },
+    {
+      "record_id": "eu:14c98aeec83b651f",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.odwb.be/api/explore/v2.1/catalog/datasets/les-biens-classes-en-federation-wallonie-bruxelles"
+    },
+    {
+      "record_id": "eu:88c080f4dc9a5efb",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-geografie_klima_und_umwelt_-_langjaehrige_mittel.jsonld"
+    },
+    {
+      "record_id": "eu:fd856e9b1c64ae43",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: HTTP 403",
+      "fetched": false,
+      "upstream_url": "https://avoindata.suomi.fi/api/3/action/package_show?id=f4c53020-713f-49db-bcd9-1eda3971ba13"
+    },
+    {
+      "record_id": "eu:e20558eaf5adff65",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=33553422-4bec-41d2-b2a8-e1e90d8c66fb"
+    },
+    {
+      "record_id": "eu:cbff9c19a6dadc19",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-agia-paraskevi-wms-vec-tsp_lin_rg_pefkakia_ex"
+    },
+    {
+      "record_id": "eu:b2092393f634aed8",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://aperto.comune.torino.it/api/3/action/package_show?id=regionali-2019-voti-preferenza-candidati-lega-salvini-per-il-piemonte"
+    },
+    {
+      "record_id": "eu:276025717673f957",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dadosabertos.cascais.pt/api/3/action/package_show?id=f7ec947d-63cd-4574-b6ef-41102734431e"
+    },
+    {
+      "record_id": "eu:defd4def0b16c112",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "missing licence on publisher page",
+      "fetched": true,
+      "upstream_url": "https://www.provincia.rovigo.it/home/dettaglio/servizionline/open-data-della-provincia-di-rovigo-31"
+    },
+    {
+      "record_id": "eu:ad9358e3fbb412ee",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.opendata.maggioli.cloud/api/3/action/package_show?id=9ec930a1-6d25-4ce4-aece-6276c023dac6"
+    },
+    {
+      "record_id": "eu:7b40a197948788af",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "metadata mismatch: name vs csv topic mismatch",
+      "fetched": true,
+      "upstream_url": "http://www.opendataipres.it/api/3/action/package_show?id=03b38366-6f4d-4a59-8a06-d919cd0bead4"
+    },
+    {
+      "record_id": "eu:6df2b636c8023f8a",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.ie/api/3/action/package_show?id=edfee4af-27c7-473c-aaf7-00e758e588b3"
+    },
+    {
+      "record_id": "eu:32e11986bce6a315",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.marche.it/api/3/action/package_show?id=c_m078_dataset_delibere"
+    },
+    {
+      "record_id": "eu:b632ab30e68e1319",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://www.dati.gov.it/view-dataset/dataset_id/polimi-iscritti-e-ingressi-per-a-a"
+    },
+    {
+      "record_id": "eu:9e7e4ff5f4848de6",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "https://dati.regione.umbria.it/api/3/action/package_show?id=7c91e59c-0404-4d69-96ed-ba745516f736"
+    },
+    {
+      "record_id": "eu:967e4ea520e50ac9",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "ambiguous CC-BY version",
+      "fetched": true,
+      "upstream_url": "http://www.opendataipres.it/api/3/action/package_show?id=6ddd90af-961b-4e02-9d02-3accf103f17f"
+    },
+    {
+      "record_id": "eu:e41de57934beb0aa",
+      "verdict": "EXCLUDE",
+      "spdx": null,
+      "reason": "unreachable: URLError _ssl.c:983: The handshake operation timed out",
+      "fetched": false,
+      "upstream_url": "https://dati.regione.sicilia.it/api/3/action/package_show?id=elezioni-regionali-2017"
+    },
+    {
+      "record_id": "eu:cc775787eda360e3",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://dados.gov.pt/en/datasets/indice-friesa-1"
+    },
+    {
+      "record_id": "eu:17b4a636c43d9bca",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.gov.gr/api/3/action/package_show?id=gis-hcmr-wms-monitored_matrices"
+    },
+    {
+      "record_id": "eu:679703a9976e00da",
+      "verdict": "ALLOWED",
+      "spdx": "CC-BY-4.0",
+      "reason": "publisher page states CC-BY-4.0",
+      "fetched": true,
+      "upstream_url": "https://data.norge.no/nb/datasets/3fd3beda-b905-361e-8b7c-3f55115aceda/atc-indeks-for-legemidler-2021"
+    }
+  ],
+  "summary": {
+    "ALLOWED": 100,
+    "EXCLUDE": 100,
+    "by_spdx": {
+      "CC-BY-4.0": 100
+    },
+    "by_exclude_class": {
+      "ambiguous": 48,
+      "iodl": 6,
+      "missing": 19,
+      "unreachable": 23,
+      "share_alike": 2,
+      "noncommercial": 1,
+      "metadata_mismatch": 1
+    },
+    "n_rows": 200
+  },
+  "complete": true
+}

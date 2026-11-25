@@ -1,0 +1,5 @@
+# D011-59 — Independent re-implementation of P1 B* rule (PLAN L799) — 2026-11-08 ~09:10 CET
+Implementer: openai/gpt-5.6-sol (plan-named GPT family, reasoning effort xhigh) via OpenRouter key C27_OPENROUTER_API_KEY — channel change only (Cursor GPT quota exhausted until 2026-11-19); model family as registered. Saw SPEC.md + per-case score table only, not implementation A (plateau_bstar.py). Raw request/response, code and output in audit/d050/indep_b/.
+Result (bootstrap seed 20261108): primary 196 → 32768; excl-33 (163) → 32768; dsld 8192; fdc 16384; open 32768. Means per budget identical to D011-55. **Agrees with implementation A on every B*.**
+Note for G4a: excl-33 8k→16k gain 0.0337 vs tol 0.0308 — narrow margin (not decisive for B*, since 16k→32k also exceeds tol).
+Status: L799 independent re-implementation for B* DONE (agree). Other DEV rules (star selection, kill criteria, TEST fill, split balance) still owe re-implementation before G4b. B* remains CANDIDATE; freeze is Oliver's personal G4a. FT eval HELD.

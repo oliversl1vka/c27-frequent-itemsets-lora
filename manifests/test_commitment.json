@@ -1,0 +1,30 @@
+{
+ "n_test_candidates": 918,
+ "sha256_sorted_ids": "83bab34dec0bbd8ed1fe3bc73ae613383edb1806a4d4e5cfc65ac1fdeea49bdf",
+ "balance_gate": {
+  "result": "PASS",
+  "statistic": 0.0581,
+  "critical_99_9": 0.1521,
+  "n_dummy": 10000
+ },
+ "counts": {
+  "dsld|DEV": 32,
+  "dsld|DEV2": 27,
+  "dsld|PILOT": 15,
+  "dsld|RESERVE": 26,
+  "dsld|TEST_CAND": 235,
+  "dsld|TRAIN": 1647,
+  "fdc|DEV": 104,
+  "fdc|DEV2": 136,
+  "fdc|PILOT": 49,
+  "fdc|RESERVE": 76,
+  "fdc|TEST_CAND": 395,
+  "fdc|TRAIN": 9581,
+  "open|DEV": 72,
+  "open|DEV2": 66,
+  "open|PILOT": 36,
+  "open|RESERVE": 39,
+  "open|TEST_CAND": 288,
+  "open|TRAIN": 175
+ }
+}

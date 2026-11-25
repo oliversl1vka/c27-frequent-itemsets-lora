@@ -1,0 +1,461 @@
+{
+ "when": "2026-10-25T02:00:33+02:00",
+ "key": "sha256(manifests/licence_audit_input_blind.json)",
+ "key_hex": "d84e2fde735753fad3aa2078e28d248667aed2f7f022f28098fd3e8e7bb60491",
+ "n": 30,
+ "class_match": 30,
+ "sha_match": 0,
+ "mismatches": [],
+ "rows": [
+  {
+   "record_id": "uci:104",
+   "url": "https://archive.ics.uci.edu/dataset/104",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:604",
+   "url": "https://archive.ics.uci.edu/dataset/604",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:384",
+   "url": "https://archive.ics.uci.edu/dataset/384",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:365",
+   "url": "https://archive.ics.uci.edu/dataset/365",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:387",
+   "url": "https://archive.ics.uci.edu/dataset/387",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "openml:46978",
+   "url": "https://doi.org/10.24432/C5131M",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:151",
+   "url": "https://archive.ics.uci.edu/dataset/151",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:27",
+   "url": "https://archive.ics.uci.edu/dataset/27",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:390",
+   "url": "https://archive.ics.uci.edu/dataset/390",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:341",
+   "url": "https://archive.ics.uci.edu/dataset/341",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:540",
+   "url": "https://archive.ics.uci.edu/dataset/540",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:435",
+   "url": "https://archive.ics.uci.edu/dataset/435",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "openml:42901",
+   "url": "https://archive.ics.uci.edu/dataset/472/caesarian+section+classification+dataset",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:60",
+   "url": "https://archive.ics.uci.edu/dataset/60",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:507",
+   "url": "https://archive.ics.uci.edu/dataset/507",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:531",
+   "url": "https://archive.ics.uci.edu/dataset/531",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "openml:42872",
+   "url": "https://archive.ics.uci.edu/dataset/109/wine",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:513",
+   "url": "https://archive.ics.uci.edu/dataset/513",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:187",
+   "url": "https://archive.ics.uci.edu/dataset/187",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:344",
+   "url": "https://archive.ics.uci.edu/dataset/344",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:729",
+   "url": "https://archive.ics.uci.edu/dataset/729",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "openml:25",
+   "url": "https://archive.ics.uci.edu/dataset/47/horse+colic",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "openml:42864",
+   "url": "https://archive.ics.uci.edu/dataset/149/statlog+vehicle+silhouettes",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:272",
+   "url": "https://archive.ics.uci.edu/dataset/272",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:256",
+   "url": "https://archive.ics.uci.edu/dataset/256",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:190",
+   "url": "https://archive.ics.uci.edu/dataset/190",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:111",
+   "url": "https://archive.ics.uci.edu/dataset/111",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:359",
+   "url": "https://archive.ics.uci.edu/dataset/359",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "openml:13",
+   "url": "https://archive.ics.uci.edu/dataset/14/breast+cancer",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  },
+  {
+   "record_id": "uci:527",
+   "url": "https://archive.ics.uci.edu/dataset/527",
+   "http": 200,
+   "recorded_class": [
+    "CC-BY-4.0"
+   ],
+   "refetched_string": "Creative Commons Attribution 4",
+   "refetched_links": [
+    "creativecommons.org/licenses/by/4.0/legalcode"
+   ],
+   "refetched_class": "CC-BY-4.0",
+   "class_match": true,
+   "sha_match": false
+  }
+ ]
+}

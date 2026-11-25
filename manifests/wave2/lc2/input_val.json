@@ -1,0 +1,1411 @@
+{
+"columns": [
+"record_id",
+"eu_id",
+"eu_dataset_url",
+"csv_url",
+"publisher"
+],
+"rows": [
+[
+"eu:782df44c92125925",
+"http-lfu-landsh-de-pegel-110068-wasserstand",
+"https://data.europa.eu/data/datasets/http-lfu-landsh-de-pegel-110068-wasserstand",
+"https://hsi-sh.de/pegel/download/110068_w_messwerte.csv",
+"Landesamt für Umwelt (LfU)"
+],
+[
+"eu:2ed3e48ae8bbcca7",
+"ds2936",
+"https://data.europa.eu/data/datasets/ds2936",
+"https://dati.comune.milano.it/dataset/b72e2b3b-7985-4e76-b041-c3097941e3f5/resource/3fec6c91-4871-4c4f-813a-893145b5a24c/download/ds2936_presenze_quinquennio-2021-2026-giugno-2025.csv",
+"Comune di Milano - Area Servizio di Presidenza del Consiglio Comunale"
+],
+[
+"eu:5bbbb7220820beb6",
+"gis-hcmr-wms-lead_measurements_counts_all_years_2024",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-lead_measurements_counts_all_years_2024",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3ALead_Measurements_Counts_All_Years_2024&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:c08a6d98fd7d8987",
+"aspan-utenti-beneificiari-dei-servizi-erogati-dalla-u-o-immigrazione-anno-2024",
+"https://data.europa.eu/data/datasets/aspan-utenti-beneificiari-dei-servizi-erogati-dalla-u-o-immigrazione-anno-2024",
+"https://www.aspambitonove.it/shared/asp-ambito-9/documenti/Azienda/open-data/immigrazione%5Fcsv%5F2024.csv",
+"ASP Ambito 9"
+],
+[
+"eu:1b0731869ff4baf9",
+"gis-hcmr-wms-tbt_-measurementscount-_all_years",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-tbt_-measurementscount-_all_years",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3ATBT_%28measurementscount%29_All_Years&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:63c6b1668a428979",
+"gis-maroussi-wms-maroussi-ord_pol_artiotita",
+"https://data.europa.eu/data/datasets/gis-maroussi-wms-maroussi-ord_pol_artiotita",
+"https://gis.maroussi.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=maroussi%3Aord_pol_artiotita&outputFormat=csv",
+"Δήμος Αμαρουσίου"
+],
+[
+"eu:5e368dd999578161",
+"analisiinquinanteco2nellacittadilecce",
+"https://data.europa.eu/data/datasets/analisiinquinanteco2nellacittadilecce",
+"https://goo.gl/tBM55T",
+"Redazione O.D."
+],
+[
+"eu:d6f882981c50a739",
+"0e0835df-7456-4947-a3a9-d4dcdad8b14f",
+"https://data.europa.eu/data/datasets/0e0835df-7456-4947-a3a9-d4dcdad8b14f",
+"https://data.aeronomie.be/dataset/0e0835df-7456-4947-a3a9-d4dcdad8b14f/resource/366bbdf3-2790-462e-96d6-8dd26146b4ee/download/doas_no2cam_rome.csv",
+"Institut royal d'Aéronomie Spatiale de Belgique (IASB)"
+],
+[
+"eu:9630633d3b2a7c99",
+"p_tn-b233eecd-9cde-4fbd-b23d-27906f944d0d",
+"https://data.europa.eu/data/datasets/p_tn-b233eecd-9cde-4fbd-b23d-27906f944d0d",
+"https://www.agenzialavoro.tn.it/content/download/2815/41885/file/concorsi_banditi_nel_pubbligo_impiego_per_gruppi_professionali_MR.csv",
+"Agenzia del Lavoro"
+],
+[
+"eu:be433d253f93d0e1",
+"ds1114infanziaclasta",
+"https://data.europa.eu/data/datasets/ds1114infanziaclasta",
+"https://dati.istruzione.it/opendata/opendata/catalogo/elements1/INFANZIACLASTA20181920190831.csv",
+"Ministero dell'Istruzione, dell'Universita' e della Ricerca"
+],
+[
+"eu:deb47bd48ac471c5",
+"c_i187-accessi_portale_opendata_2026-1",
+"https://data.europa.eu/data/datasets/c_i187-accessi_portale_opendata_2026-1",
+"https://santafiora.ldpgis.it/metarepo2/api/datasets/accessi_portale_opendata_2026/resources/29/CSV",
+"Comune di Santa Fiora"
+],
+[
+"eu:cc28615ec1aacea3",
+"c-i240-comune-di-santa-maria-di-licodia-bandi-di-gara-e-contratti-aggiornati",
+"https://data.europa.eu/data/datasets/c-i240-comune-di-santa-maria-di-licodia-bandi-di-gara-e-contratti-aggiornati",
+"https://www.opendata.maggioli.cloud/dataset/d2d87b90-e6a1-422f-874e-854b90e6f174/resource/76b4f12c-70bb-42a8-903b-b49fd4ea50d2/download/comune-di-santa-maria-di-licodia-bandi-di-gara-e-contratti-aggiornati.csv",
+"Comune di Santa Maria di Licodia"
+],
+[
+"eu:02eb1f5cf9f6e1c9",
+"incidenti-stradali-dell-anno-2018-per-mese-e-territorio",
+"https://data.europa.eu/data/datasets/incidenti-stradali-dell-anno-2018-per-mese-e-territorio",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vT2yZocdKjFfLwqeGQixR1YpqpLI0TKzrOkkOXCecYn4fG1iXKy-bnwPnha0jT_icrUPSC0cS9y-3Ra/pub?output=csv",
+"Redazione OD"
+],
+[
+"eu:a9a9a9ca9c892c62",
+"c_b215-5tim-e7qy",
+"https://data.europa.eu/data/datasets/c_b215-5tim-e7qy",
+"https://www.dati.friuliveneziagiulia.it/api/views/5tim-e7qy/rows.csv?accessType=DOWNLOAD",
+"Insiel S.p.A."
+],
+[
+"eu:f34dd1c2a42efb09",
+"ee3c9aa5-c03d-4a4d-b8f9-373389ac27a4",
+"https://data.europa.eu/data/datasets/ee3c9aa5-c03d-4a4d-b8f9-373389ac27a4",
+"https://data.smartdublin.ie/dataset/ee3c9aa5-c03d-4a4d-b8f9-373389ac27a4/resource/5c42be87-359b-4759-bb1f-66871b792ab4/download/foi-disclosure-log-2022-dlr.xlsx",
+"Dún Laoghaire-Rathdown County Council"
+],
+[
+"eu:abc4b2921d092afb",
+"ds0255ediambientesta",
+"https://data.europa.eu/data/datasets/ds0255ediambientesta",
+"https://dati.istruzione.it/opendata/opendata/catalogo/elements1/EDIAMBIENTESTA20181920180901.csv",
+"Ministero dell'Istruzione, dell'Universita' e della Ricerca"
+],
+[
+"eu:cc932b9784aa2c3a",
+"c_a662-9aa47033-61ab-41e2-aedd-f995776160cd",
+"https://data.europa.eu/data/datasets/c_a662-9aa47033-61ab-41e2-aedd-f995776160cd",
+"https://opendata.comune.bari.it/dataset/adc861b8-fc2e-4544-b876-fe1322ced611/resource/c086e78f-d592-4e91-83e7-215bd845cf90/download/bagni-pubblici.csv",
+"Comune di Bari"
+],
+[
+"eu:1daef265d48d7faa",
+"3f7ba58e-e42e-4c1c-af01-0bebc71418ac",
+"https://data.europa.eu/data/datasets/3f7ba58e-e42e-4c1c-af01-0bebc71418ac",
+"https://avoindata.suomi.fi/data/dataset/3f7ba58e-e42e-4c1c-af01-0bebc71418ac/resource/a22d9a43-f519-4403-a346-e9c15cced13c/download/avoindata_tulosmaarat.csv",
+"Oulu"
+],
+[
+"eu:f8f2209e9acc22f3",
+"fcc3822b-2901-41da-9538-55e1b3a56adf",
+"https://data.europa.eu/data/datasets/fcc3822b-2901-41da-9538-55e1b3a56adf",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HRD45/CSV/1.0/en",
+"Health Research Board"
+],
+[
+"eu:25d780694775f0a7",
+"c_a334-c_a334_dataset_delibere",
+"https://data.europa.eu/data/datasets/c_a334-c_a334_dataset_delibere",
+"https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/C_A334_dataset_delibere.csv",
+"Comune di Appignano"
+],
+[
+"eu:8ad2035ad5204240",
+"c_d429-c_d429_dataset_delibere",
+"https://data.europa.eu/data/datasets/c_d429-c_d429_dataset_delibere",
+"https://www.comune.esanatoglia.mc.it/wp-content/blogs.dir/32/files/C_D429_dataset_delibere.csv",
+"Comune di Esanatoglia"
+],
+[
+"eu:e27442f4f82222dc",
+"c-b893-comune-di-casalgrande-condizioni-lavorative",
+"https://data.europa.eu/data/datasets/c-b893-comune-di-casalgrande-condizioni-lavorative",
+"https://www.opendata.maggioli.cloud/dataset/4cd2608c-8663-451e-87f5-000a17191d43/resource/5e590ab7-7442-49ac-90d5-d1c0cd336ec4/download/comune-di-casalgrande-condizioni-lavorative.csv",
+"Comune di Casalgrande"
+],
+[
+"eu:3e861b44919fa5f0",
+"c_e506-programma-di-riqualificazione-urbana-citta-rurale-2017",
+"https://data.europa.eu/data/datasets/c_e506-programma-di-riqualificazione-urbana-citta-rurale-2017",
+"https://goo.gl/MlCgS0",
+"Redazione O.D."
+],
+[
+"eu:8b5c6435f9cbc40b",
+"ds79",
+"https://data.europa.eu/data/datasets/ds79",
+"https://dati.comune.milano.it/dataset/74ec936a-8eaa-4ea3-8ecb-cdb9754b8d05/resource/411990a7-268b-4329-86aa-73eac73172c6/download/ds79_car_sh.csv",
+"Comune di Milano - Direzione Mobilità, Ambiente e Energia"
+],
+[
+"eu:015e7f2d4b71009b",
+"http-lfu-landsh-de-pegel-114131-wasserstand",
+"https://data.europa.eu/data/datasets/http-lfu-landsh-de-pegel-114131-wasserstand",
+"https://hsi-sh.de/pegel/download/114131_w_messwerte.csv",
+"Landesamt für Umwelt (LfU)"
+],
+[
+"eu:f2b868b4de8f9be1",
+"gis-dytiki-lesvos-wms-lesvosvec-ftp_pol_oria_diagrammaton",
+"https://data.europa.eu/data/datasets/gis-dytiki-lesvos-wms-lesvosvec-ftp_pol_oria_diagrammaton",
+"https://gis.mwlesvos.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=lesvosvec%3Aftp_pol_oria_diagrammaton&outputFormat=csv",
+"Δήμος Δυτικής Λέσβου"
+],
+[
+"eu:d6ad78d22ce5baa9",
+"ds355",
+"https://data.europa.eu/data/datasets/ds355",
+"https://dati.comune.milano.it/dataset/645180dc-1954-4514-b3e2-fbcb429cd4ac/resource/10ecb572-0d43-43ef-be2c-3d8447a2f529/download/ds355_popolazione_residenti_estero_2016-2020_.csv",
+"Comune di Milano - Unità Anagrafe e Messi Civici"
+],
+[
+"eu:65e1a12afccf7c3a",
+"ds2684",
+"https://data.europa.eu/data/datasets/ds2684",
+"https://dati.comune.milano.it/dataset/da6ef232-c873-4512-ae50-12926933b142/resource/1066ce45-959c-4b33-aab9-fc04c1f59718/download/ds2684_presenze_quinquennio-2021-2026-gennaio-2024.csv",
+"Comune di Milano - Area Servizio di Presidenza del Consiglio Comunale"
+],
+[
+"eu:0b1c78ffe3a669cf",
+"c_h223-8d17d026-4197-4516-9e4d-ea6e688e3c0f",
+"https://data.europa.eu/data/datasets/c_h223-8d17d026-4197-4516-9e4d-ea6e688e3c0f",
+"https://opendata.comune.re.it/dataset/90899570-6d7f-4aa0-8f66-e79dc9ebe18e/resource/ce74d9fd-97d4-4b91-9e27-cf5ebf5bd73e/download/cusersoliviedownloadsscolarizzazione20152016.csv",
+"Comune di Reggio nell'Emilia"
+],
+[
+"eu:c6fb0beedff71556",
+"r_puglia-monitoraggio-spesa-psr",
+"https://data.europa.eu/data/datasets/r_puglia-monitoraggio-spesa-psr",
+"https://dati.puglia.it/ckan/dataset/27f3b186-f92a-4d78-a7d0-82eea3421a92/resource/ddfd290b-14b9-4104-a1ae-33971ba5a114/download/dataset_psr.csv",
+"Dipartimento Agricoltura, sviluppo rurale e Ambientale - Sezione Attuazione dei Programmi Comunitari per l'agricoltura"
+],
+[
+"eu:cdce1a3ae064bc26",
+"0000778",
+"https://data.europa.eu/data/datasets/0000778",
+"https://risorse.comune.torino.it/opendata/statistica/immiemi/emi_18-30_statociv_2014-2018.csv",
+"Comune di Torino"
+],
+[
+"eu:0f3e2f9e6a5bc42d",
+"https-www-odwb-be-explore-dataset-namur-mobilite-amenagements-cyclables-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-namur-mobilite-amenagements-cyclables-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/namur-mobilite-amenagements-cyclables/exports/csv?use_labels=true#",
+"Stad Namen"
+],
+[
+"eu:55a1cc6f928a20df",
+"conbimte-statistiche-incidenti-stradali-nei-comuni-del-consorzio-bim-teramo-2023",
+"https://data.europa.eu/data/datasets/conbimte-statistiche-incidenti-stradali-nei-comuni-del-consorzio-bim-teramo-2023",
+"https://dati.bim-teramo.it/backend/media/datasets/files/15/Statistiche%20incidenti%20stradali%20nei%20Comuni%20del%20Consorzio%20BIM%20Teramo%202023.csv",
+"Consorzio BIM Vomano Tordino di Teramo"
+],
+[
+"eu:97308f35d46aeefc",
+"elencocomuniadeconomiaprevalentementeturisticaecittdarte",
+"https://data.europa.eu/data/datasets/elencocomuniadeconomiaprevalentementeturisticaecittdarte",
+"https://dati.puglia.it/ckan/dataset/93c6dd13-1eac-48ea-bb6a-d1de838a8dee/resource/df5e747e-d7bd-4708-afbb-c05193f1f9f7/download/dataset-comuni-ad-economia-turistica-e-citta-darte.csv",
+"Dipartimento Turismo, Economia della Cultura e Valorizzazione del Territorio - Sezione Turismo e Internazionalizzazione"
+],
+[
+"eu:ffc8c456d4525acd",
+"ds0270ediriduzconsenesta",
+"https://data.europa.eu/data/datasets/ds0270ediriduzconsenesta",
+"https://dati.istruzione.it/opendata/opendata/catalogo/elements1/EDIRIDUZCONSENESTA20171820180925.csv",
+"Ministero dell'Istruzione, dell'Universita' e della Ricerca"
+],
+[
+"eu:c995a28aa5daef16",
+"c_h223-c5fb5389-3b46-4609-a0d7-21873d0226c8",
+"https://data.europa.eu/data/datasets/c_h223-c5fb5389-3b46-4609-a0d7-21873d0226c8",
+"https://opendata.comune.re.it/dataset/719daba7-4189-4996-9ad7-ae22d2606246/resource/bdbbe961-6e4f-4094-aa0a-8e3651c7e6cf/download/ddocumentisvnelezioniesportazioneconsiglioregionale2014.csv",
+"Comune di Reggio nell'Emilia"
+],
+[
+"eu:a43e0b3141c43e3f",
+"649a5eca078190f8a2e77150",
+"https://data.europa.eu/data/datasets/649a5eca078190f8a2e77150",
+"https://transparencia.sns.gov.pt/explore/dataset/prevalencia-de-quedas-e-incidencias-de-ulceras-de-pressao/download?format=csv&timezone=Europe/Berlin&use_labels_for_header=true",
+"Administração Central do Sistema de Saúde (ACSS), I.P"
+],
+[
+"eu:3c693a8be0434c2a",
+"c_g273-d-51",
+"https://data.europa.eu/data/datasets/c_g273-d-51",
+"https://opendata.comune.palermo.it/js/server/uploads/dataset/csv/_21022013094557.csv",
+"Comune di Palermo"
+],
+[
+"eu:9ab9c5f94e0ffa05",
+"c_f749-c_f479_dataset_ricette-della-tradizione",
+"https://data.europa.eu/data/datasets/c_f749-c_f479_dataset_ricette-della-tradizione",
+"https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/csv/C_F479_dataset_ricette-della-tradizione_1640793717.csv",
+"COMUNE di Morrovalle"
+],
+[
+"eu:8f5b774ea0f0641e",
+"0001311",
+"https://data.europa.eu/data/datasets/0001311",
+"https://risorse.comune.torino.it/opendata/sicurezza/risultati_qualita_poliziamunicipale_2018.csv",
+"Comune di Torino"
+],
+[
+"eu:b317fb7a8943f0c8",
+"ds210",
+"https://data.europa.eu/data/datasets/ds210",
+"https://dati.comune.milano.it/dataset/afb1e302-42ca-4f69-94ce-84d1a4ce046f/resource/c854c2be-0b8e-4ed0-b882-a3c3a459d705/download/ds210_turismotempolibero_strutture_ricettive_arrivi_provenienza_2000-2024.csv",
+"Comune di Milano - Direzione Marketing Metropolitano"
+],
+[
+"eu:65942de23afb927f",
+"56d2b260-d62a-4850-b754-1d33cc716f3f",
+"https://data.europa.eu/data/datasets/56d2b260-d62a-4850-b754-1d33cc716f3f",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/IMA04/CSV/1.0/en",
+"Irish Maritime Development Office"
+],
+[
+"eu:89de681c37e5c255",
+"uni_ct-insegnamenti-2024-2025-di3a",
+"https://data.europa.eu/data/datasets/uni_ct-insegnamenti-2024-2025-di3a",
+"https://www.unict.it/open-data/insegnamenti-di3a-24-25.csv",
+"Universita' degli Studi di Catania"
+],
+[
+"eu:26bcdb14f4f3d782",
+"c_f585-rapporti-analisi-acque-balneazione-comune-roseto-abruzzi-2025",
+"https://data.europa.eu/data/datasets/c_f585-rapporti-analisi-acque-balneazione-comune-roseto-abruzzi-2025",
+"https://dati.comune.roseto.te.it/backend/media/datasets/files/5/Analisi%20acque%20di%20balneazione%202025-Comune_Roseto.csv",
+"Comune di Roseto degli Abruzzi"
+],
+[
+"eu:db647c163a6a88c0",
+"p_no-provinciadinovaraprevisione2025uscite",
+"https://data.europa.eu/data/datasets/p_no-provinciadinovaraprevisione2025uscite",
+"https://www.opendata.maggioli.cloud/dataset/f0c99ca5-87bb-457c-b13c-49a62f65d813/resource/a12d154a-88f6-4152-9118-7c688c12efae/download/provincia-di-novara-previsione2025uscite.csv",
+"Provincia di Novara"
+],
+[
+"eu:e1342e9411966ab7",
+"c-l049-comune-di-taranto-condizioni-lavorative",
+"https://data.europa.eu/data/datasets/c-l049-comune-di-taranto-condizioni-lavorative",
+"https://www.opendata.maggioli.cloud/dataset/22562611-5ae1-46e8-91c9-bd09a5b01496/resource/40c81719-f02b-4bf4-95ef-75a0a6644e1f/download/comune-di-taranto-condizioni-lavorative.csv",
+"Comune di Taranto"
+],
+[
+"eu:e8f8ac8af12ea831",
+"c_a944-presenze-musei",
+"https://data.europa.eu/data/datasets/c_a944-presenze-musei",
+"https://opendata.comune.bologna.it/api/v2/catalog/datasets/presenze-musei/exports/csv?use_labels=true",
+"Settore Musei Civici Bologna"
+],
+[
+"eu:cb8dcbdd21c5f947",
+"411601c9-2201-4753-bddf-14cb168046da",
+"https://data.europa.eu/data/datasets/411601c9-2201-4753-bddf-14cb168046da",
+"https://data.gov.gr/dataset/411601c9-2201-4753-bddf-14cb168046da/resource/d38595bb-ab19-4007-a77f-091e00f6bece/download/ver2.csv",
+"Τμήμα  Β’ - Ψηφιακού Σχεδιασμού και Ανάπτυξης Εφαρμογών Ανώτατης Εκπαίδευσης (Διεύθυνση Ηλεκτρονικής Διακυβέρνησης)"
+],
+[
+"eu:20b53d049885f337",
+"ipres-risultati-economici-delle-unita-locali-di-imprese-in-puglia",
+"https://data.europa.eu/data/datasets/ipres-risultati-economici-delle-unita-locali-di-imprese-in-puglia",
+"http://www.opendataipres.it/dataset/68235682-c4b3-4f4d-9bb6-bd9b1ca8400e/resource/1db4946b-d124-4c01-accf-3e3551474b74/download/indicatori-economici-comuni-servizi-2020.csv",
+"Fondazione IPRES"
+],
+[
+"eu:ac211e3263f5d602",
+"arpap-wd-ta-resoconto",
+"https://data.europa.eu/data/datasets/arpap-wd-ta-resoconto",
+"https://dati.arpa.puglia.it/ArpaWind/windday/csv?anno=2024",
+"ARPAP"
+],
+[
+"eu:ce9c8803d0fef7c2",
+"c_l517-c_l517_dataset_ricette-della-tradizione",
+"https://data.europa.eu/data/datasets/c_l517-c_l517_dataset_ricette-della-tradizione",
+"https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/csv/C_L517_dataset_ricette-della-tradizione_1640796572.csv",
+"Comune di Ussita"
+],
+[
+"eu:ad39584395b6696a",
+"gis-ilion-wms-ilionvec-ugs_pol_pinakes_apochetefsis",
+"https://data.europa.eu/data/datasets/gis-ilion-wms-ilionvec-ugs_pol_pinakes_apochetefsis",
+"https://gis.ilion.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=ilionvec%3Augs_pol_pinakes_apochetefsis&outputFormat=csv",
+"Δήμος Ιλίου"
+],
+[
+"eu:3f0cdd355b658f30",
+"c-b296-comune-di-bussolengo-mezzi-temporanei-pubblicit-",
+"https://data.europa.eu/data/datasets/c-b296-comune-di-bussolengo-mezzi-temporanei-pubblicit-",
+"https://www.opendata.maggioli.cloud/dataset/9420724c-8e5f-4d4c-94d4-0b8cdd04257b/resource/7add0776-4347-41cd-90e0-0f91c840dd87/download/comune-di-bussolengo-mezzi-temporanei-pubblicit.csv",
+"Comune di Bussolengo"
+],
+[
+"eu:fb3b9c799a1922a3",
+"uni_ba-iscritti-uniba-corsi-di-laurea-per-anno-di-corso",
+"https://data.europa.eu/data/datasets/uni_ba-iscritti-uniba-corsi-di-laurea-per-anno-di-corso",
+"https://uoabd-ftp.uniba.it/public/iscritti_anno_2019.csv",
+"Università degli Studi di Bari - Aldo Moro"
+],
+[
+"eu:d1ee570ce93f4edd",
+"https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-bildung_-_grund-_und_mittelschulen_-_durchschnittliche_klassenstaerke",
+"https://data.europa.eu/data/datasets/https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-bildung_-_grund-_und_mittelschulen_-_durchschnittliche_klassenstaerke",
+"http://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-bildung_-_grund-_und_mittelschulen_-_durchschnittliche_klassenstaerke/content.csv",
+"Stadt Augsburg Amt für Statistik und Stadtforschung"
+],
+[
+"eu:6db051e1edd92873",
+"c_d429-c_d429_dataset_prodotti-enogastronomici",
+"https://data.europa.eu/data/datasets/c_d429-c_d429_dataset_prodotti-enogastronomici",
+"https://www.comune.esanatoglia.mc.it/wp-content/blogs.dir/32/files/csv/C_D429_dataset_prodotti-enogastronomici_1640789483.csv",
+"Comune di Esanatoglia"
+],
+[
+"eu:000b0a4b72db4859",
+"c_f027-delibere-giunta-pubblicate-comune-di-massafra-2024",
+"https://data.europa.eu/data/datasets/c_f027-delibere-giunta-pubblicate-comune-di-massafra-2024",
+"https://dati.puglia.it/ckan/dataset/8c922eeb-67b1-4666-b477-4dfc80aea13b/resource/79a8f6ae-5b75-43f7-8de5-cdbd4921c079/download/delibere-giunta-pubblicate-2024-gs.csv",
+"Comune di Massafra"
+],
+[
+"eu:7adec4a0726a8ac6",
+"44d6c71e-d956-41f9-ada6-d31b7793236f",
+"https://data.europa.eu/data/datasets/44d6c71e-d956-41f9-ada6-d31b7793236f",
+"https://geodaten.graz.at/webshare/OGD/Kategorien/Verkehr/CSV/Behindertenparkplaetze_Graz.csv",
+"Stadt Graz"
+],
+[
+"eu:99e9422335934a32",
+"r_puglia-pagamenti-regione-puglia-ai-comuni",
+"https://data.europa.eu/data/datasets/r_puglia-pagamenti-regione-puglia-ai-comuni",
+"https://dati.puglia.it/ckan/dataset/2a419c25-6ce1-4e56-8015-a9f7be221bef/resource/bcd9cd03-ed58-42eb-b971-d81712e82994/download/pagamenti-ai-comuni-_mandati-titolo-i-ii-spesa_2024.csv",
+"Sezione Bilancio e Ragioneria"
+],
+[
+"eu:d86d681463360b4a",
+"gis-agrinio-wms-agriniovec-prp_poi_nekrotafeio_v",
+"https://data.europa.eu/data/datasets/gis-agrinio-wms-agriniovec-prp_poi_nekrotafeio_v",
+"https://gis.agrinio.gov.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=agriniovec%3Aprp_poi_nekrotafeio_v&outputFormat=csv",
+"Δήμος Αγρινίου"
+],
+[
+"eu:e1d3dfc1128de8ed",
+"c46fa8a9-b073-4b1b-b724-23bf8028deac~~1",
+"https://data.europa.eu/data/datasets/c46fa8a9-b073-4b1b-b724-23bf8028deac~~1",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/PPA04/CSV/1.0/en",
+"Department of Transport"
+],
+[
+"eu:42148d2ff0487e57",
+"c-d607-comune-di-fiorano-modenese-trend-demografico",
+"https://data.europa.eu/data/datasets/c-d607-comune-di-fiorano-modenese-trend-demografico",
+"https://www.opendata.maggioli.cloud/dataset/32b64b48-d0c6-4006-bed5-ef4e1b7cbabd/resource/38f14986-db2d-49cf-aba4-77799725d794/download/comune-di-fiorano-modenese-trend-demografico.csv",
+"Comune di Fiorano Modenese"
+],
+[
+"eu:2438f9d6c606318d",
+"ds2799",
+"https://data.europa.eu/data/datasets/ds2799",
+"https://dati.comune.milano.it/dataset/57afffad-7a63-436a-9e92-530d674ba0a9/resource/f7f4be94-6a09-4815-a017-e83ad5df003e/download/ds2799_presenze_quinquennio-2021-2026-luglio-2024.csv",
+"Comune di Milano - Area Servizio di Presidenza del Consiglio Comunale"
+],
+[
+"eu:7fc9ff75d62a6ecc",
+"ds71",
+"https://data.europa.eu/data/datasets/ds71",
+"https://dati.comune.milano.it/dataset/94db49f1-464c-4365-979f-d6e0df2b0ad7/resource/62071744-45e8-4dd4-9aa4-da480e4a87e2/download/ds71_mov_pop-1880-2024.csv",
+"Comune di Milano - Unità Anagrafe e Messi Civici"
+],
+[
+"eu:af59a0c48c43e09d",
+"ds2972",
+"https://data.europa.eu/data/datasets/ds2972",
+"https://dati.comune.milano.it/dataset/9f687a83-9a98-417a-abe1-9818c4a14ffc/resource/1b873c4a-4262-4c85-975c-df356c123908/download/ds2972_corsidiformazione.csv",
+"Comune di Milano - Direzione Lavoro Giovani e Sport"
+],
+[
+"eu:fb1854033b76e4d2",
+"c_d383-669j-rmmb",
+"https://data.europa.eu/data/datasets/c_d383-669j-rmmb",
+"https://www.dati.friuliveneziagiulia.it/api/views/669j-rmmb/rows.csv?accessType=DOWNLOAD",
+"Insiel S.p.A."
+],
+[
+"eu:a4661d749ad3ba4d",
+"aaef7835-07af-4e03-a20f-769ae82bb41b",
+"https://data.europa.eu/data/datasets/aaef7835-07af-4e03-a20f-769ae82bb41b",
+"https://dati.regione.umbria.it/dataset/aaef7835-07af-4e03-a20f-769ae82bb41b/resource/2b190c3c-e9a7-4edb-bf29-b9c44db4af7a/download/rimborsiemergenzeregionalicleaned.csv",
+"Direzione regionale Governo del territorio, ambiente e protezione civile | SERVIZIO: Protezione civile ed emergenze"
+],
+[
+"eu:56fa7381d7d6ad50",
+"c-l831-comune-di-viano-fabbricati-attivi",
+"https://data.europa.eu/data/datasets/c-l831-comune-di-viano-fabbricati-attivi",
+"https://www.opendata.maggioli.cloud/dataset/7490df7f-3919-4060-ae34-bc533bc20bea/resource/871c0a96-863c-438e-8359-666172cf6fb5/download/comune-di-viano-fabbricati-attivi.csv",
+"Comune di Viano"
+],
+[
+"eu:436c09367354864d",
+"p-fc-provincia-di-forli-cesena-conteggio-protocolli-per-ufficio-2022",
+"https://data.europa.eu/data/datasets/p-fc-provincia-di-forli-cesena-conteggio-protocolli-per-ufficio-2022",
+"https://www.opendata.maggioli.cloud/dataset/79ad2a5b-058a-4bcd-afe1-51818be07e31/resource/835b2ed9-9645-4f9b-a6a4-333d4e6568a2/download/provincia-di-forli-cesena-conteggio-protocolli-per-ufficio-2022.csv",
+"Provincia di Forli' Cesena"
+],
+[
+"eu:4a4b39a3cca7b5f4",
+"ds1683",
+"https://data.europa.eu/data/datasets/ds1683",
+"https://dati.comune.milano.it/dataset/c7af731f-7137-42c7-a6b0-14108e7fac3e/resource/7617b1d4-2ccb-481c-a1b7-9a3abbac9766/download/ds1683_territorio_popolazione_ed_edifici_a_rischio_idrogeologico_.csv",
+"ASR Lombardia"
+],
+[
+"eu:274e32ce9047c0bf",
+"m2211",
+"https://data.europa.eu/data/datasets/m2211",
+"https://opendata.inps.it/download/dataset/migr2021/ID-5716.csv",
+"Istituto Nazionale Previdenza Sociale"
+],
+[
+"eu:8962142e3708cda8",
+"gis-chalandri-wms-v_akiniti_periousia_dimou_poi",
+"https://data.europa.eu/data/datasets/gis-chalandri-wms-v_akiniti_periousia_dimou_poi",
+"https://services.chalandri.gr/geoserver/Dimos_Chalandriou/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Dimos_Chalandriou%3Av_akiniti_periousia_dimou_poi&outputFormat=csv",
+"Δήμος Χαλανδρίου"
+],
+[
+"eu:160be025cd5863ad",
+"b6890b72-a4ad-4c22-a5dd-19dac76c35ff",
+"https://data.europa.eu/data/datasets/b6890b72-a4ad-4c22-a5dd-19dac76c35ff",
+"https://opendata.arcgis.com/datasets/bf9111766a1e401cbf0d3d11e54e3dab_0.csv",
+"Wicklow County Council"
+],
+[
+"eu:79491540d15969e2",
+"d78cf98d-5313-46f3-8dff-70c464ac8a72",
+"https://data.europa.eu/data/datasets/d78cf98d-5313-46f3-8dff-70c464ac8a72",
+"https://opendatacomunegenova.s3.eu-south-1.amazonaws.com/risorse/QLESIONI.csv",
+"Comune di Genova"
+],
+[
+"eu:a01f109bfbefc19a",
+"c-d783-comune-di-frassinoro-famiglie-con-stranieri-per-via",
+"https://data.europa.eu/data/datasets/c-d783-comune-di-frassinoro-famiglie-con-stranieri-per-via",
+"https://www.opendata.maggioli.cloud/dataset/8c9b14fb-27b9-499d-947f-86d3705dc1e8/resource/19df432b-8b84-4fdf-be06-a2c3ab2c6f04/download/comune-di-frassinoro-famiglie-con-stranieri-per-via.csv",
+"Comune di Frassinoro"
+],
+[
+"eu:cf2861efe5f03847",
+"c_i452_famiglie-con-almeno-uno-straniero-2020",
+"https://data.europa.eu/data/datasets/c_i452_famiglie-con-almeno-uno-straniero-2020",
+"https://www.comune.sassari.it/.galleries/doc-testi%5Famm%5Ftrasp/famiglie%5Fcon%5Fstranieri%5F2020.csv",
+"Comune di Sassari"
+],
+[
+"eu:9bff797b04dd02cd",
+"https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-bau-_und_wohnungswesen_-_bauueberhang_im_neubau_am_jahresende",
+"https://data.europa.eu/data/datasets/https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-bau-_und_wohnungswesen_-_bauueberhang_im_neubau_am_jahresende",
+"http://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-bau-_und_wohnungswesen_-_bauueberhang_im_neubau_am_jahresende/content.csv",
+"Stadt Augsburg Amt für Statistik und Stadtforschung"
+],
+[
+"eu:9717aac48a14c5ff",
+"c_f257-1675848771970",
+"https://data.europa.eu/data/datasets/c_f257-1675848771970",
+"https://geonext.comune.modena.it/geoservernext//Modena/Toponomastica_stradale_preview/wfs?service=WFS&version=1.3.0&request=GetFeature&typename=Modena:Toponomastica_stradale_preview&outputformat=csv",
+"Settore Smart City, servizi demografici e partecipazione"
+],
+[
+"eu:d9810dfec9411b1a",
+"c475948d-70b5-4297-a431-bb78d63bdaf6",
+"https://data.europa.eu/data/datasets/c475948d-70b5-4297-a431-bb78d63bdaf6",
+"https://data.fingal.ie/api/download/v1/items/814d518a8f404220819939d07e3b232a/csv?layers=0",
+"Fingal County Council"
+],
+[
+"eu:994b1ca8ad46dc85",
+"gis-hcmr-wms-triphenyltin_concentration_median_values",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-triphenyltin_concentration_median_values",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3Atriphenyltin_concentration_median_values&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:4006e4eecd4805ec",
+"ds852",
+"https://data.europa.eu/data/datasets/ds852",
+"https://dati.comune.milano.it/dataset/1c805cac-1aac-4890-8bef-73c404f41575/resource/b49cf55d-c11a-46ee-989b-8cf9c8c88af1/download/ds852_rifiuti_urbani_2014.csv",
+"ARPA Lombardia"
+],
+[
+"eu:b6264b5a865b2069",
+"4889a3cc-a240-4fa9-952e-225df7d66d4e",
+"https://data.europa.eu/data/datasets/4889a3cc-a240-4fa9-952e-225df7d66d4e",
+"https://data.apdkritis.gov.gr/sites/default/files/m_rousoxwria_monthly.csv",
+"Διεύθυνση Υδάτων"
+],
+[
+"eu:e8036171f0fa2113",
+"a155df8a-09a8-46e3-871f-066caf949909",
+"https://data.europa.eu/data/datasets/a155df8a-09a8-46e3-871f-066caf949909",
+"http://www.revenue.ie/en/corporate/documents/statistics/registrations/sheriff-solicitor-enforcement.csv",
+"Revenue Commissioners"
+],
+[
+"eu:43f71382a4d09df2",
+"c-h628-comune-di-rubiera-famiglie-residenti-per-via",
+"https://data.europa.eu/data/datasets/c-h628-comune-di-rubiera-famiglie-residenti-per-via",
+"https://www.opendata.maggioli.cloud/dataset/57b9c0f4-e57a-490b-9bb9-186e93172786/resource/f3b6fe90-d5b5-43c2-8b29-5ce5995a07b2/download/comune-di-rubiera-famiglie-residenti-per-via.csv",
+"Comune di Rubiera"
+],
+[
+"eu:bc1a78853a5db1ec",
+"unite-distribuzione-contribuzione-2021-2022",
+"https://data.europa.eu/data/datasets/unite-distribuzione-contribuzione-2021-2022",
+"https://raw.githubusercontent.com/Universita-degli-Studi-di-Teramo/OpenData/refs/heads/main/catalogo/distribuzione-contribuzione-2022-2023.csv",
+"Università degli Studi di Teramo"
+],
+[
+"eu:c3142fc5bf655fc3",
+"c_f839-d-00014",
+"https://data.europa.eu/data/datasets/c_f839-d-00014",
+"https://dati.comune.napoli.it/dataset/717e6fca-13f1-47f5-9ba6-083a978b7ebc/resource/9ff8967c-04c3-45a2-a295-d62dfa49157a/download/report_suap_ambito_apertura_cessazione_municipalita.csv",
+"Area Sviluppo Socio Economico e Turismo"
+],
+[
+"eu:988c02ca597ce2fc",
+"c-e621-comune-di-livigno-calcolato-annuale-rifiuti-solidi-urbani",
+"https://data.europa.eu/data/datasets/c-e621-comune-di-livigno-calcolato-annuale-rifiuti-solidi-urbani",
+"https://www.opendata.maggioli.cloud/dataset/e9381e62-84e5-4b1b-8d01-6533da84e3be/resource/90ab5bef-621d-4c05-a2b6-fc7aaa694efd/download/comune-di-livigno-calcolato-annuale-rifiuti-solidi-urbani.csv",
+"comune-di-livigno"
+],
+[
+"eu:90ac7404b6b3a618",
+"c_d429-provvedimenti-organo-di-indirizzo-politico",
+"https://data.europa.eu/data/datasets/c_d429-provvedimenti-organo-di-indirizzo-politico",
+"https://www.comune.esanatoglia.mc.it/wp-content/blogs.dir/32/files/C_D429_dataset_delibere.csv",
+"Comune di Esanatoglia"
+],
+[
+"eu:638a15384c6d3a0c",
+"gis-hcmr-wms-all_ddt-measurementscount",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-all_ddt-measurementscount",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3AAll_DDT%28measurementscount%29&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:a800c3eec042fca5",
+"c_d853-c_d853_dataset_ricette-della-tradizione",
+"https://data.europa.eu/data/datasets/c_d853-c_d853_dataset_ricette-della-tradizione",
+"https://www.comune.gagliole.mc.it/wp-content/blogs.dir/36/files/csv/C_D853_dataset_ricette-della-tradizione_1640790011.csv",
+"Comune di Gagliole"
+],
+[
+"eu:33f8ec7e190d7a31",
+"c-c621-comune-di-chiavari-bandi-di-gara-e-contratti",
+"https://data.europa.eu/data/datasets/c-c621-comune-di-chiavari-bandi-di-gara-e-contratti",
+"https://www.opendata.maggioli.cloud/dataset/5a58d73b-e101-4401-ada5-0507b3f7e6d5/resource/a18271a4-a1f0-436b-bf0c-956fc52d2952/download/open-data-comune-di-chiavari-bandi-di-gara-e-contratti.csv",
+"Comune di Chiavari"
+],
+[
+"eu:fdca8492c7aeac03",
+"ds1282",
+"https://data.europa.eu/data/datasets/ds1282",
+"https://dati.comune.milano.it/dataset/80e3abc1-0ec2-4919-b623-2ed202dadd1f/resource/add9231f-42a4-4d1d-9017-91da5e1a89ad/download/esercizi-extra-alberghieri-2005.csv",
+"ASR Lombardia"
+],
+[
+"eu:fee88a55b357766b",
+"gis-hcmr-wms-mercury-measurementscount",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-mercury-measurementscount",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3AMercury%28measurementscount%29&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:ea6bbc6bdbe64628",
+"c_a944-disponibilita-parcheggi-storico",
+"https://data.europa.eu/data/datasets/c_a944-disponibilita-parcheggi-storico",
+"https://opendata.comune.bologna.it/api/v2/catalog/datasets/disponibilita-parcheggi-storico/exports/csv?use_labels=true",
+"Comune di Bologna - Innovazione Digitale e Dati"
+],
+[
+"eu:fdd886d019660cdd",
+"ds779",
+"https://data.europa.eu/data/datasets/ds779",
+"https://dati.comune.milano.it/dataset/55a1dbf1-0442-48df-bffe-4f2615b1c473/resource/497a8344-12db-4c1a-a0a9-fbdb2ee47370/download/v2_accessigiornalieri_areacundefined_2012.csv",
+"Comune di Milano - Direzione Mobilità e Trasporti"
+],
+[
+"eu:fbc75531843dc510",
+"c_g690-c_g690_dataset_delibere",
+"https://data.europa.eu/data/datasets/c_g690-c_g690_dataset_delibere",
+"https://www.comune.pioraco.mc.it/wp-content/blogs.dir/50/files/C_G690_dataset_delibere.csv",
+"COMUNE DI Pioraco"
+],
+[
+"eu:278073837b402573",
+"c-c014-comune-di-cassina-de-pecchi-fabbricati-attivi",
+"https://data.europa.eu/data/datasets/c-c014-comune-di-cassina-de-pecchi-fabbricati-attivi",
+"https://www.opendata.maggioli.cloud/dataset/a8da3d1a-fcf7-4223-8a85-27184bddfe8f/resource/a0492948-ad95-47c2-a55a-27ed63a47e96/download/comune-di-cassina-de-pecchi-fabbricati-attivi.csv",
+"Comune di Cassina De Pecchi"
+],
+[
+"eu:ea39ae0fcb10d90b",
+"ce7b15fc-ea05-43db-a619-6fb57ebb92f9",
+"https://data.europa.eu/data/datasets/ce7b15fc-ea05-43db-a619-6fb57ebb92f9",
+"https://dati.regione.umbria.it/dataset/ce7b15fc-ea05-43db-a619-6fb57ebb92f9/resource/f290cf63-1a91-40bb-9f4f-eb6d0562384b/download/progettipac.csv",
+"Direzione regionale Risorse, programmazione, cultura, turismo | Servizio Affari europei, programmazione, indirizzo, monitoraggio e controllo FESR"
+],
+[
+"eu:56310b270676d4e6",
+"ds2195",
+"https://data.europa.eu/data/datasets/ds2195",
+"https://dati.comune.milano.it/dataset/c0c422ba-5533-43cc-a324-31d8e459b6e1/resource/c86a11cd-3510-40db-922c-16ec405fe961/download/ds2195_presenze_quinquennio-2021-2026-gennaio-2023.csv",
+"Comune di Milano - Area Servizio di Presidenza del Consiglio Comunale"
+],
+[
+"eu:4720d2e6d7c28b6a",
+"ds2643",
+"https://data.europa.eu/data/datasets/ds2643",
+"https://dati.comune.milano.it/dataset/2f601e5a-65c2-4db3-af0c-641ad7ebb721/resource/d13b022a-8dec-407c-82cd-0c8d4547c41f/download/umidita_relativa-2022.csv",
+"ARPA Lombardia"
+],
+[
+"eu:26d61c322f3f32c5",
+"wahlsprengelgrenzen-2014-graz",
+"https://data.europa.eu/data/datasets/wahlsprengelgrenzen-2014-graz",
+"https://geodaten.graz.at/webshare/OGD/Kategorien/Regierung_Oeffentlicher_Sektor/CSV/Wahlsprengelgrenzen_2014_Graz_EU.csv",
+""
+],
+[
+"eu:3369c0188d48544c",
+"pericolositafrana",
+"https://data.europa.eu/data/datasets/pericolositafrana",
+"http://odn.comune.prato.it/dataset/c8468757-ba41-4a0b-a91b-362936cc2b86/resource/a8506f7f-be4d-4625-ac9f-a6e1efa08e68/download/pericolositafrana.csv",
+"Comune di Prato"
+],
+[
+"eu:784e2198db14e6ed",
+"gis-hcmr-wms-nickel_measurements_counts_all_years_2024",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-nickel_measurements_counts_all_years_2024",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3ANickel_Measurements_Counts_All_Years_2024&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:c13f9d565923a628",
+"itp-dipartimento-mensile",
+"https://data.europa.eu/data/datasets/itp-dipartimento-mensile",
+"https://dati.regione.sicilia.it/dataset/bb85cc80-ff74-438b-9714-1aee8a68339b/resource/6e6007ee-3295-43c0-b318-27514d23c03c/download/itp_mese_03-09.csv",
+"Regione Siciliana"
+],
+[
+"eu:951bf5ec96ac7955",
+"c7342987-c8cf-4666-ac4b-f071bcdb611c",
+"https://data.europa.eu/data/datasets/c7342987-c8cf-4666-ac4b-f071bcdb611c",
+"https://data.fingal.ie/api/download/v1/items/d870b563e4a24aea89a4a7d490befe50/csv?layers=0",
+"Fingal County Council"
+],
+[
+"eu:75bccfe962922530",
+"bb14ee4b-efd7-410b-ba48-e412ffccdb91",
+"https://data.europa.eu/data/datasets/bb14ee4b-efd7-410b-ba48-e412ffccdb91",
+"https://data.gov.gr/dataset/bb14ee4b-efd7-410b-ba48-e412ffccdb91/resource/9cc7d1d3-ce7e-42a7-8d6e-fed52b10c333/download/..csv",
+"Δ/νση Περιβάλλοντος & Χωρικού Σχεδιασμού Ηπείρου"
+],
+[
+"eu:861b00806508a15d",
+"izs_um-elenco-vaccini-prodotti",
+"https://data.europa.eu/data/datasets/izs_um-elenco-vaccini-prodotti",
+"https://view.izsum.it/open-data/od-vaccini-prodotti.csv",
+"Istituto Zooprofilattico Sperimentale dell'Umbria e delle Marche"
+],
+[
+"eu:d9bd1c95486221c0",
+"c_e463-attivita-edilizia-2024",
+"https://data.europa.eu/data/datasets/c_e463-attivita-edilizia-2024",
+"https://www.istanze.spezianet.it/opendata/file-opendata/pratiche-edilizie-2024.csv",
+"Comune di La Spezia"
+],
+[
+"eu:bc973165d1731a2d",
+"c_a944-referendum-2025-quesito-5-affluenza",
+"https://data.europa.eu/data/datasets/c_a944-referendum-2025-quesito-5-affluenza",
+"https://opendata.comune.bologna.it/api/v2/catalog/datasets/referendum-2025-quesito-5-affluenza/exports/csv?use_labels=true",
+"Comune di Bologna - Segreteria Generale"
+],
+[
+"eu:2f9800fb50ed7468",
+"http-lfu-landsh-de-pegel-114417-wasserstand",
+"https://data.europa.eu/data/datasets/http-lfu-landsh-de-pegel-114417-wasserstand",
+"https://hsi-sh.de/pegel/download/114417_w_messwerte.csv",
+"Landesamt für Umwelt (LfU)"
+],
+[
+"eu:3638ccde377b595c",
+"c_c573-1762170394580",
+"https://data.europa.eu/data/datasets/c_c573-1762170394580",
+"https://servizisit.unionevallesavio.it/geonextservices/gnsvcopendata/csv/1/OD_S_ORDINE_PUBBLICO_SICUREZZA",
+"Ufficio SIT e Open Data - Unione Valle Savio"
+],
+[
+"eu:5babbda9a8bbf172",
+"ds2052",
+"https://data.europa.eu/data/datasets/ds2052",
+"https://dati.comune.milano.it/dataset/c7d739b7-f61c-4174-86b2-f0e1a29f2d66/resource/a5a6ff54-203a-40f8-8e4c-6e9229df6a66/download/quotazioni_omi_locazione_2011_2.csv",
+"Agenzia delle Entrate"
+],
+[
+"eu:86a35cc3526adc54",
+"0001577",
+"https://data.europa.eu/data/datasets/0001577",
+"https://risorse.comune.torino.it/opendata/turismo/regpie_anagrafica_aziende_turistiche_locali_provTO_2016.csv",
+"Regione Piemonte"
+],
+[
+"eu:49b5bf1d33bb11fd",
+"197",
+"https://data.europa.eu/data/datasets/197",
+"https://www.duva-server.de/psp2dcat/dataset/de-bw-pforzheim-oeffentliche_versorgung_strom_gas_waerme_und_entsorgung_seit_1997/content.csv",
+"Stadt Pforzheim"
+],
+[
+"eu:ff07d0b61e058536",
+"c_c770-c_c770_dataset_suap-perido-eventi_2020",
+"https://data.europa.eu/data/datasets/c_c770-c_c770_dataset_suap-perido-eventi_2020",
+"https://www.comune.civitanova.mc.it/wp-content/blogs.dir/9/files/csv/C_C770_dataset_SuapPeriodoEventi_2020_1601311965.csv",
+"Comune di Civitanova Marche"
+],
+[
+"eu:e0276c8fea2cedeb",
+"2f3577f7-8e5e-4828-831e-a08e2b69b657",
+"https://data.europa.eu/data/datasets/2f3577f7-8e5e-4828-831e-a08e2b69b657",
+"https://www.revenue.ie/en/corporate/documents/statistics/income-distributors/allowable-expenses.csv",
+"Revenue Commissioners"
+],
+[
+"eu:4915a0c0f42bef72",
+"ds1573",
+"https://data.europa.eu/data/datasets/ds1573",
+"https://dati.comune.milano.it/dataset/376d8b11-434d-4d21-adcd-25aaab08f331/resource/dbd7417a-41e8-4097-a1c4-67094983bab1/download/ds1573_gas_milano_smc_2019_2020__.csv",
+"A2A Energia SPA"
+],
+[
+"eu:a359bf5f217729f5",
+"ds2047",
+"https://data.europa.eu/data/datasets/ds2047",
+"https://dati.comune.milano.it/dataset/c1f21681-adcb-4326-83f4-fd1cbb3219b6/resource/b36ac554-3b3f-4a74-8139-643a66520e08/download/quotazioni_omi_compravendita_2012_2.csv",
+"Agenzia delle Entrate"
+],
+[
+"eu:902e8e555796f87a",
+"entrate_per_categoria_e_provincia",
+"https://data.europa.eu/data/datasets/entrate_per_categoria_e_provincia",
+"https://dati.regione.sicilia.it/dataset/449c6ecb-0030-4fce-aa17-2b20b90b22ca/resource/7e1f2ff3-3ae1-400f-8d8d-3dece1e4ac7d/download/entrate_per_categoria_e_provincia.csv",
+"Assessorato dell'economia"
+],
+[
+"eu:d463b4a62348a467",
+"gis-hcmr-wms-mercury_-measurementscount-_all_years",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-mercury_-measurementscount-_all_years",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3AMercury_%28measurementscount%29_All_Years&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:0d2dcda4407506f0",
+"fb7fe1f0-c8e9-44d2-b278-5ca9d70a8b3b",
+"https://data.europa.eu/data/datasets/fb7fe1f0-c8e9-44d2-b278-5ca9d70a8b3b",
+"https://assets.gov.ie/static/documents/1fa05a99/20260514-FOI-Disclosure-Log-Q1-2026-csv_1.csv",
+"Department of Culture, Communications and Sport"
+],
+[
+"eu:d4c69fd11f2af197",
+"5c1efafda372b5df061d7e928435069b7b57465120773f0917e407c8c684f892",
+"https://data.europa.eu/data/datasets/5c1efafda372b5df061d7e928435069b7b57465120773f0917e407c8c684f892",
+"https://www.dati.gov.it/sites/default/files/agdogane_rete-di-vendita-dei-tabacchi.csv",
+"Agenzia delle Dogane e dei Monopoli"
+],
+[
+"eu:6e75217c57bd7c79",
+"0000680",
+"https://data.europa.eu/data/datasets/0000680",
+"https://risorse.comune.torino.it/opendata/consiglio_comunale/votazioni_consiglio/votazioni2018.csv",
+"Comune di Torino"
+],
+[
+"eu:ad9a7ccf2b9741b1",
+"c_h323-c_h323_dataset_delibere",
+"https://data.europa.eu/data/datasets/c_h323-c_h323_dataset_delibere",
+"https://www.comune.ripesanginesio.mc.it/wp-content/blogs.dir/54/files/C_H323_dataset_delibere.csv",
+"COMUNE DI Ripe San Ginesio"
+],
+[
+"eu:ad03064fb0f214ca",
+"e730d034-4f71-4598-bb04-27f2023b476e",
+"https://data.europa.eu/data/datasets/e730d034-4f71-4598-bb04-27f2023b476e",
+"https://dati.regione.umbria.it/dataset/e730d034-4f71-4598-bb04-27f2023b476e/resource/14258063-6e86-4f2b-b142-243f59ae8306/download/opendataedificiocleaned.csv",
+"Direzione regionale Sviluppo economico, Agricoltura, Lavoro, Istruzione, Agenda Digitale | SERVIZIO: Istruzione, Università, Diritto allo studio e Ricerca"
+],
+[
+"eu:93de854b15a8a94d",
+"c_l307-rapporti-analisi-acque-balneazione-comune-tortoreto-2024",
+"https://data.europa.eu/data/datasets/c_l307-rapporti-analisi-acque-balneazione-comune-tortoreto-2024",
+"https://dati.comune.tortoreto.te.it/backend/media/datasets/files/1/Analisi%20acque%20di%20balneazione%202024-Comune_Tortoreto.csv",
+"Comune di Tortoreto"
+],
+[
+"eu:8f22ebeb54700821",
+"c-a802-comune-di-bernareggio-conteggio-protocolli-per-ufficio",
+"https://data.europa.eu/data/datasets/c-a802-comune-di-bernareggio-conteggio-protocolli-per-ufficio",
+"https://www.opendata.maggioli.cloud/dataset/0339490b-6382-4a22-a91f-5ab8cf1614e9/resource/c17e0f1e-56f2-443d-a721-7e434cac2d42/download/comune-di-bernareggio-conteggio-protocolli-per-ufficio.csv",
+"Comune di Bernareggio"
+],
+[
+"eu:a92dca98f2780e0c",
+"cciaa_le-imprese-della-provincia-di-lecce-iii-trimestre-2016",
+"https://data.europa.eu/data/datasets/cciaa_le-imprese-della-provincia-di-lecce-iii-trimestre-2016",
+"http://bit.ly/2fhh28W",
+"Ufficio statistica"
+],
+[
+"eu:407bbb40c3725e0e",
+"6a20ea36ae4ce232bbf2fffd",
+"https://data.europa.eu/data/datasets/6a20ea36ae4ce232bbf2fffd",
+"https://dadosabertos.cascais.pt/dataset/74d9d6d3-d12c-4a2e-aa2b-94e8377edc04/resource/41ef17f6-d84b-4873-aac6-624ff609543f/download/geocascais-pontosencontrotsunami_20261022_173650.csv",
+"Câmara Municipal de Cascais"
+],
+[
+"eu:c1a2de72b04efc50",
+"gis-dytiki-lesvos-wms-lesvosvec-ugs_poi_pisines",
+"https://data.europa.eu/data/datasets/gis-dytiki-lesvos-wms-lesvosvec-ugs_poi_pisines",
+"https://gis.mwlesvos.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=lesvosvec%3Augs_poi_pisines&outputFormat=csv",
+"Δήμος Δυτικής Λέσβου"
+],
+[
+"eu:d8d240809fe1f27d",
+"https-www-odwb-be-explore-dataset-conteneurs-enterres-verviers-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-conteneurs-enterres-verviers-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/conteneurs-enterres-verviers/exports/csv?use_labels=true#",
+"Stad Verviers"
+],
+[
+"eu:1ce0c76a0db8fe36",
+"https-www-odwb-be-explore-dataset-ores-gaz-nombre-de-points-de-prelevement-par-type-de-consommation-annuel-apd-202-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-ores-gaz-nombre-de-points-de-prelevement-par-type-de-consommation-annuel-apd-202-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/ores-gaz-nombre-de-points-de-prelevement-par-type-de-consommation-annuel-apd-202/exports/csv?use_labels=true#",
+"ORES"
+],
+[
+"eu:ed80c34b58d65966",
+"concentrazioni_2019-2023",
+"https://data.europa.eu/data/datasets/concentrazioni_2019-2023",
+"https://dati.agcm.it/dataset/ae963768-2814-4d32-babd-73ae9f47a973/resource/51bc4a73-f348-466d-b38a-0baa1edb0398/download/concentrazioni_2019_2023.csv",
+"AGCM"
+],
+[
+"eu:f1575c76fa07a472",
+"c_c573-1762252734637",
+"https://data.europa.eu/data/datasets/c_c573-1762252734637",
+"https://servizisit.unionevallesavio.it/geonextservices/gnsvcopendata/csv/1/OD_INCIDENTI_TESTATA_V_SDO",
+"Ufficio SIT e Open Data - Unione Valle Savio"
+],
+[
+"eu:f7e43863e8e8d824",
+"ds477",
+"https://data.europa.eu/data/datasets/ds477",
+"https://dati.comune.milano.it/dataset/a17359c0-a6cb-426f-93ac-f8a41376c81c/resource/4770e04e-bd20-411f-8146-4cba7d3ecd09/download/ds477_numero_strutture_ricettive-2014-2018.csv",
+"Comune di Milano - Direzione Bilancio ed Entrate"
+],
+[
+"eu:20e3cf0020e085ef",
+"d27e79b4-6bef-443f-9412-0ebfe076f7aa",
+"https://data.europa.eu/data/datasets/d27e79b4-6bef-443f-9412-0ebfe076f7aa",
+"http://lod.aci.it/sites/default/files/Prime%20iscrizioni%20veicoli%20nuovi%20nel%202022%20%E2%80%93%20autovetture%20per%20ente%20territoriale.csv",
+"ACI"
+],
+[
+"eu:188d5fb836fa75fd",
+"wahlsprengelgrenzen-2004-graz",
+"https://data.europa.eu/data/datasets/wahlsprengelgrenzen-2004-graz",
+"https://geodaten.graz.at/webshare/OGD/Kategorien/Regierung_Oeffentlicher_Sektor/CSV/Wahlsprengelgrenzen_2004_Graz.csv",
+""
+],
+[
+"eu:24c7eb48ff0053b4",
+"ds849",
+"https://data.europa.eu/data/datasets/ds849",
+"https://dati.comune.milano.it/dataset/98f7b512-b62b-497b-927b-bf8d44508011/resource/5b495ec9-b21e-401c-a974-d4bef543af04/download/ds849_rifiuti-urbani-2017.csv",
+"ARPA Lombardia"
+],
+[
+"eu:5bb6efbd13983bf5",
+"e4a8a01b-54b5-4084-bf44-a3a84c94f1d9",
+"https://data.europa.eu/data/datasets/e4a8a01b-54b5-4084-bf44-a3a84c94f1d9",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CD151/CSV/1.0/en",
+"Central Statistics Office"
+],
+[
+"eu:6834e946a13d43cb",
+"ds2955",
+"https://data.europa.eu/data/datasets/ds2955",
+"https://dati.comune.milano.it/dataset/e555649e-0f69-41e4-96e0-e4306fe693ff/resource/d3a970fb-f093-4506-931d-1a051b1da72a/download/ds2955_strutture_ricettive_tipologia_posti_letto.csv",
+"Comune di Milano - Direzione Specialistica Autorizzazioni e Concessioni - SUAP"
+],
+[
+"eu:73f1ac0fd6f94c6a",
+"c_e506-popolazione-residente-e-bilancio-demografico-al-31-dicembre-2015",
+"https://data.europa.eu/data/datasets/c_e506-popolazione-residente-e-bilancio-demografico-al-31-dicembre-2015",
+"https://goo.gl/rTC714",
+"Redazione OD"
+],
+[
+"eu:4882c02bf397b3bb",
+"ds2859",
+"https://data.europa.eu/data/datasets/ds2859",
+"https://dati.comune.milano.it/dataset/d9ab2e93-c7df-4f3e-bfe3-ca8019900205/resource/55498d64-654a-4685-b10e-f29d09bb40f4/download/ds2859_presenze_quinquennio-2021-2026-novembre-2024.csv",
+"Comune di Milano - Area Servizio di Presidenza del Consiglio Comunale"
+],
+[
+"eu:eb4a4d0a98f63332",
+"c_h294-e96e0e75-2049-45b6-820e-08cfd609c6db",
+"https://data.europa.eu/data/datasets/c_h294-e96e0e75-2049-45b6-820e-08cfd609c6db",
+"https://opendata.comune.rimini.it/dataset/6239e21d-33e8-46a3-9957-151f875c0ff4/resource/67d8c6ad-8a82-473f-8428-b00ebb23d025/download/wifi-hotspot-rimini-19022019-1.csv",
+"Comune di Rimini"
+],
+[
+"eu:3c28657b76ee38a1",
+"c_b398-c_b398_dataset_prodotti-enogastronomici",
+"https://data.europa.eu/data/datasets/c_b398-c_b398_dataset_prodotti-enogastronomici",
+"https://www.comune.caldarola.mc.it/wp-content/blogs.dir/10/files/csv/C_B398_dataset_prodotti-enogastronomici_1640775556.csv",
+"Comune di Caldarola"
+],
+[
+"eu:cc3a060c60e66085",
+"c-c141-comune-di-castellarano-elenco-delle-aree-di-circolazione",
+"https://data.europa.eu/data/datasets/c-c141-comune-di-castellarano-elenco-delle-aree-di-circolazione",
+"https://www.opendata.maggioli.cloud/dataset/ab9a53c0-a4a7-4ae1-aa77-4fdd569b951e/resource/1165a53e-0488-4b1f-954a-bd8c306326ef/download/comune-di-castellarano-elenco-delle-aree-di-circolazione.csv",
+"Comune di Castellarano"
+],
+[
+"eu:342890ef40e7da13",
+"ipres-addetti-in-puglia",
+"https://data.europa.eu/data/datasets/ipres-addetti-in-puglia",
+"http://www.opendataipres.it/dataset/c6fc937e-f728-4727-94e4-ef766b37dbd9/resource/37d3354d-3205-4010-88c1-5f2a539eb397/download/addetti_sett_manifatturiero_2021.csv",
+"Fondazione IPRES"
+],
+[
+"eu:7fcaac0128374225",
+"gis-peiraias-wms-gis_vec_piraeus-v_pol_line",
+"https://data.europa.eu/data/datasets/gis-peiraias-wms-gis_vec_piraeus-v_pol_line",
+"https://sdi.piraeus.gov.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=gis_vec_piraeus%3Av_pol_line&outputFormat=csv",
+"Δήμος Πειραιά"
+],
+[
+"eu:b1125f459e89cb39",
+"https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-sozialwesen_-_heime_und_betreute_wohnformen_fuer_volljaehrige_menschen_mit_behinderung",
+"https://data.europa.eu/data/datasets/https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-sozialwesen_-_heime_und_betreute_wohnformen_fuer_volljaehrige_menschen_mit_behinderung",
+"http://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-sozialwesen_-_heime_und_betreute_wohnformen_fuer_volljaehrige_menschen_mit_behinderung/content.csv",
+"Stadt Augsburg Amt für Statistik und Stadtforschung"
+],
+[
+"eu:69536ba89f16e7ed",
+"c_f257-1732182711986",
+"https://data.europa.eu/data/datasets/c_f257-1732182711986",
+"https://geonext.comune.modena.it/geonextservices/gnsvcopendata/csv/1/MD_RADASPLUS_SENSORE_DI_PRESSIONE_PR",
+"Settore Smart City, servizi demografici e partecipazione"
+],
+[
+"eu:ca82d799a9bbd81b",
+"gis-dimos-delta-wms-delta_vec-roa_lin_dmeo",
+"https://data.europa.eu/data/datasets/gis-dimos-delta-wms-delta_vec-roa_lin_dmeo",
+"https://gis.dimosdelta.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=delta_vec%3Aroa_lin_dmeo&outputFormat=csv",
+"Δήμος Δέλτα"
+],
+[
+"eu:d3aafa443cf239e6",
+"c_e506-fasciaeta-pergravita-2019",
+"https://data.europa.eu/data/datasets/c_e506-fasciaeta-pergravita-2019",
+"https://dati.comune.lecce.it/dataset/187be56e-85c4-48cf-926f-548f84044d4a/resource/e3d67bbb-db79-4d4a-92b3-baa52d942cc4/download/fasciaorariapergravita.csv",
+"Ufficio Infortunistica"
+],
+[
+"eu:e7999951483f4180",
+"http-lfu-landsh-de-pegel-114434-wasserstand",
+"https://data.europa.eu/data/datasets/http-lfu-landsh-de-pegel-114434-wasserstand",
+"https://hsi-sh.de/pegel/download/114434_w_messwerte.csv",
+"Landesamt für Umwelt (LfU)"
+],
+[
+"eu:cd7e91d846fd081a",
+"cciaa_le-imprese-artigiane-prov-lecce-2017",
+"https://data.europa.eu/data/datasets/cciaa_le-imprese-artigiane-prov-lecce-2017",
+"http://bit.ly/2FVNtKX",
+"Ufficio statistica"
+],
+[
+"eu:275ec57523f4cf0f",
+"cciaa_le-imprese-della-provincia-di-lecce-anno-2017",
+"https://data.europa.eu/data/datasets/cciaa_le-imprese-della-provincia-di-lecce-anno-2017",
+"http://bit.ly/2DJNM6t",
+"Ufficio Statistica e Studi Camera di Commercio di Lecce"
+],
+[
+"eu:e40c433ef984fb4e",
+"ds714",
+"https://data.europa.eu/data/datasets/ds714",
+"https://dati.comune.milano.it/dataset/7f5317e4-e40e-4fe9-9d36-4feba81dc94e/resource/75812f6b-34fa-44b1-8b56-b5e66e459fe2/download/impianti_sportivi_2011.csv",
+"Comune di Milano - Direzione Servizi Civici, Partecipazione e Sport"
+],
+[
+"eu:8fe8d5b8cb9e51fd",
+"p_tn-0000000236",
+"https://data.europa.eu/data/datasets/p_tn-0000000236",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vQslntaTQLYjQnJnj8y9_swSaoPbLu-NVYlK8-cel-uJcGir97M3rr7sQ7hQSFK5pAcu9NOG9E5TJlM/pub?gid=0&single=true&output=csv",
+"Ufficio politiche per i giovani e servizio civile"
+],
+[
+"eu:3860d6dd18fdcec8",
+"c-cp112-comune-di-castelfranco-piandisco-mezzi-permanenti-pubblicit-",
+"https://data.europa.eu/data/datasets/c-cp112-comune-di-castelfranco-piandisco-mezzi-permanenti-pubblicit-",
+"https://www.opendata.maggioli.cloud/dataset/c82e8b06-f4da-4415-83f2-8f8357e38799/resource/b356572f-1644-426c-8cd9-2be4a789e167/download/comune-di-castelfranco-piandisco-mezzi-permanenti-pubblicit.csv",
+"Comune di Castelfranco Piandisco"
+],
+[
+"eu:7b90b08b87287bfd",
+"649bb044078190f8a1e7719a",
+"https://data.europa.eu/data/datasets/649bb044078190f8a1e7719a",
+"https://transparencia.sns.gov.pt/explore/dataset/distribuicao-da-reserva-estrategica-equipamentos-de-proteccao-individual-epi-e-d/download?format=csv&timezone=Europe/Berlin&use_labels_for_header=true",
+"INFARMED"
+],
+[
+"eu:1ca1b417d5048d36",
+"bedarfsgemeinschaften_mit_kindern_unterbezirksebene_ingolstadt",
+"https://data.europa.eu/data/datasets/bedarfsgemeinschaften_mit_kindern_unterbezirksebene_ingolstadt",
+"https://www.ingolstadt.de/openbydata/STA/2026-05-11T145721/STADI00053-davon_Bedarfsgem._mit_Kindern-Unterbezirksebene_Ingolstadt.csv",
+"Stadt Ingolstadt"
+],
+[
+"eu:5d4fdea35a55a159",
+"c-c208-comune-di-castel-mella-trend-demografico",
+"https://data.europa.eu/data/datasets/c-c208-comune-di-castel-mella-trend-demografico",
+"https://www.opendata.maggioli.cloud/dataset/55f2674f-2921-4c44-9054-f56ee430cc70/resource/893c8a7a-91c8-4d59-b1e3-17716ffb0200/download/comune-di-castel-mella-trend-demografico.csv",
+"Comune di Castel Mella"
+],
+[
+"eu:e41d976902b7ce67",
+"https-www-odwb-be-explore-dataset-bebat-locations-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-bebat-locations-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/bebat-locations/exports/csv?use_labels=true#",
+"Bebat"
+],
+[
+"eu:726db90054a2e511",
+"e566d942-91c0-451c-ba0e-3c06ed3d9ac0~~1",
+"https://data.europa.eu/data/datasets/e566d942-91c0-451c-ba0e-3c06ed3d9ac0~~1",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/SAP2022T6T6SA/CSV/1.0/en",
+"Central Statistics Office"
+],
+[
+"eu:703961c012e5ccca",
+"ds479",
+"https://data.europa.eu/data/datasets/ds479",
+"https://dati.comune.milano.it/dataset/89b48df4-c46c-42fc-a977-2a40b268e843/resource/0011f1fa-ee26-4038-9650-a49541c8fc96/download/ds479_strutture_suddivise_per_classificazione_al_31122024.csv",
+"Comune di Milano - Direzione Bilancio ed Entrate"
+],
+[
+"eu:559a69dca0f81f27",
+"4a635f42-793a-4972-979b-e600a15e7f8f",
+"https://data.europa.eu/data/datasets/4a635f42-793a-4972-979b-e600a15e7f8f",
+"https://offenedaten.kdvz.nrw/sites/default/files/EWO_990_sim_OpDat188_20220101.csv",
+"Rhein-Erft-Rur"
+],
+[
+"eu:4821a5eeffe46067",
+"c_a662-8582c914-8ef1-4640-996b-ba52cf61c5f5",
+"https://data.europa.eu/data/datasets/c_a662-8582c914-8ef1-4640-996b-ba52cf61c5f5",
+"https://opendata.comune.bari.it/dataset/5349df40-0d9e-4ca2-8104-d6e2f95d6267/resource/b3d0f99c-2c8f-4d6b-8b52-f3b693bf1f21/download/under14.csv",
+"Comune di Bari"
+],
+[
+"eu:55b6134c19fec143",
+"atspv-comuni-afferenti-ats-pavia",
+"https://data.europa.eu/data/datasets/atspv-comuni-afferenti-ats-pavia",
+"https://www.ats-pavia.it/open-data/03-comuni-ATS.csv",
+"Agenzia di Tutela della Salute di Pavia"
+],
+[
+"eu:ca5439cef33bbc44",
+"c-l900-comune-di-vigonza-consulenti-e-collaboratori-at",
+"https://data.europa.eu/data/datasets/c-l900-comune-di-vigonza-consulenti-e-collaboratori-at",
+"https://www.opendata.maggioli.cloud/dataset/85a0893a-70cb-42f6-9855-65cb493795d5/resource/f1d1dde6-2eae-4eb2-ba90-b319bd8e0714/download/comune-di-vigonza-consulenti-e-collaboratori-at.csv",
+"Comune di Vigonza"
+],
+[
+"eu:ae3085eeb4ba2115",
+"c-cp112-comune-di-castelfranco-piandisco-calcolato-annuale-pubblicit-",
+"https://data.europa.eu/data/datasets/c-cp112-comune-di-castelfranco-piandisco-calcolato-annuale-pubblicit-",
+"https://www.opendata.maggioli.cloud/dataset/25cadd0f-3e91-4352-b350-86c44a85fbc2/resource/7900f0cd-7287-470f-9a75-53d42d374060/download/comune-di-castelfranco-piandisco-calcolato-annuale-pubblicit.csv",
+"Comune di Castelfranco Piandisco"
+],
+[
+"eu:439267ebd72fb25e",
+"progetti_pnrr_comune-di-lecce-2022-2023",
+"https://data.europa.eu/data/datasets/progetti_pnrr_comune-di-lecce-2022-2023",
+"https://dati.comune.lecce.it/dataset/e45ccfa9-6f77-46fe-9de3-6201b5146377/resource/7b335ca8-589e-43f2-9976-da64efe0170b/download/opendata-2024.xlsx-pnrr.csv",
+"Redazione O.D."
+],
+[
+"eu:cca943c64ae2c75e",
+"r_puglia-dati-puglia-it-ckan-dataset-puglia-startuphouse",
+"https://data.europa.eu/data/datasets/r_puglia-dati-puglia-it-ckan-dataset-puglia-startuphouse",
+"https://dati.puglia.it/ckan/dataset/972a43ef-a492-45e5-9c0f-203f43cd3509/resource/5e390aa9-610d-4c5c-ab2d-711730438a45/download/pugliastartuphouse.csv",
+"Sezione Ricerca e Relazioni Internazionali"
+],
+[
+"eu:937804a1720aeaa6",
+"6a20ea3dae4ce232bbf30007",
+"https://data.europa.eu/data/datasets/6a20ea3dae4ce232bbf30007",
+"https://dadosabertos.cascais.pt/dataset/9c3a99ef-9e7b-4ef4-b633-e4ab8f42240b/resource/78f9c864-79ab-4710-ae9a-8617c8dffe34/download/geocascais-habitacaomunicipal_20261022_173249.csv",
+"Câmara Municipal de Cascais"
+],
+[
+"eu:b4045dffea2b9369",
+"https-www-odwb-be-explore-dataset-reutilisation_odwb-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-reutilisation_odwb-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/reutilisation_odwb/exports/csv?use_labels=true#",
+"Agence du Numérique"
+],
+[
+"eu:53f57639e9811680",
+"https-www-odwb-be-explore-dataset-namur-voiries-entretenues-proportion-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-namur-voiries-entretenues-proportion-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/namur-voiries-entretenues-proportion/exports/csv?use_labels=true#",
+"Stad Namen"
+],
+[
+"eu:5d3bb6e93573d10a",
+"p_pr-dati-imprese-attive",
+"https://data.europa.eu/data/datasets/p_pr-dati-imprese-attive",
+"https://www.provincia.parma.it/myportal/P%5FPR/api/content/download?id=690dbc95ad01f1009964c176",
+"Provincia di Parma"
+],
+[
+"eu:3747b470750a4616",
+"ds315",
+"https://data.europa.eu/data/datasets/ds315",
+"https://dati.comune.milano.it/dataset/1482f815-ff49-4417-be57-103fde02e69d/resource/892c3739-0dd0-4700-a079-4fbd92fecb7e/download/ds315_certificati-erogati-2010_2018__.csv",
+"Comune di Milano - Direzione Servizi Civici, Partecipazione e Sport"
+],
+[
+"eu:1fdc294488b0d0af",
+"c-g087-comune-orbassano-condizioni-lavorative",
+"https://data.europa.eu/data/datasets/c-g087-comune-orbassano-condizioni-lavorative",
+"https://www.opendata.maggioli.cloud/dataset/9d4b277d-6a3a-477f-828f-938836901d9f/resource/c384d3b2-0fec-4e39-8252-1af81c44959a/download/comune-orbassano-condizioni-lavorative.csv",
+"Comune di Orbassano"
+],
+[
+"eu:1da1c19c9f3d5c8d",
+"https-open-bydata-de-api-hub-repo-datasets-massnahmen-digitalplan-bayern",
+"https://data.europa.eu/data/datasets/https-open-bydata-de-api-hub-repo-datasets-massnahmen-digitalplan-bayern",
+"https://www.stmd.bayern.de/api/media/file/20260428_Ma%C3%9Fnahmen_Digitalplan.csv",
+"Bayerisches Staatsministerium für Digitales"
+],
+[
+"eu:f880264085d5002d",
+"ds0420scuanaautstat",
+"https://data.europa.eu/data/datasets/ds0420scuanaautstat",
+"https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAAUTSTAT20181920190831.csv",
+"Ministero dell'Istruzione, dell'Universita' e della Ricerca"
+],
+[
+"eu:db19d59342478793",
+"9abcfa21-dd6b-49b3-9f22-329929147a68",
+"https://data.europa.eu/data/datasets/9abcfa21-dd6b-49b3-9f22-329929147a68",
+"https://opendatacomunegenova.s3.eu-south-1.amazonaws.com/risorse/STORICO%20PREZZI_INDICE_1.csv",
+"Comune di Genova"
+],
+[
+"eu:343886aa28ff87f2",
+"haushalte_mit_zwei_kindern_unterbezirksebene_ingolstadt",
+"https://data.europa.eu/data/datasets/haushalte_mit_zwei_kindern_unterbezirksebene_ingolstadt",
+"https://www.ingolstadt.de/openbydata/STA/2026-05-11T145721/STADI00179-Haushalte_mit_zwei_Kindern_in_Prozent-Unterbezirksebene_Ingolstadt.csv",
+"Stadt Ingolstadt"
+],
+[
+"eu:873c27c533af531c",
+"cciaa_le-imprese-femminili-dei-comuni-della-provincia-di-lecce-primo-trimestre-2019",
+"https://data.europa.eu/data/datasets/cciaa_le-imprese-femminili-dei-comuni-della-provincia-di-lecce-primo-trimestre-2019",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vRM6ElX3hcFW23rx7u8WkfYjOLqruIrMnMdzOI8W_K9AfN8SrNP6guyfmwsjdrDO3vfy5c6KNSnzYXe/pub?gid=109897311&single=true&output=csv",
+"Ufficio Statistica e Studi Camera di Commercio di Lecce"
+],
+[
+"eu:14c98aeec83b651f",
+"https-www-odwb-be-explore-dataset-les-biens-classes-en-federation-wallonie-bruxelles-",
+"https://data.europa.eu/data/datasets/https-www-odwb-be-explore-dataset-les-biens-classes-en-federation-wallonie-bruxelles-",
+"https://www.odwb.be/api/explore/v2.1/catalog/datasets/les-biens-classes-en-federation-wallonie-bruxelles/exports/csv?use_labels=true#",
+"Fédération Wallonie-Bruxelles"
+],
+[
+"eu:88c080f4dc9a5efb",
+"https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-geografie_klima_und_umwelt_-_langjaehrige_mittel",
+"https://data.europa.eu/data/datasets/https-open-bydata-de-api-hub-repo-datasets-http-informationsportal-augsburg-de-opendataaugsburg-dataset-de-by-augsburg-geografie_klima_und_umwelt_-_langjaehrige_mittel",
+"http://informationsportal.augsburg.de/OpenDataAugsburg/dataset/de-by-augsburg-geografie_klima_und_umwelt_-_langjaehrige_mittel/content.csv",
+"Stadt Augsburg Amt für Statistik und Stadtforschung"
+],
+[
+"eu:fd856e9b1c64ae43",
+"f4c53020-713f-49db-bcd9-1eda3971ba13",
+"https://data.europa.eu/data/datasets/f4c53020-713f-49db-bcd9-1eda3971ba13",
+"https://avoindata.suomi.fi/data/dataset/f4c53020-713f-49db-bcd9-1eda3971ba13/resource/5964313b-ecb8-4a36-b155-8fd01bd5d3fc/download/alajarvi-ostolaskut-2025.csv",
+"Alajärven kaupunki"
+],
+[
+"eu:e20558eaf5adff65",
+"33553422-4bec-41d2-b2a8-e1e90d8c66fb",
+"https://data.europa.eu/data/datasets/33553422-4bec-41d2-b2a8-e1e90d8c66fb",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/EIIA12/CSV/1.0/en",
+"Environmental Protection Agency"
+],
+[
+"eu:cbff9c19a6dadc19",
+"gis-agia-paraskevi-wms-vec-tsp_lin_rg_pefkakia_ex",
+"https://data.europa.eu/data/datasets/gis-agia-paraskevi-wms-vec-tsp_lin_rg_pefkakia_ex",
+"https://gis.agiaparaskevi.gr/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=vec%3Atsp_lin_rg_pefkakia_ex&outputFormat=csv",
+"Δήμος Αγίας Παρασκευής"
+],
+[
+"eu:b2092393f634aed8",
+"0000827",
+"https://data.europa.eu/data/datasets/0000827",
+"https://risorse.comune.torino.it/opendata/elezioni/regionali/reg2019_pref_lega.csv",
+"Comune di Torino"
+],
+[
+"eu:276025717673f957",
+"6a20ea31ae4ce232bbf2fff7",
+"https://data.europa.eu/data/datasets/6a20ea31ae4ce232bbf2fff7",
+"https://dadosabertos.cascais.pt/dataset/f7ec947d-63cd-4574-b6ef-41102734431e/resource/e1b1243e-fd13-449c-96be-adc9a6e1b7fc/download/geocascais-seccaoestatistica_20261023_173240.csv",
+"Câmara Municipal de Cascais"
+],
+[
+"eu:defd4def0b16c112",
+"p_ro-impianti-fotovoltaici-ubicati-a-terra-esistenti-nella-provincia-di-rovigo",
+"https://data.europa.eu/data/datasets/p_ro-impianti-fotovoltaici-ubicati-a-terra-esistenti-nella-provincia-di-rovigo",
+"https://dati.provincia.rovigo.it/impianti-fotovoltaici-a-terra-esistenti.csv",
+"Provincia di Rovigo"
+],
+[
+"eu:ad9358e3fbb412ee",
+"c_e379-comune-di-ivrea-elenco-pratiche-2025",
+"https://data.europa.eu/data/datasets/c_e379-comune-di-ivrea-elenco-pratiche-2025",
+"https://www.opendata.maggioli.cloud/dataset/9ec930a1-6d25-4ce4-aece-6276c023dac6/resource/82621df4-1f63-4289-a687-2d86391052ee/download/comune-di-ivrea-elenco-pratiche-2025.csv",
+"Comune di Ivrea"
+],
+[
+"eu:7b40a197948788af",
+"ipres-tassi-di-natalita-gennaio_ottobre-2022",
+"https://data.europa.eu/data/datasets/ipres-tassi-di-natalita-gennaio_ottobre-2022",
+"http://www.opendataipres.it/dataset/03b38366-6f4d-4a59-8a06-d919cd0bead4/resource/26371760-2cd0-4329-b9f4-07a4c5e93fbc/download/morti_gennaio_ottobre-2022.csv",
+"Fondazione IPRES"
+],
+[
+"eu:6df2b636c8023f8a",
+"edfee4af-27c7-473c-aaf7-00e758e588b3",
+"https://data.europa.eu/data/datasets/edfee4af-27c7-473c-aaf7-00e758e588b3",
+"https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/VSA82/CSV/1.0/en",
+"Central Statistics Office"
+],
+[
+"eu:32e11986bce6a315",
+"c_m078-c_m078_dataset_delibere",
+"https://data.europa.eu/data/datasets/c_m078-c_m078_dataset_delibere",
+"https://www.comune.visso.mc.it/wp-content/blogs.dir/62/files/C_M078_dataset_delibere.csv",
+"Comune di Visso"
+],
+[
+"eu:b632ab30e68e1319",
+"pm_enrolments",
+"https://data.europa.eu/data/datasets/pm_enrolments",
+"https://www.opendata.polimi.it/distribution/enrolments/csv/enrolments.csv",
+"Politecnico di Milano"
+],
+[
+"eu:9e7e4ff5f4848de6",
+"7c91e59c-0404-4d69-96ed-ba745516f736",
+"https://data.europa.eu/data/datasets/7c91e59c-0404-4d69-96ed-ba745516f736",
+"https://dati.regione.umbria.it/dataset/7c91e59c-0404-4d69-96ed-ba745516f736/resource/b544624a-808d-47b2-88c6-b111df3d1190/download/attivita-estrattive-cave-2020.csv",
+"Direzione regionale Governo del territorio, ambiente e protezione civile | SERVIZIO: Risorse idriche, Acque pubbliche, Attività estrattive e Bonifiche"
+],
+[
+"eu:967e4ea520e50ac9",
+"ipres-redditi-irpef-in-puglia-a-livello-comunale-serie-storica-2015-2021",
+"https://data.europa.eu/data/datasets/ipres-redditi-irpef-in-puglia-a-livello-comunale-serie-storica-2015-2021",
+"http://www.opendataipres.it/dataset/6ddd90af-961b-4e02-9d02-3accf103f17f/resource/19b5c5b2-5d64-4551-9775-01cfc380c831/download/redditi-irpef-puglia_2015_2024_csv-redditi-irpef.csv",
+"Fondazione IPRES"
+],
+[
+"eu:e41de57934beb0aa",
+"elezioni-regionali-2017",
+"https://data.europa.eu/data/datasets/elezioni-regionali-2017",
+"https://dati.regione.sicilia.it/download/dataset/elezioni-regionali-2017/filesystem/elezioni-regionali-NumeroSeggiPerProvincia-2017_csv.csv",
+"Regione Siciliana"
+],
+[
+"eu:cc775787eda360e3",
+"649d01c7078190ea91217706",
+"https://data.europa.eu/data/datasets/649d01c7078190ea91217706",
+"https://transparencia.sns.gov.pt/explore/dataset/indice-friesa/download?format=csv&timezone=Europe/Berlin&use_labels_for_header=true",
+"Instituto Nacional de Saúde Dr. Ricardo Jorge (INSA), IP"
+],
+[
+"eu:17b4a636c43d9bca",
+"gis-hcmr-wms-monitored_matrices",
+"https://data.europa.eu/data/datasets/gis-hcmr-wms-monitored_matrices",
+"https://geoserver.hcmr.gr/geoserver/EMODNET_SHARED/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=EMODNET_SHARED%3Amonitored_matrices&outputFormat=csv",
+"Ελληνικό Κέντρο Θαλασσίων Ερευνών (ΕΛΚΕΘΕ)"
+],
+[
+"eu:679703a9976e00da",
+"https-resource-api-fellesdatakatalog-digdir-no-v1-union-graphs-ea654341-b155-423f-97e6-e64946187d34-oai-pmh-records-3fd3beda-b905-361e-8b7c-3f55115aceda",
+"https://data.europa.eu/data/datasets/https-resource-api-fellesdatakatalog-digdir-no-v1-union-graphs-ea654341-b155-423f-97e6-e64946187d34-oai-pmh-records-3fd3beda-b905-361e-8b7c-3f55115aceda",
+"https://datahotellet.github.io/dataset-archive/datasets/fhi/atc-kodenavn-virkestoff-2021/dataset.csv",
+""
+]
+]
+}

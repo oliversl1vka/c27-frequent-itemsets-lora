@@ -1,0 +1,13 @@
+{
+  "decision": "D011-34",
+  "expected_families_n": 1,
+  "expected_records_n": 1,
+  "families": [
+    "uci:339"
+  ],
+  "kind": "family_exclusion_all_splits",
+  "note": "excluded from HOLD/DEV/DEV2/RESERVE/TEST and TRAIN; disclosed filter, frozen split unchanged",
+  "record_id12s": [
+    "1e6117aa1802"
+  ]
+}

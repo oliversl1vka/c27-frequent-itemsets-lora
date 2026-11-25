@@ -1,0 +1,830 @@
+{
+"columns": [
+"record_id",
+"dataset_id",
+"portal_dataset_url",
+"csv_url",
+"publisher"
+],
+"rows": [
+[
+"au:082738b89a501f20",
+"au-bins-greater-shepparton",
+"https://data.gov.au/data/dataset/bins-greater-shepparton",
+"https://data.gov.au/data/dataset/4796c4f8-2fba-45c2-bf3f-b7a1ceaedf9a/resource/82855da5-cf9c-4fad-b3e4-577f4c17cb60/download/bins.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:d882039d8135a168",
+"au-yarra-street-park-trees",
+"https://data.gov.au/data/dataset/yarra-street-park-trees",
+"https://data.gov.au/data/dataset/f3c88ce7-504b-4ef7-907f-686037f7420c/resource/ade7df10-867a-42a7-adeb-99570c36ae83/download/yarra-street-and-park-trees.csv",
+"City of Yarra"
+],
+[
+"au:ae7cd1595178e4b1",
+"au-library-customer-satisfaction-survey-2025",
+"https://data.gov.au/data/dataset/library-customer-satisfaction-survey-2025",
+"https://data.gov.au/data/dataset/be742a9d-e895-4005-931c-b4eb51c7dbfd/resource/e2dce747-2e6b-4856-8ebe-6e1d043b7c5e/download/library-customer-satisfaction-survey-2025.csv",
+"Townsville City Council"
+],
+[
+"au:6de7c32acc296863",
+"au-key-data-march-2019-department-of-education-tasmania",
+"https://data.gov.au/data/dataset/key-data-march-2019-department-of-education-tasmania",
+"https://data.gov.au/data/dataset/5fe83ef4-e89b-4718-ac12-de079260fcdd/resource/1ffde485-9825-4ba0-b917-154725077c74/download/school-data.csv",
+"Department of Education (Tasmania)"
+],
+[
+"au:60836a7234102e0a",
+"au-murray-darling-basin-waterbird-survey",
+"https://data.gov.au/data/dataset/murray-darling-basin-waterbird-survey",
+"https://data.gov.au/data/dataset/89e008fb-f11c-4acb-8bcb-a05cddcb52b8/resource/41e3d2ca-478a-4d6f-a251-7a7782959704/download/silver_mdb_aws.csv",
+"Murray-Darling Basin Authority"
+],
+[
+"au:4055523b1d6ca815",
+"au-fires-in-australia-s-forests-2016-21-2024",
+"https://data.gov.au/data/dataset/fires-in-australia-s-forests-2016-21-2024",
+"https://data.gov.au/data/dataset/2b62f9a3-50c5-4928-bc4a-3f3ab2810a34/resource/c8488f85-73ba-4cb5-8b50-fe70902b5671/download/fire_for16-21_attributes.csv",
+"Australian Bureau of Agricultural and Resource Economics and Sciences"
+],
+[
+"au:68661b262ea2652b",
+"au-2016-soe-biodiversity-net-increases-in-the-number-of-epbc-listed-species-since-2000",
+"https://data.gov.au/data/dataset/2016-soe-biodiversity-net-increases-in-the-number-of-epbc-listed-species-since-2000",
+"https://data.gov.au/data/dataset/ef243d1a-c784-4da6-9e4a-9621a8f0d9b4/resource/76ff0443-65c2-404f-8697-a86e3bda5a57/download/trends-in-epbc-listings-since-2000.csv",
+"State of the Environment"
+],
+[
+"au:4eb5363982721ea2",
+"au-wcl-membership-by-postcode",
+"https://data.gov.au/data/dataset/wcl-membership-by-postcode",
+"https://data.gov.au/data/dataset/01318475-9658-40c1-b27f-680e95dae3f4/resource/162d8ff2-61bf-4ad8-aaed-0d29795f17f4/download/membersbypostcode.csv",
+"Wyndham City Council"
+],
+[
+"au:6b0e93aadd2b4a31",
+"au-total-official-development-assistance-flows-to-the-water-and-sanitation-sector-in-aud-000",
+"https://data.gov.au/data/dataset/total-official-development-assistance-flows-to-the-water-and-sanitation-sector-in-aud-000",
+"https://data.gov.au/data/dataset/47d2b88a-ff61-4045-b3cb-cf9bdad03db9/resource/14e69739-9f96-4f8a-bd29-c838bac32582/download/2018-australiansdg-indicator-6-a-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:72bee8b4efd952e6",
+"au-yarra-parks-open-spaces",
+"https://data.gov.au/data/dataset/yarra-parks-open-spaces",
+"https://data.gov.au/data/dataset/92b4dfaa-e35e-433f-ba1b-31923b809527/resource/bc39a049-4dc0-4bc4-bec5-4fa961fa875b/download/yarra-parks-and-open-spaces.csv",
+"City of Yarra"
+],
+[
+"au:fb6eade7283e5796",
+"au-townsville-city-council-water-dam-levels-test",
+"https://data.gov.au/data/dataset/townsville-city-council-water-dam-levels-test",
+"https://data.gov.au/data/dataset/7c0d3f81-80e0-4c39-8757-9c5304c15343/resource/aaf693a0-72b2-495d-af74-a59b4c2ebee6/download/townsville-city-council-water-dam-levels-test.csv",
+"Townsville City Council"
+],
+[
+"au:03b30a732eb8efd4",
+"au-yarra-traffic-counts",
+"https://data.gov.au/data/dataset/yarra-traffic-counts",
+"https://data.gov.au/data/dataset/427dbeab-de55-4230-8db8-4d3bde182ea1/resource/9e26683b-6b30-424e-ace7-59047d811d1c/download/yarra-traffic-counts.csv",
+"City of Yarra"
+],
+[
+"au:fc03f4b8ac16b210",
+"au-strathbogie-shire-significant-trees",
+"https://data.gov.au/data/dataset/strathbogie-shire-significant-trees",
+"https://data.gov.au/data/dataset/5f945c9d-5e71-446e-81e7-7a4e40ae9d2f/resource/2cf3acb6-b216-490d-a911-d3da30622061/download/ssc_significant_trees_point.csv",
+"Strathbogie Shire Council"
+],
+[
+"au:808f5ec4b4893fb5",
+"au-yarra-drainage-pipes",
+"https://data.gov.au/data/dataset/yarra-drainage-pipes",
+"https://data.gov.au/data/dataset/1226fbf4-e1e5-44ad-8b68-e22ccf86b583/resource/8277fd0c-ed2d-4fee-b61f-0e1e22e44310/download/yarra-drain-pipes.csv",
+"City of Yarra"
+],
+[
+"au:86d651640b7db60b",
+"au-yarra-permit-parking-zones",
+"https://data.gov.au/data/dataset/yarra-permit-parking-zones",
+"https://data.gov.au/data/dataset/a4af49a7-3cd0-4e95-abfa-3c1744cebec9/resource/cef11d18-9f90-4c98-96b8-169a8bcef242/download/yarra-permit-parking-zones.csv",
+"City of Yarra"
+],
+[
+"au:4d29609e2fb6be76",
+"au-2016-soe-atmosphere-annual-variation-in-the-composition-of-pm2-5-at-muswellbrook-2012",
+"https://data.gov.au/data/dataset/2016-soe-atmosphere-annual-variation-in-the-composition-of-pm2-5-at-muswellbrook-2012",
+"https://data.gov.au/data/dataset/202875ab-39e5-4f80-96ec-d83136ce8365/resource/6562735e-70d6-4ff4-bc6e-dac7a6d4f53c/download/fig-38-atmosphere.csv",
+"State of the Environment"
+],
+[
+"au:7740b465d8370c57",
+"au-domestic-material-consumption-per-usd-for-australia",
+"https://data.gov.au/data/dataset/domestic-material-consumption-per-usd-for-australia",
+"https://data.gov.au/data/dataset/0daeeabc-36a8-49b3-a18b-0bbe2d5d2909/resource/48cb6554-8b6e-46b2-a558-b87da77f2af7/download/2018-australiansdg-indicator-8-4-212-2-2-c.csv",
+"Sustainable Development Goals"
+],
+[
+"au:b6e3ce0931bbe8ca",
+"au-australian-renewable-energy-share-in-total-final-energy-consumption",
+"https://data.gov.au/data/dataset/australian-renewable-energy-share-in-total-final-energy-consumption",
+"https://data.gov.au/data/dataset/53788d4b-23c7-439b-a538-7caec31e15c1/resource/4869d857-33ed-44d8-bb58-ecc383b9d2cd/download/2018-australiansdg-indicator-7-2-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:4737941e3eab2da3",
+"au-townsville-city-council-councillors-discretionary-grants",
+"https://data.gov.au/data/dataset/townsville-city-council-councillors-discretionary-grants",
+"https://data.gov.au/data/dataset/685ffc3b-ef9e-4f4f-aed9-03b981fb22b9/resource/6c1da146-e289-415a-b1dd-cdcf329804fa/download/councillors-discretionary-grants.csv",
+"Townsville City Council"
+],
+[
+"au:006f76ef31a0eceb",
+"au-tasmanian-hotels-property-records-1818-1958",
+"https://data.gov.au/data/dataset/tasmanian-hotels-property-records-1818-1958",
+"https://data.gov.au/data/dataset/8dbcca15-2ae1-46e3-9c32-02ecefffc87d/resource/4152dd68-88df-4134-9a9a-47e142442762/download/hotels-properties.csv",
+"Libraries Tasmania"
+],
+[
+"au:04f903063b68f8dd",
+"au-000vic_emergencymarkers",
+"https://data.gov.au/data/dataset/000vic_emergencymarkers",
+"https://data.gov.au/data/dataset/2aebecc4-147c-42dd-b032-d50fbf245b86/resource/4f18ad78-4a2d-4c29-9cb8-d59cb07949a4/download/tzv_emergency_markers_20260331.csv",
+"Emergency Services Telecommunications Authority (Victoria)"
+],
+[
+"au:700c5446f9696bb0",
+"au-seats-greater-shepparton",
+"https://data.gov.au/data/dataset/seats-greater-shepparton",
+"https://data.gov.au/data/dataset/5b2dda1b-6fae-4e89-aff4-251ec16caa41/resource/e33fbcd3-59f9-4c0d-9142-841f0a4e5d0a/download/seats.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:18bdc58ce68b3d8d",
+"au-noosa-council-libraries-wi-fi-use",
+"https://data.gov.au/data/dataset/noosa-council-libraries-wi-fi-use",
+"https://data.gov.au/data/dataset/f74f9a31-65f8-45c0-ad67-e6b52e61008f/resource/c83581b3-5cdb-49f5-8cde-a1ecf081e73f/download/topapplications.csv",
+"Noosa Shire Council"
+],
+[
+"au:c461fc0c927303a9",
+"au-noosa-beach-access",
+"https://data.gov.au/data/dataset/noosa-beach-access",
+"https://data.gov.au/data/dataset/be6ea425-0e4e-4ad7-93c5-4f3f44578ea0/resource/eb235692-9957-450f-85a5-6b82c0f7fd80/download/beachaccess.csv",
+"Noosa Shire Council"
+],
+[
+"au:a230ec25ba75af62",
+"au-yarra-street-cleaning",
+"https://data.gov.au/data/dataset/yarra-street-cleaning",
+"https://data.gov.au/data/dataset/1f24bb0e-2b88-43e3-bcb2-57835fb7b125/resource/71e9b820-cc29-4bd3-a58e-1f1453c6b9a2/download/yarra-street-cleaning.csv",
+"City of Yarra"
+],
+[
+"au:0a59cdf3bf76ca4a",
+"au-picnic-tables-greater-shepparton",
+"https://data.gov.au/data/dataset/picnic-tables-greater-shepparton",
+"https://data.gov.au/data/dataset/1a0e7c6b-18b8-48ad-abe2-707eb18f4e70/resource/3f5fb7c7-7866-4595-9daf-4bce9e8a0e5a/download/picnictable.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:56168b0b1aba7714",
+"au-tcc-city-maintenance",
+"https://data.gov.au/data/dataset/tcc-city-maintenance",
+"https://data.gov.au/data/en/dataset/2e2e4a2a-9fc5-432b-8f71-21280498765b/resource/e32f939e-6f84-4a6d-af7d-e7ad3348e350/download/city-maintenance.csv",
+"Townsville City Council"
+],
+[
+"au:011e873f5ec1307e",
+"au-road-management-zones-greater-shepparton",
+"https://data.gov.au/data/dataset/road-management-zones-greater-shepparton",
+"https://data.gov.au/data/dataset/4de0631b-7404-4911-9ba4-8766abfd3a27/resource/8c01010a-e04c-4a09-80b3-02ca88fb0e11/download/road_management_zone.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:62dfa2a289b8ace0",
+"au-2016-soe-atmosphere-radiative-forcing-due-to-long-lived-ghgs-measured-in-sh-1950-2015",
+"https://data.gov.au/data/dataset/2016-soe-atmosphere-radiative-forcing-due-to-long-lived-ghgs-measured-in-sh-1950-2015",
+"https://data.gov.au/data/dataset/5e1d4ff7-9f7f-42a5-97f0-a534c801bc38/resource/5f149450-0394-4f19-94f0-d68f42ea4f12/download/2016-soe-atmosphere-radiative-forcing-due-to-long-lived-ghgs-measured-in-the-sh-1950-2015.csv",
+"State of the Environment"
+],
+[
+"au:eca329b7fff55190",
+"au-2016-soe-marine-hard-coral-cover-in-the-great-barrier-reef-1986-2012",
+"https://data.gov.au/data/dataset/2016-soe-marine-hard-coral-cover-in-the-great-barrier-reef-1986-2012",
+"https://data.gov.au/data/dataset/8d64cdee-45ae-4354-ad76-7c9188f9fcad/resource/e06c5cc2-e490-4539-95c0-7a2a6e154c12/download/trendgbr-coral-cover-with-ci.csv",
+"State of the Environment"
+],
+[
+"au:c1d5bfc20cb07ad1",
+"au-offence-numbers-monthly-from-july-1997",
+"https://data.gov.au/data/dataset/offence-numbers-monthly-from-july-1997",
+"https://open-crime-data.s3-ap-southeast-2.amazonaws.com/Crime%20Statistics/QLD_Reported_Offences_Number.csv",
+"Police"
+],
+[
+"au:93ac38b63a4df765",
+"au-tcc-library-digital-loans",
+"https://data.gov.au/data/dataset/tcc-library-digital-loans",
+"https://data.gov.au/data/dataset/671d4150-d920-4024-9a7c-693ee10b6d01/resource/8fc9bec9-e323-45ac-bba0-997ac989235b/download/library-digital-loans.csv",
+"Townsville City Council"
+],
+[
+"au:ad10c309fc6c0372",
+"au-penstocks-greater-shepparton",
+"https://data.gov.au/data/dataset/penstocks-greater-shepparton",
+"https://data.gov.au/data/dataset/16f6e949-a3d4-4539-be15-dd5c6d7548ad/resource/f3da9ba4-adbe-4151-87b5-d4b98c48bcaa/download/penstocks.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:99f11e2285261ecb",
+"au-key-data-march-2018-department-of-education-tasmania",
+"https://data.gov.au/data/dataset/key-data-march-2018-department-of-education-tasmania",
+"https://data.gov.au/data/dataset/c32d35a7-7f74-439f-9d56-ef6d36071a1b/resource/bf463bfe-394e-42d2-8781-6693821aa149/download/school-data-2018.csv",
+"Department of Education (Tasmania)"
+],
+[
+"au:6d9232a43438c717",
+"au-drinking-fountains-greater-shepparton",
+"https://data.gov.au/data/dataset/drinking-fountains-greater-shepparton",
+"https://data.gov.au/data/dataset/519a8d91-aca1-4e39-86f3-daf97c45e5b9/resource/3781267c-8273-4e01-9156-b30fb66a6383/download/drinkingfountain.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:d0b83650f4bb65c6",
+"au-stocktake-of-australian-innovation-precincts",
+"https://data.gov.au/data/dataset/stocktake-of-australian-innovation-precincts",
+"https://data.gov.au/data/dataset/3f3bfe13-96c1-459d-8ad4-53134c47cda5/resource/4fddfa19-1b09-412c-9d36-0705003e22db/download/stocktake-of-australian-innovation-precincts-csv-december-2019-qa.csv",
+"Department of Industry, Science and Resources (DISR)"
+],
+[
+"au:7643fbb09ff5ff11",
+"au-the-living-murray-fish-data",
+"https://data.gov.au/data/dataset/the-living-murray-fish-data",
+"https://data.gov.au/data/dataset/0a6bd0db-86a6-459e-abf8-f155d3cd6b57/resource/3c76c92b-acc4-4424-9df2-5d53c4f8da2e/download/tlmfishcaughtobserved.csv",
+"Murray-Darling Basin Authority"
+],
+[
+"au:b3d6e501e5e52663",
+"au-portfolio-additional-estimates-statements-paes-2025-26-tables-and-data",
+"https://data.gov.au/data/dataset/portfolio-additional-estimates-statements-paes-2025-26-tables-and-data",
+"https://data.gov.au/data/dataset/f84698ea-c749-4ff2-a5c5-e4b5a4d819e1/resource/8b7149fa-5882-4feb-8b20-89a25e6abac2/download/2025-26-paes-program-expenses-line-items-updated-2026-05-18.csv",
+"Department of Finance"
+],
+[
+"au:66f9dfab94c1b5fb",
+"au-total-official-flows-to-the-infrastructure-sector-in-aud-000",
+"https://data.gov.au/data/dataset/total-official-flows-to-the-infrastructure-sector-in-aud-000",
+"https://data.gov.au/data/dataset/d8881a87-fcab-4acb-9eff-b108830ff92a/resource/6e60b865-a8be-491f-bdd6-4ab0d49c989b/download/2018-australiansdg-indicator-9-a-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:89fc76eb59e94e37",
+"au-2021-soe-air-044",
+"https://data.gov.au/data/dataset/2021-soe-air-044",
+"https://data.gov.au/data/dataset/5aa86224-fded-4fd6-a524-267cc291bd10/resource/260d70dc-02b2-45b0-9c48-60522ce149da/download/air_044_clean.csv",
+"State of the Environment"
+],
+[
+"au:4678d5dea9b5d82d",
+"au-townsville-city-council-customer-request-management-request-for-service",
+"https://data.gov.au/data/dataset/townsville-city-council-customer-request-management-request-for-service",
+"https://data.gov.au/data/dataset/ec957baf-a033-4143-add2-5d43ca8103fb/resource/b44988c1-b09d-42be-b3a5-ce668f876c83/download/crm-request-for-service.csv",
+"Townsville City Council"
+],
+[
+"au:3dc0b4553b72a358",
+"au-australian-energy-intensity",
+"https://data.gov.au/data/dataset/australian-energy-intensity",
+"https://data.gov.au/data/dataset/95b299c4-e339-4cd5-b609-9c765bb9e0a0/resource/0688d56f-c7d1-48ac-ba43-fe5f490dfe56/download/2018-australiansdg-indicator-7-3-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:81b918825249860b",
+"au-greater-shepparton-city-council-public-toilets",
+"https://data.gov.au/data/dataset/greater-shepparton-city-council-public-toilets",
+"https://data.gov.au/data/dataset/25922830-2253-4a36-ab6a-225055e01a7f/resource/3852c8bc-ee09-46a3-8c4a-1effce99c314/download/greater_sheppart_city_council_public_toilets.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:3757c1833c3b6351",
+"au-tcc-animal-registrations",
+"https://data.gov.au/data/dataset/tcc-animal-registrations",
+"https://data.gov.au/data/dataset/6d43565d-51a9-4e66-aef4-6bdb7b2abb9d/resource/77d1555d-41cf-4bd8-993b-64b198d99ce3/download/animal-cat-approvals-march-2021.csv",
+"Townsville City Council"
+],
+[
+"au:1707dc0d2951f14a",
+"au-townsville-city-council-pensioner-transport-subsidy-scheme",
+"https://data.gov.au/data/dataset/townsville-city-council-pensioner-transport-subsidy-scheme",
+"https://data.gov.au/data/dataset/afb71b1a-3f76-4755-8cc7-efec12c84f2f/resource/deae6955-5b74-4c68-a74a-ac4121261bc7/download/pensioner-transport-subsidy-scheme.csv",
+"Townsville City Council"
+],
+[
+"au:5ce33a8ca8fc885d",
+"au-hydrologic-indicator-results-for-the-basin-plan-evaluation-2020",
+"https://data.gov.au/data/dataset/hydrologic-indicator-results-for-the-basin-plan-evaluation-2020",
+"https://data.gov.au/data/dataset/546c2691-1972-499e-a44f-61fa32a89e8e/resource/f5cfc93f-fd5c-480b-bc32-44791ead4054/download/indicatorresults_baseflows.csv",
+"Murray-Darling Basin Authority"
+],
+[
+"au:9ece46c1b42f7e06",
+"au-2016-soe-marine-annual-fishing-effort-across-australian-jurisdictions-1970-2014",
+"https://data.gov.au/data/dataset/2016-soe-marine-annual-fishing-effort-across-australian-jurisdictions-1970-2014",
+"https://data.gov.au/data/dataset/d4351ea7-c875-4323-9663-0d94ea370832/resource/8ad6fc57-ad85-4805-b658-1594650f1bec/download/box-2total-approx-annual-trawl-effort-hours-data.csv",
+"State of the Environment"
+],
+[
+"au:1b06c492bdd89e6f",
+"au-national-research-infrastructure-october-2018",
+"https://data.gov.au/data/dataset/national-research-infrastructure-october-2018",
+"https://data.gov.au/data/dataset/2c403f7d-2d61-4d0c-9557-a1c25e46a96e/resource/f2a53e3f-dbee-4eaf-a09c-765413dd104e/download/national-research-infrastructure-october-2018.csv",
+"Department of Industry, Science and Resources (DISR)"
+],
+[
+"au:6a7cdfc925183be4",
+"au-proportion-of-the-target-population-covered-by-all-vaccines-included-in-their-national-programme",
+"https://data.gov.au/data/dataset/proportion-of-the-target-population-covered-by-all-vaccines-included-in-their-national-programme",
+"https://data.gov.au/data/dataset/51920cfd-b1a5-4bc2-86ef-e2449ddb752c/resource/332b2feb-4eb3-4ac8-8d14-47c45458443c/download/2018-australiansdg-3-b-1-table1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:0796c49a7db62502",
+"au-total-official-flows-to-the-medical-research-and-basic-health-sectors-sector-in-aud-000",
+"https://data.gov.au/data/dataset/total-official-flows-to-the-medical-research-and-basic-health-sectors-sector-in-aud-000",
+"https://data.gov.au/data/dataset/b7b31435-7080-4069-a9ac-c2776c00399c/resource/fa9f3587-c638-499d-a33e-7ed27afa78cb/download/2018-australiansdg-indicator-3-b-2.csv",
+"Sustainable Development Goals"
+],
+[
+"au:a7ca1661e36b8e29",
+"au-golden-plains-roadside-biodiversity",
+"https://data.gov.au/data/dataset/golden-plains-roadside-biodiversity",
+"https://data.gov.au/data/dataset/82e854cb-94ef-4c78-ac9a-c00d4ecd4917/resource/62a3b864-d2b8-4d6a-b4e8-99c03ae20319/download/roadsidebiodiversity.csv",
+"Golden Plains Shire Council"
+],
+[
+"au:4b44ffc9062ae280",
+"au-townsville-city-council-right-to-information-and-information-privacy",
+"https://data.gov.au/data/dataset/townsville-city-council-right-to-information-and-information-privacy",
+"https://data.gov.au/data/dataset/394c798f-169d-4741-aba1-b85aa03cec7c/resource/3f14cebb-ead3-419b-9998-93a7487fb6de/download/information-privacy-and-right-to-information.csv",
+"Townsville City Council"
+],
+[
+"au:c5a335f10e887a46",
+"au-forests-of-australia-2023",
+"https://data.gov.au/data/dataset/forests-of-australia-2023",
+"https://data.gov.au/data/dataset/c426860e-9b55-404e-9892-e975794018d5/resource/849a0d00-577a-4eb2-b77f-4d63264201ae/download/aus_for23_attributes.csv",
+"Australian Bureau of Agricultural and Resource Economics and Sciences"
+],
+[
+"au:762f3b81fedfc7e7",
+"au-australia-s-indigenous-land-and-forest-estate-2024",
+"https://data.gov.au/data/dataset/australia-s-indigenous-land-and-forest-estate-2024",
+"https://data.gov.au/data/dataset/107db6e8-0b8e-402e-8ecf-39c632efa180/resource/f016746a-e032-44bf-ae80-683955de2161/download/ind_for24_attributes.csv",
+"Australian Bureau of Agricultural and Resource Economics and Sciences"
+],
+[
+"au:9d8ab9c12a5aaa33",
+"au-yarra-significant-trees",
+"https://data.gov.au/data/dataset/yarra-significant-trees",
+"https://data.gov.au/data/dataset/4b950f69-8816-45a7-8788-951d788287bd/resource/6d194031-49a7-4d5d-94f4-03314ba6b252/download/yarra-significant-trees.csv",
+"City of Yarra"
+],
+[
+"au:893f68164f50d491",
+"au-2021-soe-cli-010",
+"https://data.gov.au/data/dataset/2021-soe-cli-010",
+"https://data.gov.au/data/dataset/78e101a7-8be0-45ee-97fe-91b957c3c895/resource/2eb9a45a-b052-4fd3-bec3-879f464484aa/download/20210910_cli_010_graph.csv",
+"State of the Environment"
+],
+[
+"au:1a9180ebb33e9528",
+"au-proportion-of-medium-and-high-tech-industry-value-added-in-total-value-added",
+"https://data.gov.au/data/dataset/proportion-of-medium-and-high-tech-industry-value-added-in-total-value-added",
+"https://data.gov.au/data/dataset/fe92bdcf-ca44-498a-a842-e0ab3db87d4d/resource/11e4f0a2-7947-46f7-bfa0-a93a418cd1b9/download/sdg2018-indicator-9.b.1-proportion.csv",
+"Sustainable Development Goals"
+],
+[
+"au:dc9a1338ed2cd57b",
+"au-australian-proportion-of-population-with-primary-reliance-on-clean-fuels-and-technology",
+"https://data.gov.au/data/dataset/australian-proportion-of-population-with-primary-reliance-on-clean-fuels-and-technology",
+"https://data.gov.au/data/dataset/22cbb9f0-f19e-420c-bcaa-a651b2e4d241/resource/9841b712-e167-4334-9432-8404a00f8730/download/2018-australiansdg-indicator-7-1-2.csv",
+"Sustainable Development Goals"
+],
+[
+"au:4041cc8b257c0000",
+"au-townsville-city-council-general-complaints",
+"https://data.gov.au/data/dataset/townsville-city-council-general-complaints",
+"https://data.gov.au/data/dataset/30659c43-07f0-4312-a4fd-3ef3b9429123/resource/c9fd0fd2-df90-4ea6-9007-983b9e43ad00/download/complaints.csv",
+"Townsville City Council"
+],
+[
+"au:bff6bbcfbf1c6c33",
+"au-tasmanian-naturalisations-1835-1904",
+"https://data.gov.au/data/dataset/tasmanian-naturalisations-1835-1904",
+"https://data.gov.au/data/dataset/b19224c6-3b78-4d03-8a9d-c97d7b8db541/resource/6e4a4678-9845-42da-a7e1-99f00aee2028/download/naturalisations.csv",
+"Libraries Tasmania"
+],
+[
+"au:70f4f1f834253280",
+"au-2016-soe-coasts-coastal-population-growth",
+"https://data.gov.au/data/dataset/2016-soe-coasts-coastal-population-growth",
+"https://data.gov.au/data/dataset/53f75e53-214d-480f-8587-0a41e482302b/resource/f6127bff-5d41-4ebe-96dc-c4f0c014ac2e/download/populationgrowthcoastdistanceb11-14.csv",
+"State of the Environment"
+],
+[
+"au:84a105063568d594",
+"au-fold-down-signs-greater-shepparton",
+"https://data.gov.au/data/dataset/fold-down-signs-greater-shepparton",
+"https://data.gov.au/data/dataset/2f83c0d3-0e85-41c6-a2b8-6b0fc8c3f725/resource/609498e4-bb36-486d-9944-349904aab950/download/fold_down_signs.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:e0d1c307d2d9d595",
+"au-townsville-city-council-trees-planted-and-given-away",
+"https://data.gov.au/data/dataset/townsville-city-council-trees-planted-and-given-away",
+"https://data.gov.au/data/dataset/65b317cf-c124-4579-8310-887f06be2d9c/resource/f5d271d7-1a7f-488f-a842-3393a8ebc321/download/trees-planted-and-given-away.csv",
+"Townsville City Council"
+],
+[
+"au:9db0d9124eb20cb9",
+"au-capital-works-locations-greater-shepparton",
+"https://data.gov.au/data/dataset/capital-works-locations-greater-shepparton",
+"https://data.gov.au/data/dataset/3cd13b67-3e0a-411d-809a-622106af68b7/resource/00eb6495-9574-428a-8685-79f3d9e4b2a7/download/capitalworkslocation.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:3fc26657d4d9b05f",
+"au-research-and-development-expenditure-as-a-proportion-of-gdp",
+"https://data.gov.au/data/dataset/research-and-development-expenditure-as-a-proportion-of-gdp",
+"https://data.gov.au/data/dataset/c353db93-899e-45c1-856c-a8e2ee7076c4/resource/e5a1f834-47ff-49d4-9398-b2a7adc518d2/download/sdg2018-indicator-data-9-5-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:986f70489a2f58e9",
+"au-yarra-dumped-waste",
+"https://data.gov.au/data/dataset/yarra-dumped-waste",
+"https://data.gov.au/data/dataset/a03ae98f-da63-4669-9abf-fef9947b666a/resource/467fcec1-fd07-407a-ae19-790262d2d6c7/download/yarra-dumped-waste.csv",
+"City of Yarra"
+],
+[
+"au:464eeb34035c8107",
+"au-australian-proportion-of-population-with-access-to-electricity",
+"https://data.gov.au/data/dataset/australian-proportion-of-population-with-access-to-electricity",
+"https://data.gov.au/data/dataset/fb779a1e-034b-46cd-9218-c5884666def4/resource/151bf4a9-2d15-424b-9bb9-507f6bbdd6b2/download/2018-australiansdg-indicator-7-1-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:2a7f64f26ada8b9e",
+"au-2016-soe-antarctic-mawson-and-macquarie-island-stations-temperature-anomalies-1948-2014",
+"https://data.gov.au/data/dataset/2016-soe-antarctic-mawson-and-macquarie-island-stations-temperature-anomalies-1948-2014",
+"https://data.gov.au/data/dataset/443a9cd5-3bbb-42e3-bb55-2eb12565d262/resource/672d1f58-173f-4801-9825-fc4c7722321d/download/soe-2016antarcticsummer-average-temp-anomaly-of-daily-max-temps-for-mawson-and-macquarie-island.csv",
+"State of the Environment"
+],
+[
+"au:c715872442e9d9f2",
+"au-tcc-water-dam-levels",
+"https://data.gov.au/data/dataset/tcc-water-dam-levels",
+"https://data.gov.au/data/dataset/6368b810-0d39-407c-9a4f-a10e3eb2c9e8/resource/1f03c4aa-d045-45f2-95c3-702975e9c3f3/download/tcc-water-dam-levels.csv",
+"Townsville City Council"
+],
+[
+"au:2d659184ea636e13",
+"au-material-footprint-per-usd-for-australia",
+"https://data.gov.au/data/dataset/material-footprint-per-usd-for-australia",
+"https://data.gov.au/data/dataset/0de4ec59-1a41-41aa-8b4c-da08fbaf7ca5/resource/08e03fb4-df39-4701-83e6-3b8f56fff7dd/download/2018-australiansdg-indicator-8-4-1_12-2-1-c.csv",
+"Sustainable Development Goals"
+],
+[
+"au:869c14a0d3ab78a1",
+"au-tasmanian-prisoners-1877-1938",
+"https://data.gov.au/data/dataset/tasmanian-prisoners-1877-1938",
+"https://data.gov.au/data/dataset/d2c27ee7-8be8-425b-a028-b96ef3847fac/resource/2dc53c91-40a6-4eac-8b12-949bf0278bf2/download/prisoners.csv",
+"Libraries Tasmania"
+],
+[
+"au:6ee9a60df06a9ba9",
+"au-yarra-food-establishments",
+"https://data.gov.au/data/dataset/yarra-food-establishments",
+"https://data.gov.au/data/dataset/4dfbc6f6-e006-4d98-b51b-a0b88e8075ca/resource/34cc8790-7835-41a7-b8c3-c5ef0f64c981/download/yarra-food-establishments.csv",
+"City of Yarra"
+],
+[
+"au:5003e6d3794e89a6",
+"au-townsville-city-council-facilities-and-venues",
+"https://data.gov.au/data/dataset/townsville-city-council-facilities-and-venues",
+"https://data.gov.au/data/dataset/efa565ea-68cc-4c1d-a298-d5d81afc4343/resource/a53d8aaa-625a-4047-917e-793924a1466b/download/townsville-city-council-facilities-and-venues.csv",
+"Townsville City Council"
+],
+[
+"au:904c99c4fb4f733a",
+"au-yarra-councillors",
+"https://data.gov.au/data/dataset/yarra-councillors",
+"https://data.gov.au/data/dataset/ac69436b-c78e-45a9-aefb-da33670cb9da/resource/64491330-1e6d-4c33-b9e9-c1834ab1f5f1/download/yarra-councillors.csv",
+"City of Yarra"
+],
+[
+"au:c226b3c883c224c2",
+"au-golden-plains-koala-habitat",
+"https://data.gov.au/data/dataset/golden-plains-koala-habitat",
+"https://data.gov.au/data/dataset/3ae6b627-454f-4866-bf98-0cf167403915/resource/857978c1-516a-4e10-b4e1-56f138e4a9d5/download/koalahabitat2008.csv",
+"Golden Plains Shire Council"
+],
+[
+"au:e824d40b8323c99d",
+"au-townsville-city-connected-communities",
+"https://data.gov.au/data/dataset/townsville-city-connected-communities",
+"https://data.gov.au/data/dataset/32a78e18-f580-4fbc-bfbf-cde50754337e/resource/5d17a592-c06c-428c-800b-95d18955bb97/download/christmas-together-grants.csv",
+"Townsville City Council"
+],
+[
+"au:57b70f3f2ac4a800",
+"au-barbeques-greater-shepparton",
+"https://data.gov.au/data/dataset/barbeques-greater-shepparton",
+"https://data.gov.au/data/dataset/7945558d-f239-411f-863d-97f25e70cf62/resource/10b90e78-a430-4907-93a7-3a4b29a34e87/download/barbeques.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:c62bbe0641db6753",
+"au-townsville-city-council-proactive-and-reactive-maintenance-activities",
+"https://data.gov.au/data/dataset/townsville-city-council-proactive-and-reactive-maintenance-activities",
+"https://data.gov.au/data/dataset/bd8fc63e-45d2-4c99-ba4e-4a086344251d/resource/c79c2842-d151-4110-8eff-80e253973494/download/proactive-and-reactive-maintenance-activities.csv",
+"Townsville City Council"
+],
+[
+"au:f6fb473cf5656ec6",
+"au-tcc-waste-received-and-landfill",
+"https://data.gov.au/data/dataset/tcc-waste-received-and-landfill",
+"https://data.gov.au/data/dataset/39b712e0-6935-48f3-ab47-24b157692e6a/resource/f24d734e-95c7-44fa-91fc-b16565eedb08/download/waste-diverted-and-landfilled.csv",
+"Townsville City Council"
+],
+[
+"au:c88055e71a45563f",
+"au-greater-shepparton-city-council-street-and-park-trees",
+"https://data.gov.au/data/dataset/greater-shepparton-city-council-street-and-park-trees",
+"https://data.gov.au/data/dataset/e794491f-2eb7-4035-8b0c-f7248c28feda/resource/d56d39f9-1e15-48c4-bad1-0cbd8091ece6/download/greater_shepparton_city_council_street_and_park_trees.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:7308d860222b68af",
+"au-finance-property-searches",
+"https://data.gov.au/data/dataset/finance-property-searches",
+"https://data.gov.au/data/dataset/ad5083ba-453c-4bff-91d4-99f88b1f9db0/resource/81a2e931-6f94-4f45-bad4-8648474c031a/download/finance-property-searches.csv",
+"Townsville City Council"
+],
+[
+"au:b5143300df8dae24",
+"au-townsville-city-council-call-centre-volumes-and-response-rates",
+"https://data.gov.au/data/dataset/townsville-city-council-call-centre-volumes-and-response-rates",
+"https://data.gov.au/data/dataset/582420a0-62bf-4a28-ac26-eb09363935f9/resource/ea73f1fa-06a4-4563-9001-1fd384dc749e/download/call-centre-volumes-and-response-rates.csv",
+"Townsville City Council"
+],
+[
+"au:876348313f3a8799",
+"au-yarra-childcare-centres",
+"https://data.gov.au/data/dataset/yarra-childcare-centres",
+"https://data.gov.au/data/dataset/6ee6b49c-ecd8-4a6c-845f-0067d96d0f47/resource/c10d1cb5-21d0-43c1-a9fa-7442f250a350/download/yarra-childcare-centres.csv",
+"City of Yarra"
+],
+[
+"au:865540c2bfd5b651",
+"au-2021-air-010-air-011",
+"https://data.gov.au/data/dataset/2021-air-010-air-011",
+"https://data.gov.au/data/dataset/8f05537a-b89d-4a79-9eb3-99b7903f6cbb/resource/ba853c2b-5154-46a6-8c5b-605060aa4e69/download/air_010_scatterline.csv",
+"State of the Environment"
+],
+[
+"au:6282e4a7c0fbf361",
+"au-domestic-material-consumption-per-capita-for-australia",
+"https://data.gov.au/data/dataset/domestic-material-consumption-per-capita-for-australia",
+"https://data.gov.au/data/dataset/a8994fa9-04e8-429e-9abc-796e43429c04/resource/b9fab3b7-34b3-4974-975b-842da4f10775/download/2018-australiansdg-indicator-8-4-212-2-2-b.csv",
+"Sustainable Development Goals"
+],
+[
+"au:de1075defe38fc6b",
+"au-active-mobile-speed-camera-sites",
+"https://data.gov.au/data/dataset/active-mobile-speed-camera-sites",
+"https://open-crime-data.s3-ap-southeast-2.amazonaws.com/Crime%20Statistics/QPSActive_parkedMSCamera.csv",
+"Police"
+],
+[
+"au:1f93dadb91aa0077",
+"au-2016-soe-built-environment-psgr-rail-km-trvl-in-aust-capital-cities-1991-to-2014-financial-years",
+"https://data.gov.au/data/dataset/2016-soe-built-environment-psgr-rail-km-trvl-in-aust-capital-cities-1991-to-2014-financial-years",
+"https://data.gov.au/data/dataset/85ea8c87-ae06-4fb7-b166-be701df318bb/resource/3d71277c-22e0-4141-b4a0-a579de12ee54/download/bitre-passenger-km-combined-rail-capital-cities.csv",
+"State of the Environment"
+],
+[
+"au:409902d2d1833573",
+"au-playgrounds-greater-shepparton",
+"https://data.gov.au/data/dataset/playgrounds-greater-shepparton",
+"https://data.gov.au/data/dataset/3e940611-062a-4b6a-b5e0-1dba321646e6/resource/1832e9a0-ad72-4f93-bdf1-9d94ada57cea/download/playgrounds.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:8d574a8dc13466d5",
+"au-yarra-heritage-grading",
+"https://data.gov.au/data/dataset/yarra-heritage-grading",
+"https://data.gov.au/data/dataset/a46bef31-7b58-44da-be06-990eadb97d5d/resource/6b665feb-3137-419d-97dc-16e6bec81142/download/yarra-heritage-grading.csv",
+"City of Yarra"
+],
+[
+"au:9e88c3bbb22a815f",
+"au-townsville-city-council-regional-arts-development-fund-grants",
+"https://data.gov.au/data/dataset/townsville-city-council-regional-arts-development-fund-grants",
+"https://data.gov.au/data/dataset/28938ab5-0b48-4a67-a752-7d2f49ca377d/resource/16335e56-7d8d-4e00-9288-5607686969a8/download/regional-arts-development-fund-grants.csv",
+"Townsville City Council"
+],
+[
+"au:9d21ba4f10693851",
+"au-reported-illegal-graffiti-incidences",
+"https://data.gov.au/data/dataset/reported-illegal-graffiti-incidences",
+"https://data.gov.au/data/dataset/1577cbf1-f6f1-4af9-970d-3e902b39ad7a/resource/4cf5fc28-f01e-4863-9f4f-9e45e014fae4/download/reported-illegal-graffiti-incidences.csv",
+"Townsville City Council"
+],
+[
+"au:a8da0f89d745a5d8",
+"au-townsville-city-council-animal-off-leash-areas",
+"https://data.gov.au/data/dataset/townsville-city-council-animal-off-leash-areas",
+"https://data.gov.au/data/dataset/36ae972c-4627-46f6-ad2e-ef88f2fa56cb/resource/a967d589-fe89-40d3-b570-9be2f9d731af/download/animal-off-leash-areas.csv",
+"Townsville City Council"
+],
+[
+"au:3495e1e63a6b36fc",
+"au-historic-population-growth",
+"https://data.gov.au/data/dataset/historic-population-growth",
+"https://data.gov.au/data/dataset/6e1009ca-0deb-493a-b044-84c8bdbd9bda/resource/7cfb5dee-22f8-4cc8-9940-c6382de5401c/download/soe2016drivershistoric-population-growth-dataabs3.csv",
+"State of the Environment"
+],
+[
+"au:9dc2f77ad37a89bf",
+"au-npi",
+"https://data.gov.au/data/dataset/npi",
+"https://data.gov.au/data/dataset/043f58e0-a188-4458-b61c-04e5b540aea4/resource/2e48aee2-b139-4edc-afb0-f11db326edb3/download/data-dictionary.csv",
+"Australian Government Department of Climate Change, Energy, the Environment and Water"
+],
+[
+"au:176826bd7aa883d3",
+"au-total-official-flows-for-development-in-aud-000",
+"https://data.gov.au/data/dataset/total-official-flows-for-development-in-aud-000",
+"https://data.gov.au/data/dataset/f9019879-c87e-452f-b1dd-6399c9197f9f/resource/f121625c-dda3-4f1f-86e1-e5b45bf61664/download/2018-australiansdg-indicator-10-b-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:a73f04382d107db8",
+"au-2021-soe-cli-019",
+"https://data.gov.au/data/dataset/2021-soe-cli-019",
+"https://data.gov.au/data/dataset/96479a39-3674-4202-8371-a8c51ecd9227/resource/2ea754ac-2250-4fc0-b49d-422fa6c9dc4e/download/20210906_cli_019_graph.csv",
+"State of the Environment"
+],
+[
+"au:55068b6f8b6865f2",
+"au-townsville-city-council-local-suppliers-list",
+"https://data.gov.au/data/dataset/townsville-city-council-local-suppliers-list",
+"https://data.gov.au/data/dataset/04764f6a-0cc4-4f95-86c1-270e8bcdae9e/resource/5f726abc-8601-4cc9-b5d1-fd759a6de462/download/local-suppliers-list-september-2026.csv",
+"Townsville City Council"
+],
+[
+"au:1b1cb9d6add90a50",
+"au-tasmanian-wills-1824-1990",
+"https://data.gov.au/data/dataset/tasmanian-wills-1824-1990",
+"https://data.gov.au/data/dataset/e897a164-153a-448b-9558-ec0b57079b3d/resource/3e4a55d2-554f-4577-a530-7fcb2d255060/download/wills.csv",
+"Libraries Tasmania"
+],
+[
+"au:c97b49a82cabb79b",
+"au-manufacturing-employment-as-a-proportion-of-total-employment",
+"https://data.gov.au/data/dataset/manufacturing-employment-as-a-proportion-of-total-employment",
+"https://data.gov.au/data/dataset/7f90d314-fa64-4bae-8609-2e26ff48f6fa/resource/05390642-bdeb-4174-9bd5-c1df6e6d1e9e/download/2018-australian-sdg-indicator-9-2-2v2.csv",
+"Sustainable Development Goals"
+],
+[
+"au:4930e73d0b921b5e",
+"au-2021-soe-bio-002",
+"https://data.gov.au/data/dataset/2021-soe-bio-002",
+"https://data.gov.au/data/dataset/ddcca716-f2d0-43ad-a601-b20b583ab9b4/resource/e7611d54-99cc-4575-b97e-774681350042/download/bio_002_horizline1.csv",
+"State of the Environment"
+],
+[
+"au:5aad672846c80c91",
+"au-2016-soe-biodiversity-total-wetland-area-index-1983-to-2014",
+"https://data.gov.au/data/dataset/2016-soe-biodiversity-total-wetland-area-index-1983-to-2014",
+"https://data.gov.au/data/dataset/4d5bf55f-5382-4e45-8be8-12132a748b03/resource/9d47a91a-6535-4a6d-9a4e-3469087baaaa/download/2016-soe-biodiversity-total-wetland-area-from-1983-to-2014.csv",
+"State of the Environment"
+],
+[
+"au:ca663641ba52d986",
+"au-drainage-pumps-greater-shepparton",
+"https://data.gov.au/data/dataset/drainage-pumps-greater-shepparton",
+"https://data.gov.au/data/dataset/4b052836-bddc-43a4-b3ef-e32a081fb164/resource/7e81ac68-72b3-4de4-95c2-e9af53f36207/download/drainage_pumps.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:450f782a880f5161",
+"au-dog-exercise-areas-in-lake-macquarie",
+"https://data.gov.au/data/dataset/dog-exercise-areas-in-lake-macquarie",
+"https://data.gov.au/data/dataset/769398b2-e11c-4198-9e20-9c3be4cc84d2/resource/13123449-07d9-4a42-b741-8e2e51a409fd/download/dogexerciseareas.csv",
+"Lake Macquarie City Council"
+],
+[
+"au:f441bcd4ec977b77",
+"au-yarra-speed-trailer-locations",
+"https://data.gov.au/data/dataset/yarra-speed-trailer-locations",
+"https://data.gov.au/data/dataset/97b14b0b-e187-462e-833f-382fd22dae23/resource/0ebff507-09de-4ad9-8d2e-1fe12fce0995/download/yarra-speed-trailer-locations.csv",
+"City of Yarra"
+],
+[
+"au:e983f9752a9ad040",
+"au-townsville-city-council-community-grants-and-partnerships",
+"https://data.gov.au/data/dataset/townsville-city-council-community-grants-and-partnerships",
+"https://data.gov.au/data/dataset/03957289-af98-4d7d-b546-320f9fd57c73/resource/81fda2d0-5d2b-4886-9d09-4c0c9914cc48/download/community-grants-and-partnerships.csv",
+"Townsville City Council"
+],
+[
+"au:885c685946f962ca",
+"au-bicycle-rails-greater-shepparton",
+"https://data.gov.au/data/dataset/bicycle-rails-greater-shepparton",
+"https://data.gov.au/data/dataset/bf5cf6bc-d5ee-4362-91f1-6a5a9a83a688/resource/a28c1702-4e16-49a8-abde-2218462537df/download/bicycle_rail.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:1f93facd6e8d1c71",
+"au-yarra-schools",
+"https://data.gov.au/data/dataset/yarra-schools",
+"https://data.gov.au/data/dataset/2d04a602-8079-4932-94ea-85bb219d871c/resource/5107a524-0fe5-4512-a09f-609e29cb53e7/download/yarra-schools.csv",
+"City of Yarra"
+],
+[
+"au:a004d8b6659f8c68",
+"au-manufacturing-value-added-as-a-proportion-of-gdp-and-per-capita",
+"https://data.gov.au/data/dataset/manufacturing-value-added-as-a-proportion-of-gdp-and-per-capita",
+"https://data.gov.au/data/dataset/ac348e95-b788-49ad-81bc-27bbb18c9a6f/resource/0e18d287-573a-43c5-a36d-6f6c6f6776d1/download/2018-australian-sdg-indicator-9-2-1.csv",
+"Sustainable Development Goals"
+],
+[
+"au:f0de7ecf8fa13f01",
+"au-service-tasmania-shop-locations",
+"https://data.gov.au/data/dataset/service-tasmania-shop-locations",
+"https://data.gov.au/data/dataset/648d7a00-96bb-40b5-ad8e-5ca51f90f441/resource/b8e618b5-2ec4-46b7-a1ce-e1fafedce05f/download/stoshops.csv",
+"Department of Premier and Cabinet (Tasmania)"
+],
+[
+"au:c13225208d4f4f55",
+"au-2016-soe-built-environment-car-ownership-over-time-1971-to-2015",
+"https://data.gov.au/data/dataset/2016-soe-built-environment-car-ownership-over-time-1971-to-2015",
+"https://data.gov.au/data/dataset/ebde6bad-9aef-44b0-916c-8d645ab966e5/resource/cc55f96e-c9f0-4c3f-af56-2f2ea7011321/download/fig-30-car-ownership-lg.csv",
+"State of the Environment"
+],
+[
+"au:c8da2452ad16ed1f",
+"au-yarra-speed-limits",
+"https://data.gov.au/data/dataset/yarra-speed-limits",
+"https://data.gov.au/data/dataset/2570e609-7210-4f73-ac21-9c4c9c6c1690/resource/fbc46768-de79-4cef-974e-85ceed5ef47c/download/yarra-speed-limits.csv",
+"City of Yarra"
+],
+[
+"au:9f577948aa7158da",
+"au-murray-darling-basin-fish-and-macroinvertebrate-survey",
+"https://data.gov.au/data/dataset/murray-darling-basin-fish-and-macroinvertebrate-survey",
+"https://data.gov.au/data/dataset/7826d7c9-bcc5-48c0-832a-66aaedfe7b0f/resource/6d87addb-1826-4c31-a0ab-ce80b42b0856/download/sra_tblfishcatch.csv",
+"Murray-Darling Basin Authority"
+],
+[
+"au:b72f739088a08940",
+"au-drainage-non-return-valves-greater-shepparton",
+"https://data.gov.au/data/dataset/drainage-non-return-valves-greater-shepparton",
+"https://data.gov.au/data/dataset/5907b7f1-629d-4c8d-bf79-865526ff0ab6/resource/0b690bf5-fb33-4e2c-9d2d-926860c550db/download/drainage_non_return_valves.csv",
+"Greater Shepparton City Council"
+],
+[
+"au:368efea8a6dd7803",
+"au-townsville-city-council-animals-adopted-and-reclaimed",
+"https://data.gov.au/data/dataset/townsville-city-council-animals-adopted-and-reclaimed",
+"https://data.gov.au/data/dataset/414d816a-f79c-45c7-af7f-46af1b923bdd/resource/7e1541e5-2dfb-4b39-aa1b-77e9a7434c29/download/animal-adoptions.csv",
+"Townsville City Council"
+],
+[
+"au:074371c8db20ffa1",
+"au-love-our-libraries-survey-2018",
+"https://data.gov.au/data/dataset/love-our-libraries-survey-2018",
+"https://data.gov.au/data/dataset/47bce606-134e-4d77-98b8-0ec80fc7204a/resource/ba92b960-5f4f-4d5c-8003-36fee9cbe19e/download/love-our-libraries-survey-2018.csv",
+"Townsville City Council"
+],
+[
+"au:99edab389c0dc34c",
+"au-water-wastewater-and-waste-service-metrics",
+"https://data.gov.au/data/dataset/water-wastewater-and-waste-service-metrics",
+"https://data.gov.au/data/dataset/eea089d6-caf3-4842-ad06-5d1d1a61bd3a/resource/6c38645f-c872-4b35-8377-bc69d65f67b1/download/water-wastewater-and-waste-service-metrics.csv",
+"Townsville City Council"
+],
+[
+"au:26c999c93dcef140",
+"au-2021_air_07",
+"https://data.gov.au/data/dataset/2021_air_07",
+"https://data.gov.au/data/dataset/0ca89eb8-36ee-4563-bbb3-d2062754b3ff/resource/f48f768e-b771-42d4-af2e-919b94cadeb0/download/air_007_horizln_v2.csv",
+"State of the Environment"
+]
+]
+}

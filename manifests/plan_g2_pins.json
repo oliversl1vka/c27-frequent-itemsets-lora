@@ -1,0 +1,35 @@
+{
+  "kind": "C27_PLAN_G2_PINS",
+  "g2_consensus_sha256": "9836d71ca1851458f55ee3acbe07d800c2d969daff0c9ca2e4e2f44931a8ba8d",
+  "hub_marker_sha256": "8b4974714cb8fd0c01272f97f046869eca396959ef17fb162435ba032f6c6e4f",
+  "xcanary_sha256": "2893149eea42e3ed729f4bd5131ed4b0bb94de33f144dc1e5f00d17225292b69",
+  "cosign_pub_sha256": "4babfe4b1b772135c3b5f45c7591eb1364128951b6d180fe6f126f105a71d382",
+  "cosign_bin_sha256": "8b24b946dd5809c6bd93de08033bcf6bc0ed7d336b7785787c080f574b89249b",
+  "cosign_path": "~/c27_ops/bin/cosign",
+  "canary": {
+    "plant_run_id": "41765282018",
+    "detector_ref": "303edf9d53b1e15ca5778e7f69d3ef6da922a886 blind_score dcbf581f03b42bc34be3dc9b88f1d73071630d973e8b0bc30b504debc3173292 det ff788d5f8c586b7179d4784e7296be6bc8e8d2674cbe89ce3d820322b274582a"
+  },
+  "bundle_format": 2,
+  "canon_version": "c27-g2g3-canon-3",
+  "c26_waiver": "D011-39",
+  "required_zero_checks": [
+    "shared_family_keys",
+    "shared_case_hashes",
+    "shared_value_case_hashes",
+    "shared_render_sha256",
+    "shared_row_keys",
+    "shared_universe_tx_keys",
+    "shared_det5_tx_keys",
+    "near_dup_cases",
+    "c26_canon_matches_test",
+    "c26_canon_matches_train",
+    "shared_dsld_labels",
+    "shared_fdc_labels",
+    "shared_gtin_keys",
+    "purged_dsld_labels_train",
+    "purged_dsld_labels_test",
+    "c26_value_matches_test"
+  ],
+  "units_sha256": "bacc02673e54caff4d3ee2bd179ee29cc641d8c9973ed931cc5d250f0914a47b"
+}

@@ -1,0 +1,6 @@
+@relation q
+@attribute 'col one' numeric
+@attribute "col two" numeric
+@data
+?, 1.0
+2, ?

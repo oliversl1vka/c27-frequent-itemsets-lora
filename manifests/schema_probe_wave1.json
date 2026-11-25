@@ -1,0 +1,1731 @@
+{
+"dsld": {
+"n_files": 214780,
+"sampled": 2008,
+"fields": {
+"brandIpSymbol": [
+2008,
+[
+"str"
+]
+],
+"brandName": [
+2008,
+[
+"str"
+]
+],
+"bundleName": [
+2008,
+[
+"str"
+]
+],
+"claims[].langualCode": [
+4248,
+[
+"str"
+]
+],
+"claims[].langualCodeDescription": [
+4248,
+[
+"str"
+]
+],
+"contacts[].contactDetails.city": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.country": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.email": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.id": [
+2390,
+[
+"int"
+]
+],
+"contacts[].contactDetails.name": [
+2390,
+[
+"str"
+]
+],
+"contacts[].contactDetails.phoneNumber": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.src": [
+2390,
+[
+"str"
+]
+],
+"contacts[].contactDetails.state": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.streetAddress": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.webAddress": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactDetails.zipCode": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].contactId": [
+2390,
+[
+"int"
+]
+],
+"contacts[].text": [
+2390,
+[
+"NoneType",
+"str"
+]
+],
+"contacts[].types[]": [
+2462,
+[
+"str"
+]
+],
+"entryDate": [
+2008,
+[
+"str"
+]
+],
+"events[].date": [
+2870,
+[
+"str"
+]
+],
+"events[].type": [
+2870,
+[
+"str"
+]
+],
+"fullName": [
+2008,
+[
+"str"
+]
+],
+"hasOuterCarton": [
+2008,
+[
+"NoneType",
+"bool"
+]
+],
+"id": [
+2008,
+[
+"int"
+]
+],
+"ingredientRows[].alternateNames[]": [
+1790,
+[
+"str"
+]
+],
+"ingredientRows[].category": [
+11398,
+[
+"str"
+]
+],
+"ingredientRows[].description": [
+11398,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].forms[].category": [
+6132,
+[
+"str"
+]
+],
+"ingredientRows[].forms[].ingredientGroup": [
+6132,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].forms[].ingredientId": [
+6132,
+[
+"int"
+]
+],
+"ingredientRows[].forms[].name": [
+6132,
+[
+"str"
+]
+],
+"ingredientRows[].forms[].order": [
+6132,
+[
+"int"
+]
+],
+"ingredientRows[].forms[].percent": [
+6132,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].forms[].prefix": [
+6132,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].forms[].uniiCode": [
+6132,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].ingredientGroup": [
+11398,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].ingredientId": [
+11398,
+[
+"int"
+]
+],
+"ingredientRows[].name": [
+11398,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].alternateNames[]": [
+546,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].category": [
+6272,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].description": [
+6272,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].forms[].category": [
+687,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].forms[].ingredientGroup": [
+687,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].forms[].ingredientId": [
+687,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].forms[].name": [
+687,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].forms[].order": [
+687,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].forms[].percent": [
+687,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].forms[].prefix": [
+687,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].forms[].uniiCode": [
+687,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].ingredientGroup": [
+6272,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].ingredientId": [
+6272,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].name": [
+6272,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].alternateNames[]": [
+135,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].category": [
+818,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].description": [
+818,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].category": [
+113,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].ingredientGroup": [
+113,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].ingredientId": [
+113,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].name": [
+113,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].order": [
+113,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].percent": [
+113,
+[
+"NoneType",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].prefix": [
+113,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].forms[].uniiCode": [
+113,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].ingredientGroup": [
+818,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].ingredientId": [
+818,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].name": [
+818,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].alternateNames[]": [
+13,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].category": [
+34,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].description": [
+34,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].category": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].ingredientGroup": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].ingredientId": [
+3,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].name": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].order": [
+3,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].percent": [
+3,
+[
+"NoneType"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].prefix": [
+3,
+[
+"NoneType"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].forms[].uniiCode": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].ingredientGroup": [
+34,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].ingredientId": [
+34,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].name": [
+34,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].alternateNames[]": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].category": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].description": [
+3,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].ingredientGroup": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].ingredientId": [
+3,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].name": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].notes": [
+3,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].order": [
+3,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].footnote": [
+1,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].name": [
+1,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].operator": [
+1,
+[
+"NoneType"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].percent": [
+1,
+[
+"NoneType"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].operator": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].quantity": [
+3,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].servingSizeOrder": [
+3,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].servingSizeQuantity": [
+3,
+[
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].servingSizeUnit": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].unit": [
+3,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].nestedRows[].uniiCode": [
+3,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].notes": [
+34,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].order": [
+34,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].footnote": [
+5,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].name": [
+5,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].operator": [
+5,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].percent": [
+5,
+[
+"NoneType",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].operator": [
+34,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].quantity": [
+34,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].servingSizeOrder": [
+34,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].servingSizeQuantity": [
+34,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].servingSizeUnit": [
+34,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].quantity[].unit": [
+34,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].nestedRows[].uniiCode": [
+34,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].notes": [
+818,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].order": [
+818,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].footnote": [
+261,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].name": [
+261,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].operator": [
+261,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].dailyValueTargetGroup[].percent": [
+261,
+[
+"NoneType",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].operator": [
+831,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].quantity": [
+831,
+[
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].servingSizeOrder": [
+831,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].servingSizeQuantity": [
+831,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].servingSizeUnit": [
+831,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].quantity[].unit": [
+831,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].nestedRows[].uniiCode": [
+818,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].notes": [
+6272,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].order": [
+6272,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].dailyValueTargetGroup[].footnote": [
+1764,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].dailyValueTargetGroup[].name": [
+1764,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].dailyValueTargetGroup[].operator": [
+1764,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].dailyValueTargetGroup[].percent": [
+1764,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].operator": [
+6395,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].quantity": [
+6395,
+[
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].servingSizeOrder": [
+6395,
+[
+"int"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].servingSizeQuantity": [
+6395,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].servingSizeUnit": [
+6395,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].quantity[].unit": [
+6395,
+[
+"str"
+]
+],
+"ingredientRows[].nestedRows[].uniiCode": [
+6272,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].notes": [
+11398,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].order": [
+11398,
+[
+"int"
+]
+],
+"ingredientRows[].quantity[].dailyValueTargetGroup[].footnote": [
+10857,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].quantity[].dailyValueTargetGroup[].name": [
+10857,
+[
+"str"
+]
+],
+"ingredientRows[].quantity[].dailyValueTargetGroup[].operator": [
+10857,
+[
+"NoneType",
+"str"
+]
+],
+"ingredientRows[].quantity[].dailyValueTargetGroup[].percent": [
+10857,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].quantity[].operator": [
+11713,
+[
+"str"
+]
+],
+"ingredientRows[].quantity[].quantity": [
+11713,
+[
+"float",
+"int"
+]
+],
+"ingredientRows[].quantity[].servingSizeOrder": [
+11713,
+[
+"int"
+]
+],
+"ingredientRows[].quantity[].servingSizeQuantity": [
+11713,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"ingredientRows[].quantity[].servingSizeUnit": [
+11713,
+[
+"str"
+]
+],
+"ingredientRows[].quantity[].unit": [
+11713,
+[
+"str"
+]
+],
+"ingredientRows[].uniiCode": [
+11398,
+[
+"NoneType",
+"str"
+]
+],
+"labelRelationships[].labelId": [
+8306,
+[
+"int"
+]
+],
+"labelRelationships[].type": [
+8306,
+[
+"str"
+]
+],
+"netContents[].display": [
+2726,
+[
+"str"
+]
+],
+"netContents[].order": [
+2726,
+[
+"int"
+]
+],
+"netContents[].quantity": [
+2726,
+[
+"float",
+"int"
+]
+],
+"netContents[].unit": [
+2726,
+[
+"str"
+]
+],
+"nhanesId": [
+2008,
+[
+"str"
+]
+],
+"offMarket": [
+2008,
+[
+"int"
+]
+],
+"otheringredients.ingredients": [
+126,
+[
+"NoneType"
+]
+],
+"otheringredients.ingredients[].alternateNames[]": [
+942,
+[
+"str"
+]
+],
+"otheringredients.ingredients[].category": [
+8966,
+[
+"str"
+]
+],
+"otheringredients.ingredients[].forms[].category": [
+1982,
+[
+"str"
+]
+],
+"otheringredients.ingredients[].forms[].ingredientGroup": [
+1982,
+[
+"str"
+]
+],
+"otheringredients.ingredients[].forms[].ingredientId": [
+1982,
+[
+"int"
+]
+],
+"otheringredients.ingredients[].forms[].name": [
+1982,
+[
+"str"
+]
+],
+"otheringredients.ingredients[].forms[].order": [
+1982,
+[
+"int"
+]
+],
+"otheringredients.ingredients[].forms[].percent": [
+1982,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"otheringredients.ingredients[].forms[].prefix": [
+1982,
+[
+"NoneType",
+"str"
+]
+],
+"otheringredients.ingredients[].forms[].uniiCode": [
+1982,
+[
+"NoneType",
+"str"
+]
+],
+"otheringredients.ingredients[].ingredientGroup": [
+8966,
+[
+"NoneType",
+"str"
+]
+],
+"otheringredients.ingredients[].ingredientId": [
+8966,
+[
+"int"
+]
+],
+"otheringredients.ingredients[].name": [
+8966,
+[
+"str"
+]
+],
+"otheringredients.ingredients[].order": [
+8966,
+[
+"int"
+]
+],
+"otheringredients.ingredients[].uniiCode": [
+8966,
+[
+"NoneType",
+"str"
+]
+],
+"otheringredients.text": [
+2008,
+[
+"NoneType",
+"str"
+]
+],
+"pdf": [
+2008,
+[
+"str"
+]
+],
+"percentDvFootnote": [
+2008,
+[
+"str"
+]
+],
+"physicalState.langualCode": [
+2008,
+[
+"str"
+]
+],
+"physicalState.langualCodeDescription": [
+2008,
+[
+"str"
+]
+],
+"productType.langualCode": [
+2008,
+[
+"str"
+]
+],
+"productType.langualCodeDescription": [
+2008,
+[
+"str"
+]
+],
+"productVersionCode": [
+2008,
+[
+"str"
+]
+],
+"servingSizes[].inSFB": [
+2025,
+[
+"bool"
+]
+],
+"servingSizes[].maxDailyServings": [
+2042,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"servingSizes[].maxQuantity": [
+2042,
+[
+"float",
+"int"
+]
+],
+"servingSizes[].minDailyServings": [
+2042,
+[
+"NoneType",
+"float",
+"int"
+]
+],
+"servingSizes[].minQuantity": [
+2042,
+[
+"float",
+"int"
+]
+],
+"servingSizes[].notes": [
+1186,
+[
+"str"
+]
+],
+"servingSizes[].order": [
+2042,
+[
+"int"
+]
+],
+"servingSizes[].unit": [
+2042,
+[
+"str"
+]
+],
+"servingsPerContainer": [
+2008,
+[
+"NoneType",
+"str"
+]
+],
+"src": [
+2008,
+[
+"str"
+]
+],
+"statements[].notes": [
+30282,
+[
+"str"
+]
+],
+"statements[].type": [
+30282,
+[
+"str"
+]
+],
+"targetGroups[]": [
+5811,
+[
+"str"
+]
+],
+"thumbnail": [
+2008,
+[
+"str"
+]
+],
+"upcSku": [
+2008,
+[
+"str"
+]
+],
+"userGroups[].dailyValueTargetGroupName": [
+2033,
+[
+"str"
+]
+],
+"userGroups[].langualCode": [
+2033,
+[
+"str"
+]
+],
+"userGroups[].langualCodeDescription": [
+2033,
+[
+"str"
+]
+]
+}
+},
+"fdc": {
+"n_items": 455458,
+"sampled": 2277,
+"fields": {
+"availableDate": [
+2264,
+[
+"str"
+]
+],
+"brandName": [
+2193,
+[
+"str"
+]
+],
+"brandOwner": [
+2277,
+[
+"str"
+]
+],
+"brandedFoodCategory": [
+2277,
+[
+"str"
+]
+],
+"caffeineStatement": [
+16,
+[
+"str"
+]
+],
+"dataSource": [
+2277,
+[
+"str"
+]
+],
+"dataType": [
+2277,
+[
+"str"
+]
+],
+"description": [
+2277,
+[
+"str"
+]
+],
+"discontinuedDate": [
+8,
+[
+"str"
+]
+],
+"fdcId": [
+2277,
+[
+"int"
+]
+],
+"foodAttributes[].foodAttributeType.description": [
+131,
+[
+"str"
+]
+],
+"foodAttributes[].foodAttributeType.id": [
+131,
+[
+"int"
+]
+],
+"foodAttributes[].foodAttributeType.name": [
+131,
+[
+"str"
+]
+],
+"foodAttributes[].id": [
+131,
+[
+"int"
+]
+],
+"foodAttributes[].name": [
+131,
+[
+"str"
+]
+],
+"foodAttributes[].value": [
+131,
+[
+"str"
+]
+],
+"foodClass": [
+2277,
+[
+"str"
+]
+],
+"foodNutrients[].amount": [
+31146,
+[
+"Decimal",
+"int"
+]
+],
+"foodNutrients[].foodNutrientDerivation.code": [
+31063,
+[
+"str"
+]
+],
+"foodNutrients[].foodNutrientDerivation.description": [
+31063,
+[
+"str"
+]
+],
+"foodNutrients[].foodNutrientDerivation.foodNutrientSource.code": [
+31063,
+[
+"str"
+]
+],
+"foodNutrients[].foodNutrientDerivation.foodNutrientSource.description": [
+31063,
+[
+"str"
+]
+],
+"foodNutrients[].foodNutrientDerivation.foodNutrientSource.id": [
+31063,
+[
+"int"
+]
+],
+"foodNutrients[].id": [
+31146,
+[
+"int"
+]
+],
+"foodNutrients[].nutrient.id": [
+31146,
+[
+"int"
+]
+],
+"foodNutrients[].nutrient.name": [
+31146,
+[
+"str"
+]
+],
+"foodNutrients[].nutrient.number": [
+31146,
+[
+"str"
+]
+],
+"foodNutrients[].nutrient.rank": [
+31145,
+[
+"int"
+]
+],
+"foodNutrients[].nutrient.unitName": [
+31146,
+[
+"str"
+]
+],
+"foodNutrients[].type": [
+31146,
+[
+"str"
+]
+],
+"foodUpdateLog[].dataType": [
+8998,
+[
+"str"
+]
+],
+"foodUpdateLog[].description": [
+8998,
+[
+"str"
+]
+],
+"foodUpdateLog[].fdcId": [
+8998,
+[
+"int"
+]
+],
+"foodUpdateLog[].foodAttributes[].foodAttributeType.id": [
+10729,
+[
+"int"
+]
+],
+"foodUpdateLog[].foodAttributes[].id": [
+10729,
+[
+"int"
+]
+],
+"foodUpdateLog[].foodAttributes[].name": [
+10675,
+[
+"str"
+]
+],
+"foodUpdateLog[].foodAttributes[].value": [
+10729,
+[
+"str"
+]
+],
+"foodUpdateLog[].foodClass": [
+8998,
+[
+"str"
+]
+],
+"foodUpdateLog[].publicationDate": [
+8998,
+[
+"str"
+]
+],
+"gpcClassCode": [
+100,
+[
+"int"
+]
+],
+"gtinUpc": [
+2277,
+[
+"str"
+]
+],
+"householdServingFullText": [
+2277,
+[
+"str"
+]
+],
+"ingredients": [
+2277,
+[
+"str"
+]
+],
+"labelNutrients.addedSugar.value": [
+754,
+[
+"Decimal"
+]
+],
+"labelNutrients.calcium.value": [
+1844,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.calories.value": [
+2245,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.carbohydrates.value": [
+2244,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.cholesterol.value": [
+1899,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.fat.value": [
+2255,
+[
+"Decimal"
+]
+],
+"labelNutrients.fiber.value": [
+1868,
+[
+"Decimal"
+]
+],
+"labelNutrients.iron.value": [
+1855,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.potassium.value": [
+1158,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.protein.value": [
+2256,
+[
+"Decimal"
+]
+],
+"labelNutrients.saturatedFat.value": [
+1960,
+[
+"Decimal"
+]
+],
+"labelNutrients.sodium.value": [
+2247,
+[
+"Decimal",
+"int"
+]
+],
+"labelNutrients.sugars.value": [
+2131,
+[
+"Decimal"
+]
+],
+"labelNutrients.transFat.value": [
+1859,
+[
+"Decimal"
+]
+],
+"labelNutrients.vitaminD.value": [
+353,
+[
+"Decimal"
+]
+],
+"marketCountry": [
+2277,
+[
+"str"
+]
+],
+"materialCode": [
+1,
+[
+"str"
+]
+],
+"modifiedDate": [
+2264,
+[
+"str"
+]
+],
+"packageWeight": [
+2033,
+[
+"str"
+]
+],
+"preparationStateCode": [
+89,
+[
+"str"
+]
+],
+"publicationDate": [
+2277,
+[
+"str"
+]
+],
+"servingSize": [
+2277,
+[
+"Decimal",
+"int"
+]
+],
+"servingSizeUnit": [
+2277,
+[
+"str"
+]
+],
+"shortDescription": [
+1167,
+[
+"str"
+]
+],
+"subbrandName": [
+225,
+[
+"str"
+]
+],
+"tradeChannels[]": [
+2296,
+[
+"str"
+]
+]
+}
+}
+}

@@ -1,0 +1,11 @@
+{
+ "plain_sha256": "7cef478663fabda1f5170d6f0ac98e5464f79b1fe184c57714bfd378799fb6c0",
+ "units_manifest_sha256": "308dbcb2d4b2e323e0967bdebab31c15b845f99a0d57ccf4abd6d1d3adb02c20",
+ "parts": [
+  {
+   "name": "bundle_part_00.age",
+   "bytes": 10568327,
+   "cipher_sha256": "88cbb8d81c14fd37604d03d01bd866ab8bbf75561536c39871db61372bfb0815"
+  }
+ ]
+}

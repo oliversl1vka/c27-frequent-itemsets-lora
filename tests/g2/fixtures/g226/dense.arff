@@ -1,0 +1,7 @@
+% comment
+@RELATION test
+@attribute id numeric
+@attribute val nominal
+@DATA
+1, 'hello'
+2, world

@@ -1,0 +1,74 @@
+{
+ "dsld": {
+  "p_test_before": 0.612,
+  "p_test_after": 0.684,
+  "reached": true,
+  "expected_before": {
+   "TRAIN": 0.0,
+   "PILOT": 20.5,
+   "DEV": 41.0,
+   "DEV2": 41.0,
+   "RESERVE": 27.4,
+   "TEST_CAND": 205.0
+  },
+  "expected_after": {
+   "TRAIN": 0.0,
+   "PILOT": 16.7,
+   "DEV": 33.4,
+   "DEV2": 33.4,
+   "RESERVE": 22.3,
+   "TEST_CAND": 229.1
+  },
+  "p_short_cases_before": 0.576,
+  "p_short_est_after": 0.009,
+  "mean_cases_before": 180.46
+ },
+ "fdc": {
+  "p_test_before": 0.159,
+  "p_test_after": 0.192,
+  "reached": true,
+  "expected_before": {
+   "TRAIN": 1448.2,
+   "PILOT": 50.1,
+   "DEV": 100.1,
+   "DEV2": 100.1,
+   "RESERVE": 66.7,
+   "TEST_CAND": 333.7
+  },
+  "expected_after": {
+   "TRAIN": 1313.1,
+   "PILOT": 60.5,
+   "DEV": 120.9,
+   "DEV2": 120.9,
+   "RESERVE": 80.6,
+   "TEST_CAND": 403.0
+  },
+  "p_short_cases_before": 0.878,
+  "p_short_est_after": 0.007,
+  "mean_cases_before": 276.656
+ },
+ "open": {
+  "p_test_before": 0.565,
+  "p_test_after": 0.565,
+  "reached": true,
+  "expected_before": {
+   "TRAIN": 0.0,
+   "PILOT": 34.4,
+   "DEV": 68.8,
+   "DEV2": 68.8,
+   "RESERVE": 45.9,
+   "TEST_CAND": 283.1
+  },
+  "expected_after": {
+   "TRAIN": 0.0,
+   "PILOT": 34.4,
+   "DEV": 68.8,
+   "DEV2": 68.8,
+   "RESERVE": 45.9,
+   "TEST_CAND": 283.1
+  },
+  "p_short_cases_before": 0.007,
+  "p_short_est_after": 0.007,
+  "mean_cases_before": 255.976
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "kind": "C27_D090_SCORE_RUN",
+ "decision_id": "D011-90",
+ "workflow": "score-test.yml",
+ "repo": "c27-ctl-oliver/c27-vault",
+ "run_id": 45133351033,
+ "run_url": "https://github.com/c27-ctl-oliver/c27-vault/actions/runs/45133351033",
+ "dispatched_by": "oliversl1vka (workflow_dispatch, t170u)",
+ "vault_head_sha": "5f52a3ac81f0e9fa52c83410da9dd95252310c28",
+ "inputs": {"c27_sha": "e391dab264123cb41f561061b7e247ba202a75d1", "outputs_cipher_sha256": "adc2c180a1124eb7f3fe9ba42cea13903918ac0875200fc053249f0e35c904d0"},
+ "created_utc": "2026-11-23T07:44:55Z",
+ "completed_utc": "2026-11-23T07:46:25Z",
+ "created_prague": "2026-11-23 08:44:55 CET",
+ "completed_prague": "2026-11-23 08:46:25 CET",
+ "conclusion": "success (jobs main, persist)",
+ "release": "score-test-45133351033",
+ "fetched_with": "vault-src/handoff.py fetch (sha f05431d5) on the Hub: FETCH_OK",
+ "TEST_SCORES_sha256": "42a7e54a870bc0185c1b6bd0d1770ebde4a2eb428b4eda4e0471656c781205d3",
+ "job_log_scorer_line": "{\"status\": \"COMPLETE\", \"n_cases\": 735, \"missing\": {\"base\": 0, \"E4_s1\": 0, \"E4_s2\": 0}}"
+}
